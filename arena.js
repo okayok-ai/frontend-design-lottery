@@ -63,9 +63,9 @@
   }
   function scoreLabel(run) { const score = runScore(run); return score == null ? '—' : score.toFixed(1); }
   function statusLabel(run) {
-    if (run.status === 'provisional') return 'PROVISIONAL · 初评';
-    if (run.status === 'reviewed') return 'REVIEWED · 已评';
-    return run.status ? String(run.status).toUpperCase() : 'UNRATED · 待评';
+    if (run.status === 'provisional') return '初评';
+    if (run.status === 'reviewed') return '已评';
+    return '待评';
   }
   function dateCompare(a, b) { return String(b.date || '').localeCompare(String(a.date || '')); }
   function scoreCompare(a, b) {
@@ -257,9 +257,8 @@
     const qaPassed = number(run.qa && run.qa.passed);
     const qaTotal = number(run.qa && run.qa.total);
     const selected = state.compare.includes(run.id);
-    const eventLine = edition ? `${edition.label || edition.no} / ${edition.title} / ${dashDate(run.date)}` : dashDate(run.date);
-    const runBadge = run.badge ? `<span class="run-badge">${esc(run.badge)}</span>` : '';
-    const scoreState = score == null ? 'AWAITING REVIEW' : statusLabel(run);
+    const editionContext = data.editions.length > 1 && edition ? ` · ${edition.label || edition.no} ${edition.title}` : '';
+    const scoreState = score == null ? '待评' : statusLabel(run);
     return `
       <div class="league-row" role="row" data-run="${attr(run.id)}">
         <div class="l-cell l-cell--pick" role="cell">
@@ -267,10 +266,9 @@
         </div>
         <div class="l-cell l-cell--rank" role="cell" aria-label="排名 ${rank == null ? '暂无' : rank}">${rank == null ? '—' : pad2(rank)}</div>
         <div class="l-cell l-cell--model" role="cell">
-          <span class="run-avatar" aria-hidden="true">${esc(initials(run.model))}</span>
           <div class="run-main">
-            <div class="run-model"><strong>${esc(run.model || 'Untitled model')}</strong>${runBadge}</div>
-            <div class="run-sub">${esc(run.provider || 'Unknown')} · ${esc(run.harness || '—')} <i>/</i> ${esc(eventLine)}</div>
+            <div class="run-model"><strong>${esc(run.model || 'Untitled model')}</strong></div>
+            <div class="run-sub">${esc(run.provider || 'Unknown')} · ${esc(run.harness || '—')}${esc(editionContext)}</div>
           </div>
         </div>
         <div class="l-cell l-cell--qa" role="cell">
@@ -309,7 +307,7 @@
 
     text($('#leagueTotal'), pad2(data.runs.length));
     text($('#leagueModels'), pad2(new Set(data.runs.map((run) => run.modelSlug || String(run.model || '').toLowerCase())).size));
-    text($('#leagueUpdated'), `UPDATED ${dashDate(data.meta.updated) || '—'}`);
+    text($('#leagueUpdated'), `更新于 ${dashDate(data.meta.updated) || '—'}`);
 
     // Rows are re-created by filters/sort; keep their VS buttons in sync.
     $$('[data-compare-id]', body).forEach((button) => {
@@ -367,7 +365,7 @@
           <div class="bench-card__id"><strong>${esc(run.model || 'Untitled model')}</strong><span>${esc(run.provider || 'Unknown')} · ${esc(run.harness || '—')}</span></div>
           <button class="bench-remove" type="button" data-compare-remove="${attr(run.id)}" aria-label="从对比中移除 ${attr(run.model || 'Untitled model')}">×</button>
         </header>
-        <div class="bench-total"><span>${esc(score == null ? '待评 / AWAITING' : statusLabel(run))}</span><strong>${scoreLabel(run)}${score == null ? '' : '<small>/100</small>'}</strong></div>
+        <div class="bench-total"><span>${esc(score == null ? '待评' : statusLabel(run))}</span><strong>${scoreLabel(run)}${score == null ? '' : '<small>/100</small>'}</strong></div>
         <ul class="bench-criteria">${criteria}</ul>
         ${run.note ? `<p class="bench-note">${esc(run.note)}</p>` : ''}
         <div class="bench-card__foot"><a href="${attr(linkHref(run.artifact || '#'))}">进入作品 <span aria-hidden="true">↗</span></a><span>${esc(dashDate(run.date))} · QA ${number(run.qa && run.qa.passed)}/${number(run.qa && run.qa.total)}</span></div>
@@ -386,7 +384,10 @@
 
     const selected = state.compare.map(runById).filter(Boolean);
     host.hidden = selected.length === 0;
-    if (clear) clear.disabled = selected.length === 0;
+    if (clear) {
+      clear.disabled = selected.length === 0;
+      clear.hidden = selected.length === 0;
+    }
 
     let message;
     if (!selected.length) message = '在榜上点「VS」选择两个跑分。';

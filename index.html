@@ -19,10 +19,10 @@
   <meta name="author" content="Okayok">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/arena-fonts.css">
-  <link rel="stylesheet" href="arena.css">
+  <link rel="stylesheet" href="arena.css?v=20261219-3">
   <script>document.documentElement.classList.add('js');</script>
   <script src="data/arena-data.js" defer></script>
-  <script src="arena.js" defer></script>
+  <script src="arena.js?v=20261219-3" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">跳到主要内容</a>
@@ -36,10 +36,10 @@
       </a>
 
       <nav class="main-nav" id="mainNav" aria-label="主导航">
-        <a href="#edition" data-nav="edition"><span>01</span>本期命题</a>
-        <a href="#league" data-nav="league"><span>02</span>模型榜</a>
-        <a href="#rubric" data-nav="rubric"><span>03</span>评分尺</a>
-        <a href="#enter" data-nav="enter"><span>04</span>跑一局</a>
+        <a href="#edition" data-nav="edition">本期命题</a>
+        <a href="#league" data-nav="league">模型榜</a>
+        <a href="#rubric" data-nav="rubric">评分尺</a>
+        <a href="#enter" data-nav="enter">跑一局</a>
       </nav>
 
       <div class="head-actions">
@@ -101,7 +101,7 @@
     <section class="edition section" id="edition" aria-labelledby="editionTitle">
       <div class="frame">
         <header class="sec-head">
-          <p class="sec-idx"><b>01</b> <span>本期命题 <i>EDITION</i></span></p>
+          <p class="sec-idx"><b>01</b> <span>本期命题</span></p>
           <h2 class="sec-title" id="editionTitle"><span id="editionHeadlineA">一题四境，</span><br><em id="editionHeadlineB">四种不和解的美。</em></h2>
           <div class="sec-side">
             <p id="editionSummary">同一道命题，四个独立的世界。它们不是四套配色，而是四套从字体、版式、动效到功能都各自成立的网站。</p>
@@ -128,7 +128,7 @@
     <section class="league section" id="league" aria-labelledby="leagueTitle">
       <div class="frame">
         <header class="sec-head sec-head--dark">
-          <p class="sec-idx"><b>02</b> <span>模型榜 <i>MODEL LEAGUE</i></span></p>
+          <p class="sec-idx"><b>02</b> <span>模型榜</span></p>
           <h2 class="sec-title" id="leagueTitle">同一个题目，<br><em>不同的大脑。</em></h2>
           <div class="sec-side">
             <p>模型、厂商、Agent Harness、日期、自检和每一项分数都公开。换模型不换题，才是真正的对比。</p>
@@ -136,16 +136,16 @@
         </header>
 
         <div class="league-top">
-          <p class="league-totals"><span><b id="leagueTotal">01</b> RUN</span><span><b id="leagueModels">01</b> MODEL</span><span id="leagueUpdated">UPDATED 2026.12.19</span></p>
+          <p class="league-totals"><span><b id="leagueTotal">01</b> 个跑分</span><span><b id="leagueModels">01</b> 个模型</span><span id="leagueUpdated">更新于 2026.12.19</span></p>
           <div class="league-controls">
             <label class="select-field" id="editionFilterField" for="editionFilter"><span>场次 <em>EDITION</em></span>
               <span class="select-wrap"><select id="editionFilter"><option value="all">全部场次</option></select><i aria-hidden="true">↓</i></span>
             </label>
-            <label class="select-field" for="sortSelect"><span>排序 <em>SORT</em></span>
+            <label class="select-field" for="sortSelect"><span>排序</span>
               <span class="select-wrap"><select id="sortSelect">
-                <option value="score">综合分 / SCORE</option>
-                <option value="date">最新 / NEWEST</option>
-                <option value="model">模型名 / MODEL A–Z</option>
+                <option value="score">按综合分</option>
+                <option value="date">按日期</option>
+                <option value="model">按模型名</option>
               </select><i aria-hidden="true">↓</i></span>
             </label>
           </div>
@@ -154,12 +154,12 @@
         <div class="league-table" id="leagueTable" role="table" aria-label="模型跑分榜">
           <div class="league-head" role="rowgroup">
             <div class="league-row league-row--head" role="row">
-              <span role="columnheader" aria-label="加入同台对比">VS</span>
-              <span role="columnheader">RANK</span>
-              <span role="columnheader">MODEL / 模型</span>
-              <span role="columnheader">QA / 自检</span>
-              <span role="columnheader">SCORE / 初评</span>
-              <span role="columnheader">ARTIFACT</span>
+              <span role="columnheader" aria-label="加入同台对比">对比</span>
+              <span role="columnheader">名次</span>
+              <span role="columnheader">模型</span>
+              <span role="columnheader">自检</span>
+              <span role="columnheader">初评</span>
+              <span role="columnheader">作品</span>
             </div>
           </div>
           <div class="league-body" id="leagueBody" role="rowgroup"></div>
@@ -169,7 +169,7 @@
 
         <section class="head2head" aria-labelledby="h2hTitle">
           <header class="h2h-head">
-            <div><span class="h2h-label">HEAD-TO-HEAD <i>/ 同台对比</i></span><h3 id="h2hTitle">选两个跑分，逐项对照。</h3></div>
+            <div><span class="h2h-label">同台对比</span><h3 id="h2hTitle">选两个跑分，逐项对照。</h3></div>
             <button class="text-btn" id="clearCompare" type="button">清空对比 <span aria-hidden="true">×</span></button>
           </header>
           <p class="compare-status" id="compareStatus" aria-live="polite">在榜上点「VS」选择两个跑分。</p>
@@ -184,7 +184,7 @@
     <section class="rubric section" id="rubric" aria-labelledby="rubricTitle">
       <div class="frame rubric-layout">
         <header class="rubric-head">
-          <p class="sec-idx"><b>03</b> <span>评分尺 <i>THE RULER</i></span></p>
+          <p class="sec-idx"><b>03</b> <span>评分尺</span></p>
           <h2 class="sec-title" id="rubricTitle">一把尺，<br><em>量所有模型。</em></h2>
           <p>每项 0–5 分，按权重折算成 100 分。分数必须能被证据支持，也允许被下一轮推翻。</p>
           <a class="text-link" href="https://github.com/okayok-ai/frontend-design-lottery/blob/main/references/comparison.md" target="_blank" rel="noopener noreferrer">完整评审方法 <span aria-hidden="true">↗</span></a>

@@ -634,3 +634,123 @@ img { display: block; max-width: 100%; }
   .hero-meta, .hero-title, .hero-side, .hero-foot { animation: none !important; opacity: 1 !important; transform: none !important; }
   .world-card, .btn, .brand__mark { transition: none !important; }
 }
+
+/* ==========================================================================
+   Type scale audit — one ladder, fewer jumps
+   Caption 11–12 · Body 14–15 · Label 20–24 · Section 56–65 · Cover 120–135
+   Numbers are the only deliberate outlier. Every small label is now readable.
+   ========================================================================== */
+
+.main-nav a { font-size: 12px; letter-spacing: .02em; }
+.github-link { font-size: 11px; }
+.brand__copy strong { font-size: 18px; }
+.brand__copy small { font-size: 9px; }
+.btn { min-height: 50px; padding: 15px 18px; font-size: 12.5px; }
+.text-link { font-size: 12.5px; }
+.hero-meta { flex-wrap: wrap; gap: 4px 18px; font-size: 11px; letter-spacing: .08em; }
+.hero-title__cn { font-size: clamp(3.45rem, 9.6vw, 9.2rem); }
+.hero-title__en { font-size: clamp(1.85rem, 5.05vw, 4.9rem); }
+.hero-lede { font-size: clamp(14px, 1.06vw, 16px); line-height: 1.9; }
+.hero-stats dt { font-size: 11px; letter-spacing: 0; }
+.hero-stats dd { font-size: clamp(1.7rem, 1.95vw, 2rem); }
+.hero-footnote { font-size: 11px; line-height: 1.65; }
+.hero-leader__label { font-size: 10.5px; letter-spacing: .06em; }
+.hero-leader__row strong { font-size: clamp(1.1rem, 1.35vw, 1.35rem); }
+.hero-leader__score b { font-size: clamp(1.6rem, 1.95vw, 2rem); }
+.hero-leader__score small { font-size: 11px; }
+.hero-leader__meta { font-size: 11.5px; line-height: 1.55; }
+
+.sec-idx { gap: 2px; font-size: 11.5px; letter-spacing: .03em; }
+.sec-idx b { font-size: 22px; }
+.sec-title { font-size: clamp(2.2rem, 3.25vw, 3.5rem); }
+.sec-side p { font-size: 14.5px; line-height: 1.85; }
+.edition-meta { gap: 8px 16px; font-size: 11px; letter-spacing: .02em; }
+.world-card__meta { font-size: 10px; letter-spacing: .025em; opacity: .68; }
+.world-card__name,
+.world-card[data-world="axiom"] .world-card__name,
+.world-card[data-world="kern"] .world-card__name { font-size: clamp(1.8rem, 2.2vw, 2.25rem); }
+.edition-foot > p { font-size: 11.5px; letter-spacing: .02em; }
+.edition-enter { font-size: 12.5px; }
+.edition-tab { font-size: 11px; }
+
+.league-totals { font-size: 12px; letter-spacing: .01em; }
+.league-totals b { font: 600 13px/1.5 var(--mono); letter-spacing: 0; }
+.select-field > span:first-child { font-size: 11px; letter-spacing: .02em; }
+.select-wrap select { font-size: 12px; }
+.league-head { font-size: 11px; letter-spacing: .06em; }
+.l-cell--rank { font-size: clamp(1.2rem, 1.35vw, 1.4rem); }
+.run-model strong { font-size: clamp(1.2rem, 1.38vw, 1.4rem); }
+.run-sub { margin-top: 5px; font-size: 12px; line-height: 1.55; letter-spacing: 0; }
+.run-qa { font-size: 13px; }
+.run-score b { font-size: clamp(1.65rem, 1.9vw, 1.95rem); }
+.run-score span { font-size: 11px; letter-spacing: 0; }
+.run-score-state { margin-top: 4px; font-size: 11px; letter-spacing: 0; }
+.l-cell--link a { font-size: 12px; letter-spacing: .01em; }
+.league-fine { font-size: 12px; line-height: 1.8; }
+.h2h-label { font-size: 11px; letter-spacing: .06em; }
+.h2h-head h3 { margin-top: 5px; font: 700 clamp(1.25rem, 1.55vw, 1.45rem)/1.35 var(--sans); letter-spacing: -.02em; }
+.text-btn { font-size: 11px; }
+.compare-status { font-size: 12.5px; }
+.bench-card__head > span { font-size: 20px; }
+.bench-card__id strong { font-size: clamp(1.25rem, 1.65vw, 1.55rem); }
+.bench-card__id span { font-size: 11px; }
+.bench-total > span { font-size: 11px; }
+.bench-total strong { font-size: clamp(2rem, 2.55vw, 2.5rem); }
+.bench-total small { font-size: 11px; }
+.crit-name { font-size: 12px; }
+.crit-name small { font-size: 9px; }
+.crit-val { font-size: 12px; }
+.bench-note { font-size: 12px; line-height: 1.7; }
+.bench-card__foot a { font-size: 11.5px; }
+.bench-card__foot span { font-size: 10.5px; }
+.bench-verdict { font-size: 13.5px; }
+.bench-verdict span { font-size: 11px; }
+.bench-empty span { font-size: 11px; }
+
+.rubric-head .sec-title { font-size: clamp(2.2rem, 3.25vw, 3.5rem); }
+.rubric-head > p { font-size: 14.5px; line-height: 1.85; }
+.rubric-row__no { font-size: 20px; }
+.rubric-row__name strong { font-size: clamp(1.15rem, 1.35vw, 1.4rem); }
+.rubric-row__name small { font-size: 10px; }
+.rubric-row__weight b { font-size: 24px; }
+.rubric-row__weight small { font-size: 10px; }
+.rubric-row__q { font-size: 12.5px; line-height: 1.8; }
+
+.enter-kicker { font-size: 11px; }
+.enter h2 { font-size: clamp(2.2rem, 3.25vw, 3.5rem); }
+.enter-side > p { font-size: 15px; line-height: 1.85; }
+.enter-alt { font-size: 11px !important; }
+.foot-nav a { font-size: 12px; }
+.foot-links a { font-size: 11px; }
+.foot-bottom { font-size: 10px; letter-spacing: .05em; }
+
+@media (min-width: 761px) {
+  .league-top { padding: 18px 0; }
+  .league-row { grid-template-columns: 32px 42px minmax(0, 1fr) 90px 146px 76px; gap: 22px; min-height: 102px; padding: 18px 0; }
+  .league-row--head { min-height: 0; padding: 14px 0 12px; }
+  .rubric-row { padding: 22px 0 23px; gap: 18px; }
+  .h2h-head { align-items: center; }
+}
+
+@media (max-width: 760px) {
+  .hero-title__cn { font-size: clamp(3.45rem, 17vw, 5.8rem); }
+  .hero-title__en { font-size: clamp(1.85rem, 8.6vw, 3.3rem); }
+  .run-model strong { font-size: 1.22rem; }
+  .run-sub { font-size: 11.5px; }
+  .run-score b { font-size: 26px; }
+  .run-score span { font-size: 10.5px; }
+  .run-score-state { font-size: 10.5px; }
+  .crit-row { grid-template-columns: 78px minmax(0, 1fr) 28px; }
+  .rubric-row__name strong { font-size: 1.2rem; }
+  .rubric-row__q { font-size: 12px; }
+}
+
+@media (max-width: 560px) {
+  .hero-title__cn { font-size: clamp(3.2rem, 17.5vw, 4.9rem); }
+  .hero-title__en { font-size: clamp(1.7rem, 8.5vw, 2.7rem); }
+  .hero-stats dt { font-size: 10px; }
+  .hero-lede { font-size: 14px; }
+  .world-card__name,
+  .world-card[data-world="axiom"] .world-card__name,
+  .world-card[data-world="kern"] .world-card__name { font-size: 2rem; }
+}
