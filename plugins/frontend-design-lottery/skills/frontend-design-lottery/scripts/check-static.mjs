@@ -49,7 +49,31 @@ function existsTarget(file, raw) {
   }
 }
 
-const files = walk(root);
+/* Prefer the site allow-list when a deploy manifest exists. This keeps the
+   check scoped to the site when the repo is mirrored inside a larger workspace. */
+function collectFiles() {
+  const manifestPath = path.join(root, 'deploy.json');
+  if (fs.existsSync(manifestPath)) {
+    try {
+      const include = JSON.parse(fs.readFileSync(manifestPath, 'utf8')).include;
+      if (Array.isArray(include) && include.length) {
+        const out = [];
+        for (const item of include) {
+          const full = path.resolve(root, item);
+          if (!fs.existsSync(full)) continue;
+          if (fs.statSync(full).isDirectory()) walk(full, out);
+          else if (fs.statSync(full).isFile()) out.push(full);
+        }
+        if (out.length) return Array.from(new Set(out));
+      }
+    } catch (error) {
+      errors.push(`deploy.json: could not read include list (${error.message})`);
+    }
+  }
+  return walk(root);
+}
+
+const files = collectFiles();
 const htmlFiles = files.filter((file) => file.endsWith('.html'));
 const cssFiles = files.filter((file) => file.endsWith('.css'));
 let currentFile = '';
