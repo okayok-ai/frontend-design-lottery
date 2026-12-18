@@ -754,3 +754,8 @@ img { display: block; max-width: 100%; }
   .world-card[data-world="axiom"] .world-card__name,
   .world-card[data-world="kern"] .world-card__name { font-size: 2rem; }
 }
+
+/* Chinese multi-line headings need air: display tightness belongs to the cover only. */
+.sec-title,
+.rubric-head .sec-title,
+.enter h2 { line-height: 1.18; }
