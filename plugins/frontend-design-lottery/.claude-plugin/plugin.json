@@ -1,0 +1,14 @@
+{
+  "name": "frontend-design-lottery",
+  "version": "1.0.0",
+  "description": "Turn one frozen brief into an entrance hall + several radically different, fully working zero-build websites. Includes art-direction, interaction, QA, comparison and repository-extension playbooks.",
+  "skills": "./skills/",
+  "author": {
+    "name": "Okayok",
+    "url": "https://github.com/okayok-ai"
+  },
+  "homepage": "https://github.com/okayok-ai/frontend-design-lottery",
+  "repository": "https://github.com/okayok-ai/frontend-design-lottery",
+  "license": "MIT",
+  "keywords": ["design", "frontend", "design-lottery", "html", "css", "javascript", "skill", "benchmark", "models", "creative-coding"]
+}

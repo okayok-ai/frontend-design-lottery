@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frontend Design Lottery — 同题，异境。模型公开赛</title>
+  <meta name="description" content="同一份前端设计命题，交给不同的模型：每个模型交出四座可交互的网站，放上同一把尺，公开对比。Frontend Design Lottery 是由 Okayok 开源的 design-lottery skill 与跑分档案。">
+  <meta name="theme-color" content="#ece7dc">
+  <link rel="canonical" href="https://okayok-ai.github.io/frontend-design-lottery/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Frontend Design Lottery — 同题，异境。">
+  <meta property="og:description" content="同一份命题，不同的模型。每个模型交出四座真正能走进去的前端世界，然后被放到同一把尺上。">
+  <meta property="og:url" content="https://okayok-ai.github.io/frontend-design-lottery/">
+  <meta property="og:image" content="https://okayok-ai.github.io/frontend-design-lottery/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Frontend Design Lottery — 同题，异境。四境：山屿茶事、AXIOM、ORÉLIA、KERN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="author" content="Okayok">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/arena-fonts.css">
+  <link rel="stylesheet" href="arena.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="data/arena-data.js" defer></script>
+  <script src="arena.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="page-grain" aria-hidden="true"></div>
+
+  <header class="site-head" id="siteHead">
+    <div class="frame head-inner">
+      <a class="brand" href="#top" aria-label="Frontend Design Lottery — 回到首页">
+        <span class="brand__mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="brand__copy"><strong>设计抽卡</strong><small>FRONTEND DESIGN LOTTERY</small></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#edition" data-nav="edition"><span>01</span>本期命题</a>
+        <a href="#league" data-nav="league"><span>02</span>模型联赛</a>
+        <a href="#rubric" data-nav="rubric"><span>03</span>评分尺</a>
+        <a href="#enter" data-nav="enter"><span>04</span>跑一局</a>
+      </nav>
+
+      <div class="head-actions">
+        <a class="github-link" href="https://github.com/okayok-ai/frontend-design-lottery" target="_blank" rel="noopener noreferrer">GITHUB <span aria-hidden="true">↗</span></a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+          <span>菜单</span><i aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ====================================================================
+         HERO — one brief, many models
+         ==================================================================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <span class="hero__index" aria-hidden="true">001</span>
+      <div class="frame hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><i class="pulse-dot" aria-hidden="true"></i> OPEN BENCHMARK <span>/</span> SEASON 01</p>
+          <h1 class="hero-title" id="hero-title">
+            <span class="hero-title__cn">同题，</span>
+            <span class="hero-title__cn hero-title__cn--indent">异境。</span>
+            <span class="hero-title__en">MODEL <em>BY</em> MODEL<span class="hero-title__dot">.</span></span>
+          </h1>
+          <div class="hero-copy__foot">
+            <p class="hero-lede">同一个命题，交给不同的模型。每个模型必须交出<strong>四座真正能走进去的前端世界</strong>，再被放到同一把尺上，公开对比。</p>
+            <div class="hero-actions">
+              <a class="btn btn--ink" id="heroEditionLink" href="editions/001-four-worlds/index.html"><span>进入本期展厅</span><span class="btn__meta">4 WORLDS</span><span class="btn__arrow" aria-hidden="true">↗</span></a>
+              <a class="text-link" href="#league">看模型对比 <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="ledger" aria-label="公开成绩册概览">
+          <div class="ledger__bar">
+            <span>THE LEDGER <i>/ 公开成绩册</i></span>
+            <span class="status-flag"><i aria-hidden="true"></i> <span id="ledgerStatus">OPEN CALL</span></span>
+          </div>
+          <h2 class="ledger__title">模型成绩册<span>.</span></h2>
+          <p class="ledger__sub">同题、同预算、同一把尺。<br>成绩不是口号，是公开可查的数。</p>
+
+          <dl class="ledger__stats">
+            <div><dt>MODELS</dt><dd id="statModels">01</dd></div>
+            <div><dt>RUNS</dt><dd id="statRuns">01</dd></div>
+            <div><dt>WORLDS</dt><dd id="statWorlds">04</dd></div>
+            <div><dt>QA CHECKS</dt><dd id="statChecks">137</dd></div>
+          </dl>
+
+          <div class="ledger__leader">
+            <div class="ledger__leader-head"><span>PROVISIONAL LEAD</span><span id="ledgerUpdated">2026.12.19</span></div>
+            <div class="ledger__leader-row">
+              <div class="ledger__leader-name"><strong id="leaderName">DeepSeek Flash</strong><span id="leaderMeta">DeepSeek · DeepSeek Harness</span></div>
+              <div class="ledger__score"><strong id="leaderScore">92.3</strong><span>/ 100</span></div>
+            </div>
+            <div class="ledger__bar-line" aria-hidden="true"><i id="leaderBar"></i></div>
+            <p class="ledger__leader-note" id="leaderNote">首轮基准 · 生成模型按公开评分尺自评，等待盲审。</p>
+          </div>
+
+          <div class="ledger__actions">
+            <a class="ledger__primary" id="ledgerEditionLink" href="editions/001-four-worlds/index.html">进入本期展厅 <span aria-hidden="true">↗</span></a>
+            <a class="ledger__secondary" href="data/arena-data.js" id="ledgerDataLink">查看公开数据 <span aria-hidden="true">↗</span></a>
+          </div>
+          <span class="ledger__stamp" aria-hidden="true">OPEN<br>ENTRY</span>
+        </aside>
+      </div>
+
+      <div class="hero-features">
+        <div class="frame hero-features__inner">
+          <span><b>01</b> 冻结 brief</span>
+          <span><b>02</b> 四个独立世界</span>
+          <span><b>03</b> 真实交互 · 零框架</span>
+          <span><b>04</b> 同一把尺公开对比</span>
+        </div>
+      </div>
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span>SAME BRIEF</span><i>✦</i><span>DIFFERENT MODELS</span><i>✦</i><span>FOUR WORLDS EACH</span><i>✦</i><span>OPEN RUBRIC</span><i>✦</i><span>ZERO BUILD</span><i>✦</i><span>NO AI SLOP</span><i>✦</i>
+          <span>SAME BRIEF</span><i>✦</i><span>DIFFERENT MODELS</span><i>✦</i><span>FOUR WORLDS EACH</span><i>✦</i><span>OPEN RUBRIC</span><i>✦</i><span>ZERO BUILD</span><i>✦</i><span>NO AI SLOP</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         01 — EDITION
+         ==================================================================== -->
+    <section class="edition section" id="edition" aria-labelledby="editionTitle">
+      <div class="frame">
+        <header class="sec-head">
+          <p class="sec-idx"><b>01</b> / EDITION <span>本期命题</span></p>
+          <h2 class="sec-title" id="editionTitle"><span id="editionHeadlineA">一题四境，</span><br><em id="editionHeadlineB">四种不和解的美。</em></h2>
+          <div class="sec-side">
+            <p id="editionSummary">同一道命题，四个独立的世界。它们不是四套配色，而是四套从字体、版式、动效到功能都各自成立的网站。</p>
+            <div class="edition-meta">
+              <span id="editionLabel">VOL. 01</span><span id="editionDate">2026.12.19</span>
+              <a id="editionBrief" href="editions/001-four-worlds/BRIEF.md">本期 Brief <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </header>
+
+        <div class="edition-tabs" id="editionSwitch" aria-label="切换场次" hidden></div>
+
+        <div class="edition-quote">
+          <p><span aria-hidden="true">“</span><span id="editionThesis">一扇展厅，四种不和解的美。</span></p>
+          <small>PREMISE / 本期题眼</small>
+        </div>
+
+        <div class="world-grid" id="worldGrid" aria-live="polite"></div>
+
+        <div class="edition-foot">
+          <p id="editionAuthor">本期交卷：<strong>DeepSeek Flash</strong> <span>·</span> 2026.12.19</p>
+          <a class="enter-edition" id="editionEnter" href="editions/001-four-worlds/index.html">
+            <span class="enter-edition__title">进入完整展厅</span>
+            <span class="enter-edition__meta">4 WORLDS / 1 ENTRANCE HALL</span>
+            <span class="enter-edition__arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         02 — MODEL LEAGUE
+         ==================================================================== -->
+    <section class="league section" id="league" aria-labelledby="leagueTitle">
+      <div class="frame">
+        <header class="sec-head sec-head--dark">
+          <p class="sec-idx"><b>02</b> / MODEL LEAGUE <span>模型联赛</span></p>
+          <h2 class="sec-title" id="leagueTitle">同一个题目，<br><em>不同的大脑。</em></h2>
+          <div class="sec-side">
+            <p>模型、厂商、Agent Harness、日期、自检证据与每一项分数都在榜上。换模型不换题，才是真正的对比。</p>
+            <p class="policy-line"><i aria-hidden="true"></i> 同题 · 同预算 · 同一把尺</p>
+          </div>
+        </header>
+
+        <div class="league-toolbar">
+          <div class="league-totals" aria-live="polite">
+            <span><b id="leagueTotal">01</b> RUN</span><span><b id="leagueModels">01</b> MODEL</span><span id="leagueUpdated">UPDATED 2026.12.19</span>
+          </div>
+          <div class="league-controls">
+            <label class="select-field" for="editionFilter"><span>场次 <em>EDITION</em></span>
+              <span class="select-wrap"><select id="editionFilter"><option value="all">全部场次</option></select><i aria-hidden="true">↓</i></span>
+            </label>
+            <label class="select-field" for="sortSelect"><span>排序 <em>SORT</em></span>
+              <span class="select-wrap"><select id="sortSelect">
+                <option value="score">综合分 / SCORE</option>
+                <option value="date">最新 / NEWEST</option>
+                <option value="model">模型名 / MODEL A–Z</option>
+              </select><i aria-hidden="true">↓</i></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="league-table" id="leagueTable" role="table" aria-label="模型跑分榜">
+          <div class="league-head" role="rowgroup">
+            <div class="league-row league-row--head" role="row">
+              <span role="columnheader" aria-label="加入对比">VS</span>
+              <span role="columnheader">RANK</span>
+              <span role="columnheader">MODEL / 模型</span>
+              <span role="columnheader">RUN / 场次</span>
+              <span role="columnheader">QA / 自检</span>
+              <span role="columnheader">SCORE / 初评</span>
+              <span role="columnheader">ARTIFACT</span>
+            </div>
+          </div>
+          <div class="league-body" id="leagueBody" role="rowgroup"></div>
+        </div>
+        <p class="league-empty" id="leagueEmpty" hidden>这个筛选条件下还没有跑分。<button type="button" id="emptyReset">看全部场次</button></p>
+
+        <p class="league-fine">初评分 = 六项 0–5 分按公开权重折算成 100 分。首轮由生成模型自评，标注为 <strong>PROVISIONAL</strong>；新模型入场后按同一把尺盲审。评分方法见 <a href="https://github.com/okayok-ai/frontend-design-lottery/blob/main/references/comparison.md" target="_blank" rel="noopener noreferrer">references/comparison.md ↗</a>。</p>
+
+        <section class="head2head" aria-labelledby="h2hTitle">
+          <header class="h2h-head">
+            <div>
+              <p class="eyebrow">HEAD-TO-HEAD <span>/ 同台对比</span></p>
+              <h3 id="h2hTitle">把两个跑分，放上同一把尺。</h3>
+            </div>
+            <button class="text-btn" id="clearCompare" type="button">清空对比 <span aria-hidden="true">×</span></button>
+          </header>
+          <p class="compare-status" id="compareStatus" aria-live="polite">在榜上点「VS」选择两个跑分。</p>
+          <div class="bench" id="compareBench"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         03 — RUBRIC + PRINCIPLES
+         ==================================================================== -->
+    <section class="rubric section" id="rubric" aria-labelledby="rubricTitle">
+      <div class="frame">
+        <header class="sec-head">
+          <p class="sec-idx"><b>03</b> / THE RULER <span>评分尺</span></p>
+          <h2 class="sec-title" id="rubricTitle">一把尺，<br><em>量所有模型。</em></h2>
+          <div class="sec-side">
+            <p>一百零一分不是重点。重点是在跑分之前，把「凭什么」写清楚：六项标准、公开权重、每一项都要有证据。</p>
+            <a class="text-link" href="https://github.com/okayok-ai/frontend-design-lottery/blob/main/references/comparison.md" target="_blank" rel="noopener noreferrer">完整评审方法 <span aria-hidden="true">↗</span></a>
+          </div>
+        </header>
+
+        <div class="rubric-layout">
+          <aside class="ruler-card" aria-label="评分范围">
+            <p class="eyebrow">SCORE / 分值</p>
+            <div class="ruler-num">100<span>pts</span></div>
+            <div class="ruler" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="ruler-labels" aria-hidden="true"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+            <p>每项 0–5 分，加权成一个 100 分整数世界。<br>分数是讨论的起点，不是判决书。</p>
+            <div class="ruler-note"><span>公平约束</span><p>同一份 brief · 同样的模型入口 · 同样的资源预算 · 不参考其他模型的结果。</p></div>
+          </aside>
+
+          <ol class="rubric-list" id="rubricList"></ol>
+        </div>
+
+        <div class="principles" aria-label="抽卡原则">
+          <article>
+            <span>P.01</span>
+            <h3>同一题，才有可比性</h3>
+            <p>brief 是冻结的，不临场加戏。所有模型拿到同一套用户、约束和功能要求；差异只来自模型如何看、如何选、如何做。</p>
+          </article>
+          <article>
+            <span>P.02</span>
+            <h3>世界观先于页面</h3>
+            <p>先决定立场：是静奢、噪声、仪式还是秩序。再让字体、颜色、留白、动效与文案都为同一个立场工作。没有世界观的漂亮，只是壁纸。</p>
+          </article>
+          <article>
+            <span>P.03</span>
+            <h3>能用，才算设计</h3>
+            <p>筛选、表单、抽屉、Canvas、灯箱都必须真的改变状态。假按钮、假链接、假「发送成功」不算完成；本地的就诚实说本地。</p>
+          </article>
+          <article>
+            <span>P.04</span>
+            <h3>分数必须能被反驳</h3>
+            <p>每一个分数都对应公开的标准与可重做的测试。我们保存证据、保留不同意见，也允许下一轮用更好的方法把我们推翻。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         04 — RUN / OPEN CALL
+         ==================================================================== -->
+    <section class="enter" id="enter" aria-labelledby="enterTitle">
+      <span class="enter__bgword" aria-hidden="true">RUN</span>
+      <div class="frame enter-grid">
+        <div class="enter-copy">
+          <p class="eyebrow">04 / OPEN CALL <span>/ 随时入场</span></p>
+          <h2 id="enterTitle">新模型发布？<br><em>让它也来交卷。</em></h2>
+          <p>不需要新规则。用同一个<strong>001 命题</strong>、同一份 skill，生成四个世界；然后把这轮跑分写进公开成绩册。</p>
+          <div class="enter-actions">
+            <a class="btn btn--ink" id="enterBriefLink" href="editions/001-four-worlds/BRIEF.md"><span>阅读本轮 Brief</span><span class="btn__arrow" aria-hidden="true">↗</span></a>
+            <a class="btn btn--outline-light" id="enterIssueLink" href="https://github.com/okayok-ai/frontend-design-lottery/issues/new?template=new-run.yml" target="_blank" rel="noopener noreferrer"><span>提交新跑分</span><span class="btn__arrow" aria-hidden="true">↗</span></a>
+          </div>
+          <p class="enter-alt">或者直接编辑 <a href="data/arena-data.js"><code>data/arena-data.js</code></a>，开一个 PR。</p>
+        </div>
+
+        <ol class="steps">
+          <li>
+            <span>01</span>
+            <div><h3>冻结 Brief</h3><p>同一份 <code>BRIEF.md</code>，不加提示词小抄。用你自己的模型和 Agent harness 完成。</p></div>
+          </li>
+          <li>
+            <span>02</span>
+            <div><h3>交出四个世界</h3><p>一个入口展厅、四个独立站点；零构建、真实交互、能在浏览器里逐项验收。</p></div>
+          </li>
+          <li>
+            <span>03</span>
+            <div><h3>把分写进榜</h3><p>保存作品与测试证据，在 <code>arena-data.js</code> 增加一条 run，提 PR / 开 issue。</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="frame">
+      <div class="foot-top">
+        <div class="foot-brand">
+          <a class="brand brand--foot" href="#top" aria-label="回到页首">
+            <span class="brand__mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="brand__copy"><strong>设计抽卡</strong><small>FRONTEND DESIGN LOTTERY</small></span>
+          </a>
+          <p>一个开源的模型审美实验。<br>同题，异境。每一轮都算数。</p>
+        </div>
+        <nav class="foot-cols" aria-label="页脚导航">
+          <div>
+            <p>ARENA / 展厅</p>
+            <a href="#edition">本期命题</a>
+            <a href="#league">模型联赛</a>
+            <a href="#rubric">评分尺</a>
+            <a href="#enter">跑一局</a>
+          </div>
+          <div>
+            <p>OPEN SOURCE / 开源</p>
+            <a href="https://github.com/okayok-ai/frontend-design-lottery" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a>
+            <a href="https://github.com/okayok-ai/frontend-design-lottery/blob/main/SKILL.md" target="_blank" rel="noopener noreferrer">Skill / SKILL.md ↗</a>
+            <a href="https://github.com/okayok-ai/frontend-design-lottery/blob/main/README.zh-CN.md" target="_blank" rel="noopener noreferrer">中文说明 ↗</a>
+            <a href="https://github.com/okayok-ai/frontend-design-lottery/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License ↗</a>
+          </div>
+          <div>
+            <p>CREDITS / 素材</p>
+            <a href="https://github.com/okayok-ai/frontend-design-lottery/blob/main/THIRD_PARTY_NOTICES.md" target="_blank" rel="noopener noreferrer">第三方素材说明 ↗</a>
+            <a href="editions/001-four-worlds/04-kern/assets/CREDITS.md">KERN 摄影来源 ↗</a>
+            <a href="https://github.com/okayok-ai" target="_blank" rel="noopener noreferrer">Okayok ↗</a>
+          </div>
+        </nav>
+      </div>
+      <div class="foot-word" aria-hidden="true">LOTTERY<span>.</span></div>
+      <div class="foot-bottom">
+        <span>© 2026 OKAYOK · 设计抽卡 / FRONTEND DESIGN LOTTERY</span>
+        <span>CODE MIT · ASSETS CREDITED · NO ANALYTICS · NO BACKEND</span>
+      </div>
+    </div>
+  </footer>
+
+  <noscript>
+    <div class="noscript">此页面的模型榜与场次由 JavaScript 渲染。你仍可直接进入 <a href="editions/001-four-worlds/index.html">四境展厅</a>，或阅读 <a href="README.zh-CN.md">项目说明</a>。</div>
+  </noscript>
+</body>
+</html>

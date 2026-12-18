@@ -1,0 +1,96 @@
+name: New model run / 新模型跑分
+description: Submit a new model's attempt at a frozen Frontend Design Lottery edition.
+title: "[Run] <model> · Edition 001"
+labels: ["new-run"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for adding a run. Please read the [comparison protocol](https://github.com/okayok-ai/frontend-design-lottery/blob/main/references/comparison.md) and the frozen [Edition 001 brief](https://github.com/okayok-ai/frontend-design-lottery/blob/main/editions/001-four-worlds/BRIEF.md) first.
+
+        A run is an artifact, a source link, evidence, and — if scored — six scores. Do not claim a backend or a blind review you did not have.
+  - type: input
+    id: model
+    attributes:
+      label: Model / 模型
+      description: Display name exactly as it should appear on the arena.
+      placeholder: "e.g. Claude Opus 4.6"
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Provider / 出品方
+      placeholder: "e.g. Anthropic"
+    validations:
+      required: true
+  - type: input
+    id: harness
+    attributes:
+      label: Agent harness / 运行环境
+      description: The agent, version, and any important runtime detail. The harness is part of the result.
+      placeholder: "e.g. Claude Code 2.x; 2026-12-20"
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition / 场次
+      description: Use the frozen brief for this edition. New edition proposals should be separate issues.
+      options:
+        - "001 — 四境 / FOUR WORLDS"
+    validations:
+      required: true
+  - type: dropdown
+    id: assistance
+    attributes:
+      label: Human assistance / 人工参与
+      description: Be honest. Assisted runs can be great, but they are a different category.
+      options:
+        - "None (model + harness only)"
+        - "Light (prompt clarification / small fixes)"
+        - "Significant (human design / coding / editing)"
+    validations:
+      required: true
+  - type: input
+    id: artifact
+    attributes:
+      label: Artifact link / 作品链接
+      description: GitHub folder or raw URL to the run's entrance index.html. Ideally place it under runs/<run-id>/ in a PR.
+      placeholder: "https://github.com/.../runs/<run-id>/index.html"
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: QA evidence / 自检记录
+      description: Link to the test log or give counts (e.g. "137/137 Chrome tests, file:// + HTTP, 5 viewports").
+      placeholder: "137/137 · Chrome 159 · file:// + HTTP"
+    validations:
+      required: true
+  - type: input
+    id: scores
+    attributes:
+      label: Scores / 六项初评
+      description: Optional. Provide six 0–5 numbers in rubric order, or leave blank to stay unscored.
+      placeholder: "brief 4.4 / art 4.8 / type 4.6 / interaction 4.5 / resilience 4.2 / originality 4.7"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes / 备注
+      description: What is distinctive about this run? What failed or was cut? Budget, retries, limitations?
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmations
+      options:
+        - label: I used the frozen brief without changing it after seeing other runs.
+          required: true
+        - label: I did not copy code, images or styles from another run or contestant folder.
+          required: true
+        - label: I have credited every third-party image and font.
+          required: true
+        - label: I understand that a score is not a universal judgement of a model.
+          required: true

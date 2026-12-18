@@ -1,0 +1,12 @@
+{
+  "include": [
+    "index.html",
+    "arena.css",
+    "arena.js",
+    "data",
+    "assets",
+    "editions",
+    "runs",
+    ".nojekyll"
+  ]
+}

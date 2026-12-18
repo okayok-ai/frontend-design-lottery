@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#efe5d1">
+  <meta name="description" content="山屿茶事，隐于杭州梅家坞的半山茶室。五款山场茶、古法制茶、手作茶器与四时茶席。">
+  <title>山屿茶事 · 在盏中，见山屿</title>
+  <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23b33b27'/%3E%3Cpath d='M32 10 L46 31 H39 L49 48 H15 L25 31 H18 Z' fill='%23f2e7d3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至正文</a>
+
+  <!-- Shared line icons -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7.2 3.8 4.6 5.3c-1 .6-1.2 1.9-.7 2.9 2.5 5.4 6.1 9 11.5 11.5 1 .5 2.3.3 2.9-.7l1.5-2.6c.4-.7.2-1.6-.5-2l-3.1-1.8c-.6-.4-1.4-.3-1.9.3l-1 1.1c-2-1.1-3.5-2.6-4.6-4.6l1.1-1c.6-.5.7-1.3.3-1.9L7.8 4.3c-.2-.3-.4-.5-.6-.5Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="7" y="5" width="3.2" height="14" rx="1" fill="currentColor" stroke="none"/><rect x="13.8" y="5" width="3.2" height="14" rx="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.2 19 12 8 18.8Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V3.8h10V9M7 17H4.5A1.5 1.5 0 0 1 3 15.5v-5A1.5 1.5 0 0 1 4.5 9h15A1.5 1.5 0 0 1 21 10.5v5a1.5 1.5 0 0 1-1.5 1.5H17M7 14h10v6.2H7Z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="11.5" height="12" rx="1"/>
+      <path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-10A1.5 1.5 0 0 0 3 5.5v10A1.5 1.5 0 0 0 4.5 17H8"/></symbol>
+  </svg>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="#top" aria-label="山屿茶事 · 回到卷首">
+        <span class="seal seal--sm" aria-hidden="true"><span>山</span><span>屿</span></span>
+        <span class="brand__text">
+          <span class="brand__name">山屿茶事</span>
+          <span class="brand__en">SHANYU TEA HOUSE</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a class="nav-link" href="#teas"><span class="nav-link__no">01</span><span>茶单</span></a>
+        <a class="nav-link" href="#craft"><span class="nav-link__no">02</span><span>手作</span></a>
+        <a class="nav-link" href="#ware"><span class="nav-link__no">03</span><span>茶器</span></a>
+        <a class="nav-link" href="#journal"><span class="nav-link__no">04</span><span>茶笺</span></a>
+        <a class="nav-link nav-link--accent" href="#reserve"><span class="nav-link__no">05</span><span>预约</span></a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-toggle" id="cart-toggle" type="button" aria-controls="cart-layer" aria-expanded="false" aria-haspopup="dialog">
+          <span class="cart-toggle__label">茶席清单</span>
+          <span class="cart-toggle__count" id="cart-count" aria-hidden="true">0</span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="打开菜单">
+          <span class="menu-toggle__label">菜单</span>
+          <span class="menu-toggle__icon" aria-hidden="true"><i></i><i></i></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile navigation overlay -->
+  <nav class="mobile-menu" id="mobile-menu" aria-label="移动端导航" hidden>
+    <div class="mobile-menu__inner">
+      <p class="eyebrow">山屿茶事 <span>INDEX</span></p>
+      <ol class="mobile-menu__list">
+        <li><a href="#teas" data-menu-link><span class="mobile-menu__no">01</span><span class="mobile-menu__zh">茶单</span><span class="mobile-menu__en">FIVE INFUSIONS</span></a></li>
+        <li><a href="#craft" data-menu-link><span class="mobile-menu__no">02</span><span class="mobile-menu__zh">手作</span><span class="mobile-menu__en">THE HAND &amp; THE LEAF</span></a></li>
+        <li><a href="#ware" data-menu-link><span class="mobile-menu__no">03</span><span class="mobile-menu__zh">茶器</span><span class="mobile-menu__en">OBJECTS FOR THE TABLE</span></a></li>
+        <li><a href="#journal" data-menu-link><span class="mobile-menu__no">04</span><span class="mobile-menu__zh">茶笺</span><span class="mobile-menu__en">NOTES FROM THE HILLS</span></a></li>
+        <li><a href="#reserve" data-menu-link><span class="mobile-menu__no">05</span><span class="mobile-menu__zh">预约</span><span class="mobile-menu__en">RESERVE A SEAT</span></a></li>
+      </ol>
+      <div class="mobile-menu__foot">
+        <p>杭州 · 梅家坞 · 云栖里 17 号<br>每日 10:00 — 21:00</p>
+        <a href="tel:057187650216">0571 · 8765 0216</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__landscape" aria-hidden="true">
+        <svg viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMax slice" focusable="false">
+          <defs>
+            <linearGradient id="hl-far" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#588071" stop-opacity=".38"/>
+              <stop offset=".55" stop-color="#7d9886" stop-opacity=".15"/>
+              <stop offset="1" stop-color="#efe5d1" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="hl-mid" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#31574a" stop-opacity=".46"/>
+              <stop offset="1" stop-color="#1c3d33" stop-opacity=".04"/>
+            </linearGradient>
+            <linearGradient id="hl-near" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#17352c" stop-opacity=".64"/>
+              <stop offset="1" stop-color="#17352c" stop-opacity=".12"/>
+            </linearGradient>
+            <linearGradient id="hl-mist" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#f6eee0" stop-opacity="0"/>
+              <stop offset=".45" stop-color="#f6eee0" stop-opacity=".8"/>
+              <stop offset="1" stop-color="#f6eee0" stop-opacity="0"/>
+            </linearGradient>
+            <filter id="hl-soft" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="5"/>
+            </filter>
+          </defs>
+
+          <!-- pale sun -->
+          <g class="hero-layer" data-depth=".12">
+            <circle cx="1155" cy="255" r="190" fill="#e9dbc2" opacity=".76"/>
+            <circle cx="1155" cy="255" r="190" fill="none" stroke="#c9b99f" stroke-opacity=".45" stroke-width="1"/>
+            <circle cx="1155" cy="255" r="208" fill="none" stroke="#c9b99f" stroke-opacity=".16" stroke-width="1"/>
+          </g>
+
+          <!-- birds -->
+          <g class="hero-layer" data-depth=".34" fill="none" stroke="#17352c" stroke-width="1.4" stroke-linecap="round" opacity=".36">
+            <path d="M1008 320 q8 -8 15 0 q8 -8 16 0"/>
+            <path d="M1052 344 q6 -6 11 0 q6 -6 12 0"/>
+            <path d="M981 352 q5 -5 9 0 q5 -5 10 0"/>
+          </g>
+
+          <!-- far mountains -->
+          <g class="hero-layer" data-depth=".28">
+            <path d="M596 664 C 666 620 706 582 750 559 C 784 541 808 500 834 478 C 858 458 876 430 900 434 C 926 438 940 470 960 492 C 984 518 1004 522 1028 504 C 1054 484 1070 444 1098 414 C 1118 392 1140 370 1164 378 C 1188 386 1202 418 1222 440 C 1246 466 1264 472 1288 454 C 1314 434 1334 406 1360 409 C 1384 412 1404 440 1426 458 C 1444 472 1464 476 1480 460 L 1480 900 L 596 900 Z" fill="url(#hl-far)"/>
+            <path d="M900 434 C 926 438 940 470 960 492 C 984 518 1004 522 1028 504 C 1054 484 1070 444 1098 414 C 1118 392 1140 370 1164 378 C 1188 386 1202 418 1222 440 C 1246 466 1264 472 1288 454 C 1314 434 1334 406 1360 409" fill="none" stroke="#375c4e" stroke-width="1.3" opacity=".24"/>
+            <path d="M646 640 C 700 610 742 565 792 552 C 838 540 868 574 908 590 C 960 610 1000 560 1044 540 C 1090 518 1134 554 1174 580 C 1218 608 1270 570 1318 548 C 1360 528 1410 544 1468 522" fill="none" stroke="#f5ecdc" stroke-width="12" opacity=".22" filter="url(#hl-soft)"/>
+          </g>
+
+          <!-- mid mountains + pavilion + pines -->
+          <g class="hero-layer" data-depth=".56">
+            <path d="M508 748 C 584 702 640 696 694 656 C 742 620 778 594 818 604 C 856 614 886 654 928 648 C 968 642 994 590 1034 568 C 1072 548 1108 584 1142 608 C 1182 636 1220 624 1260 590 C 1292 562 1320 548 1356 572 C 1392 596 1424 572 1480 548 L 1480 900 L 508 900 Z" fill="url(#hl-mid)"/>
+            <path d="M818 604 C 856 614 886 654 928 648 C 968 642 994 590 1034 568 C 1072 548 1108 584 1142 608 C 1182 636 1220 624 1260 590 C 1292 562 1320 548 1356 572" fill="none" stroke="#17352c" stroke-width="1.4" opacity=".26"/>
+            <!-- small pavilion on the ridge -->
+            <g transform="translate(890 608)" fill="none" stroke="#17352c" stroke-width="1.6" stroke-linecap="round" opacity=".48">
+              <path d="M-26 2 Q0 -20 26 2 M-19 2 V19 M19 2 V19 M-30 4 Q0 -11 30 4"/>
+              <path d="M-12 19 H12 M0 2 V-9"/>
+            </g>
+            <!-- pines -->
+            <g fill="none" stroke="#17352c" stroke-linecap="round" opacity=".4">
+              <g transform="translate(1214 600)"><path d="M0 0V-44" stroke-width="2.2"/><path d="M0 -16 l-13 -8 M0 -23 l13 -9 M0 -31 l-11 -8 M0 -37 l10 -7" stroke-width="2"/></g>
+              <g transform="translate(1244 614)"><path d="M0 0V-31" stroke-width="1.8"/><path d="M0 -11 l-10 -6 M0 -17 l10 -6 M0 -24 l-8 -5" stroke-width="1.8"/></g>
+              <g transform="translate(1176 626)"><path d="M0 0V-27" stroke-width="1.6"/><path d="M0 -9 l-8 -5 M0 -15 l8 -5 M0 -21 l-7 -4" stroke-width="1.6"/></g>
+            </g>
+            <!-- mist -->
+            <ellipse cx="892" cy="634" rx="330" ry="30" fill="url(#hl-mist)"/>
+            <ellipse cx="1210" cy="672" rx="290" ry="24" fill="url(#hl-mist)" opacity=".85"/>
+          </g>
+
+          <!-- foreground ridge -->
+          <g class="hero-layer" data-depth=".88">
+            <path d="M628 866 C 694 812 754 800 814 772 C 870 746 904 708 960 714 C 1008 720 1044 758 1088 756 C 1130 754 1162 714 1206 702 C 1254 690 1286 720 1330 735 C 1374 750 1416 718 1480 700 L 1480 900 L 628 900 Z" fill="url(#hl-near)"/>
+            <path d="M814 772 C 870 746 904 708 960 714 C 1008 720 1044 758 1088 756 C 1130 754 1162 714 1206 702 C 1254 690 1286 720 1330 735" fill="none" stroke="#17352c" stroke-width="1.4" opacity=".32"/>
+            <g fill="none" stroke="#17352c" stroke-linecap="round" opacity=".36">
+              <path d="M1410 870 q-10 -42 -24 -62 M1398 828 q-16 -4 -25 -16 M1400 848 q16 -10 26 -26 M1388 806 q7 -12 6 -24 M1368 884 q-4 -32 -16 -48 M1314 884 q6 -28 3 -50 M1318 848 q-12 -2 -20 -12 M1320 857 q11 -8 18 -18" stroke-width="1.7"/>
+            </g>
+          </g>
+
+          <!-- overhanging pine sprig -->
+          <g class="hero-layer" data-depth="1.12" fill="none" stroke="#17352c" stroke-linecap="round">
+            <path d="M1490 54 C 1402 92 1342 102 1262 142" stroke-width="4.2" opacity=".52"/>
+            <path d="M1376 100 C 1346 80 1308 68 1270 67 M1322 119 C 1286 131 1246 132 1208 122 M1420 80 C 1405 100 1370 114 1342 116" stroke-width="1.8" opacity=".44"/>
+            <g fill="#17352c" stroke="none" opacity=".34">
+              <path d="M1268 67 C 1238 42 1206 34 1176 42 C 1198 62 1232 75 1268 67Z"/>
+              <path d="M1208 122 C 1174 105 1144 102 1118 116 C 1144 133 1178 135 1208 122Z"/>
+              <path d="M1342 116 C 1314 96 1284 92 1258 102 C 1282 121 1314 126 1342 116Z"/>
+              <path d="M1314 128 C 1338 112 1366 112 1390 126 C 1366 140 1338 140 1314 128Z"/>
+              <path d="M1428 70 C 1446 46 1470 36 1494 40 L 1494 84 C 1468 86 1446 82 1428 70Z"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="hero__eyebrow"><span>SHANYU TEA HOUSE</span><span class="dot" aria-hidden="true"></span><span>HANGZHOU · EST. 2016</span></p>
+
+          <div class="hero__masthead">
+            <h1 class="hero__title" id="hero-title" aria-label="山屿茶事">
+              <span class="hero-char" style="--i:0" aria-hidden="true">山</span>
+              <span class="hero-char" style="--i:1" aria-hidden="true">屿</span>
+              <span class="hero-char" style="--i:2" aria-hidden="true">茶</span>
+              <span class="hero-char" style="--i:3" aria-hidden="true">事</span>
+            </h1>
+            <span class="seal hero__seal" aria-hidden="true"><span>清</span><span>欢</span></span>
+          </div>
+
+          <div class="hero__body">
+            <p class="hero__lede">在杭州梅家坞的半山之间，<br>以四时茶事为引，备一席山水。</p>
+            <p class="hero__lede hero__lede--sub">五款山场，一方炉火，<br>等一位不赶时间的人。</p>
+            <a class="link-arrow" href="#teas">
+              <span>入席 · 阅五款茶单</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </a>
+            <p class="hero__aside">一席四客 · 每日三席 · 仅接受预约</p>
+          </div>
+        </div>
+
+        <div class="hero__art" role="img" aria-label="水墨远山之前，一盏柴烧茶碗盛着琥珀色茶汤，茶烟从碗中袅袅升起，几片茶叶随风飘过。">
+          <div class="hero__leaf hero__leaf--1" aria-hidden="true">
+            <svg viewBox="0 0 78 36"><path d="M2 23 C22 3 53 3 76 12 C57 34 24 35 2 23Z" fill="#526752"/><path d="M5 23 C26 16 47 13 70 13" fill="none" stroke="#efe5d1" stroke-width="1" opacity=".55"/></svg>
+          </div>
+          <div class="hero__leaf hero__leaf--2" aria-hidden="true">
+            <svg viewBox="0 0 78 36"><path d="M2 23 C22 3 53 3 76 12 C57 34 24 35 2 23Z" fill="#73836a"/><path d="M5 23 C26 16 47 13 70 13" fill="none" stroke="#efe5d1" stroke-width="1" opacity=".45"/></svg>
+          </div>
+          <div class="hero__leaf hero__leaf--3" aria-hidden="true">
+            <svg viewBox="0 0 78 36"><path d="M2 23 C22 3 53 3 76 12 C57 34 24 35 2 23Z" fill="#8b7b56"/><path d="M5 23 C26 16 47 13 70 13" fill="none" stroke="#efe5d1" stroke-width="1" opacity=".4"/></svg>
+          </div>
+
+          <div class="hero__vessel" id="hero-vessel">
+            <svg viewBox="0 0 640 360" focusable="false" aria-hidden="true">
+              <defs>
+                <radialGradient id="hb-tea" cx="38%" cy="32%" r="78%">
+                  <stop offset="0" stop-color="#efc16c"/>
+                  <stop offset=".34" stop-color="#c78636"/>
+                  <stop offset=".72" stop-color="#8e4c20"/>
+                  <stop offset="1" stop-color="#592b13"/>
+                </radialGradient>
+                <linearGradient id="hb-body" x1="0" y1="0" x2=".22" y2="1">
+                  <stop offset="0" stop-color="#515042"/>
+                  <stop offset=".24" stop-color="#2d3730"/>
+                  <stop offset=".6" stop-color="#192923"/>
+                  <stop offset="1" stop-color="#0c1915"/>
+                </linearGradient>
+                <linearGradient id="hb-rim" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#cbb995"/>
+                  <stop offset=".5" stop-color="#9d8c71"/>
+                  <stop offset="1" stop-color="#6b6554"/>
+                </linearGradient>
+              </defs>
+
+              <!-- tea mat -->
+              <g fill="none" stroke="#17352c" opacity=".16">
+                <path d="M24 338 H616"/>
+                <path d="M58 348 H582"/>
+                <path d="M108 357 H532"/>
+                <path d="M146 329 H494" stroke-dasharray="1 12" stroke-width="2"/>
+              </g>
+              <ellipse cx="320" cy="327" rx="268" ry="19" fill="#17352c" opacity=".11"/>
+              <ellipse cx="326" cy="320" rx="226" ry="24" fill="#0f261e" opacity=".18"/>
+
+              <!-- bowl body -->
+              <path d="M80 130 C 96 212 176 301 320 319 C 464 301 544 212 560 130 Z" fill="url(#hb-body)"/>
+              <path d="M106 164 C 141 240 206 285 283 302" fill="none" stroke="#e9d8bb" stroke-width="1.1" opacity=".2"/>
+              <path d="M536 168 C 516 216 486 256 444 286" fill="none" stroke="#e9d8bb" stroke-width="1.1" opacity=".12"/>
+              <!-- glaze flecks -->
+              <g fill="#dbc8a4" opacity=".22">
+                <circle cx="178" cy="214" r="1.3"/><circle cx="204" cy="241" r="1"/><circle cx="253" cy="259" r="1.4"/>
+                <circle cx="300" cy="280" r="1"/><circle cx="360" cy="284" r="1.2"/><circle cx="411" cy="250" r="1.3"/>
+                <circle cx="461" cy="213" r="1"/><circle cx="488" cy="184" r="1.2"/>
+              </g>
+              <!-- foot -->
+              <path d="M262 305 C 278 335 362 335 378 305" fill="none" stroke="#091511" stroke-width="12" stroke-linecap="round" opacity=".58"/>
+              <path d="M252 307 C 280 324 360 324 390 307" fill="none" stroke="#8c7758" stroke-width="2" opacity=".35"/>
+              <!-- kintsugi -->
+              <path d="M507 107 C 486 159 459 220 430 288" fill="none" stroke="#c2a168" stroke-width="1.4" opacity=".72"/>
+              <path d="M470 203 C 456 209 443 211 431 210" fill="none" stroke="#c2a168" stroke-width="1" opacity=".55"/>
+              <!-- maker's seal -->
+              <g transform="translate(422 252) rotate(-8)">
+                <rect width="25" height="25" fill="#a73928" opacity=".9"/>
+                <rect x="3" y="3" width="19" height="19" fill="none" stroke="#f2e6d0" stroke-width=".7" opacity=".7"/>
+                <path d="M12.5 6.5 L18.5 14 H15.6 L19.5 19.5 H5.5 L9.4 14 H6.5 Z" fill="#f2e6d0" opacity=".92"/>
+              </g>
+
+              <!-- rim + interior -->
+              <ellipse cx="320" cy="127" rx="241" ry="61" fill="url(#hb-rim)"/>
+              <ellipse cx="320" cy="123" rx="237" ry="57" fill="#26332c"/>
+              <ellipse cx="320" cy="131" rx="221" ry="49" fill="#14231e"/>
+              <ellipse cx="320" cy="132" rx="207" ry="43" fill="url(#hb-tea)"/>
+              <ellipse cx="320" cy="132" rx="207" ry="43" fill="none" stroke="#e7b96d" stroke-width="1.2" opacity=".4"/>
+              <!-- reflections on tea -->
+              <path d="M204 148 C 261 118 365 108 433 133" fill="none" stroke="#ffe4ad" stroke-width="3.2" stroke-linecap="round" opacity=".36"/>
+              <path d="M356 108 C 388 107 420 114 446 126" fill="none" stroke="#ffe4ad" stroke-width="2" stroke-linecap="round" opacity=".24"/>
+              <ellipse cx="299" cy="121" rx="72" ry="9" fill="#fce1a7" opacity=".14"/>
+              <!-- rim highlights -->
+              <path d="M112 123 C 150 93 222 74 280 70" fill="none" stroke="#e0cdad" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+              <path d="M480 84 C 523 99 545 116 555 133" fill="none" stroke="#e0cdad" stroke-width="2" stroke-linecap="round" opacity=".25"/>
+              <circle id="hero-steam-origin" cx="320" cy="132" r="1" fill="none"/>
+            </svg>
+          </div>
+
+          <canvas class="hero__canvas" id="hero-canvas" aria-hidden="true"></canvas>
+
+          <p class="hero__art-note">松风入盏，山色可饮。<span>BREWED SLOWLY · SINCE 2016</span></p>
+          <p class="hero__coords" aria-hidden="true"><span>30°14′ N</span><span>120°07′ E</span><span>梅家坞 · 168m</span></p>
+        </div>
+      </div>
+
+      <div class="hero__foot">
+        <p><span>自 2016</span> · 只做时令茶</p>
+        <a href="#prologue" class="scroll-cue"><span>向下阅卷</span><span class="scroll-cue__line" aria-hidden="true"></span></a>
+        <p>一壶 · 四客 · 半日闲</p>
+      </div>
+    </section>
+
+    <!-- ============================== PROLOGUE ============================== -->
+    <section class="prologue" id="prologue" aria-labelledby="prologue-title">
+      <div class="container prologue__inner">
+        <div class="prologue__lead reveal">
+          <p class="eyebrow">卷首 <span>PROLOGUE</span></p>
+          <h2 class="prologue__title" id="prologue-title">山不必高，<br>有雾则远。</h2>
+          <p class="prologue__title-sub">茶不必名，有味则长。</p>
+        </div>
+        <div class="prologue__body reveal" data-delay="1">
+          <p class="prologue__leadtext">山屿茶事，隐于杭州梅家坞的半山之间。院中一株老桂，檐下一方石台；晴时看山，雨时听水，水沸了便吃茶。</p>
+          <p>我们不追逐稀有的名字，只循着节气与山场，去寻那些被认真对待的叶子。茶单上的五款茶，来自五处风土，也对应五种不同的性情。每一次冲泡，都是一场小型的相遇。</p>
+          <div class="prologue__facts">
+            <div><span>01</span><strong>五款山场</strong><small>龙井 · 白毫 · 肉桂 · 单丛 · 熟普</small></div>
+            <div><span>02</span><strong>每日三席</strong><small>一席四客，半日只候一桌</small></div>
+            <div><span>03</span><strong>四时有信</strong><small>春采、夏晾、秋焙、冬藏</small></div>
+          </div>
+          <a class="link-arrow" href="#craft">
+            <span>看一片叶子的五重手意</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+          </a>
+        </div>
+        <div class="prologue__mark reveal" data-delay="2" aria-hidden="true">
+          <span class="seal"><span>山</span><span>屿</span></span>
+          <p>一碗清欢，<br>四时有信。</p>
+          <svg viewBox="0 0 150 110" class="prologue__contour" focusable="false">
+            <path d="M4 87 Q30 68 47 72 Q63 76 80 47 Q93 25 108 37 Q121 48 132 65 Q140 78 146 75" fill="none" stroke="currentColor" stroke-width="1"/>
+            <path d="M14 97 Q39 79 55 83 Q72 87 89 61 Q101 44 112 54 Q123 65 137 84" fill="none" stroke="currentColor" stroke-width=".7" opacity=".65"/>
+            <path d="M28 103 Q48 93 62 94 Q78 96 93 76" fill="none" stroke="currentColor" stroke-width=".5" opacity=".45"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== 01 TEAS ============================== -->
+    <section class="teas section" id="teas" aria-labelledby="teas-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-index"><span>01</span><span>茶单</span><span class="en">FIVE INFUSIONS</span></p>
+          <div class="section-head__row">
+            <h2 id="teas-title">五款山场，<br><em>一席四时。</em></h2>
+            <div class="section-head__note">
+              <p>从狮峰的晨雾到乌岽的蜜兰，从一盏杏黄到一注酒红。向下慢行，汤色会替山场说话。</p>
+              <p class="small-en">SCROLL TO CHANGE THE LIQUOR</p>
+            </div>
+          </div>
+        </header>
+
+        <div class="tea-stage" id="tea-stage">
+          <aside class="tea-sticky-col" aria-label="当前茶品">
+            <div class="tea-display" id="tea-display">
+              <div class="tea-moon" aria-hidden="true">
+                <svg viewBox="0 0 440 440" class="tea-moon__svg" focusable="false">
+                  <defs>
+                    <linearGradient id="tm-rim" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#ddd5c1"/>
+                      <stop offset=".48" stop-color="#b6b8a6"/>
+                      <stop offset="1" stop-color="#7c8d7d"/>
+                    </linearGradient>
+                    <radialGradient id="tm-liquid" cx="37%" cy="31%" r="78%">
+                      <stop offset="0" id="tm-light" stop-color="#f0c977"/>
+                      <stop offset=".48" id="tm-mid" stop-color="#c38a3f"/>
+                      <stop offset="1" id="tm-edge" stop-color="#7b4b22"/>
+                    </radialGradient>
+                    <clipPath id="tm-clip"><circle cx="220" cy="220" r="154"/></clipPath>
+                  </defs>
+                  <circle cx="220" cy="220" r="203" fill="#e3d4bc" opacity=".5"/>
+                  <circle cx="220" cy="220" r="195" fill="none" stroke="#17352c" stroke-opacity=".24" stroke-width=".8"/>
+                  <circle cx="220" cy="220" r="181" fill="url(#tm-rim)"/>
+                  <circle cx="220" cy="220" r="168" fill="#f5efdf"/>
+                  <g clip-path="url(#tm-clip)">
+                    <circle cx="220" cy="220" r="154" fill="url(#tm-liquid)"/>
+                    <ellipse cx="168" cy="155" rx="84" ry="47" fill="#fff6dd" opacity=".18" transform="rotate(-25 168 155)"/>
+                    <g fill="none" stroke="#fff2d8" stroke-width=".9" opacity=".45">
+                      <circle cx="220" cy="220" r="50"/>
+                      <circle cx="220" cy="220" r="85"/>
+                      <circle cx="220" cy="220" r="120"/>
+                    </g>
+                    <path d="M298 262 C 316 246 340 247 355 253 C 340 269 318 276 298 262Z" fill="#3d5745" opacity=".78"/>
+                    <path d="M301 262 C 317 257 333 254 347 255" fill="none" stroke="#f3e6ce" stroke-width=".8" opacity=".45"/>
+                    <path d="M132 283 C 187 319 286 329 338 293" fill="none" stroke="#fff0cf" stroke-width="2.2" opacity=".22" stroke-linecap="round"/>
+                    <ellipse cx="265" cy="288" rx="62" ry="18" fill="#3f2110" opacity=".16"/>
+                  </g>
+                  <g fill="none" stroke="#fff8e9" stroke-linecap="round">
+                    <path d="M83 220 C 83 143 145 82 222 82" stroke-width="2.2" opacity=".58"/>
+                    <path d="M101 127 C 133 95 171 81 206 80" stroke-width="1" opacity=".42"/>
+                    <path d="M343 317 C 314 340 274 354 236 356" stroke-width="1.5" opacity=".22"/>
+                  </g>
+                  <circle cx="220" cy="220" r="187" fill="none" stroke="#17352c" stroke-opacity=".18" stroke-width=".8" stroke-dasharray="1 9" stroke-linecap="round"/>
+                </svg>
+                <span class="seal seal--sm tea-moon__stamp"><span>观</span><span>汤</span></span>
+              </div>
+
+              <div class="tea-info" id="tea-info">
+                <p class="tea-info__top"><span id="tea-info-ordinal">壹</span><span class="tea-info__slash">/</span><span>伍</span><span id="tea-info-en">PRE-QINGMING LONGJING</span></p>
+                <h3 id="tea-info-name">明前龙井</h3>
+                <p class="tea-info__liquor"><span class="tea-swatch" id="tea-swatch"></span><span id="tea-info-liquor">汤色 · 杏黄明净</span></p>
+                <p class="tea-info__note" id="tea-info-note">清明前七日，只取一芽一叶初展。入口是鲜嫩栗仁、微火炒豆与一缕清兰，回甘里带着山泉的凉。</p>
+                <dl class="tea-info__facts">
+                  <div><dt>山场</dt><dd id="tea-info-region">浙江 · 杭州 · 狮峰山</dd></div>
+                  <div><dt>海拔</dt><dd id="tea-info-altitude">280 m · 群体种</dd></div>
+                  <div><dt>火候</dt><dd id="tea-info-roast">手工辉锅 · 文火收香</dd></div>
+                  <div><dt>风味</dt><dd id="tea-info-notes">嫩栗 · 炒豆 · 清兰 · 回甘</dd></div>
+                </dl>
+                <p class="tea-info__price" id="tea-info-price">¥168 <span>/ 泡</span></p>
+              </div>
+            </div>
+            <p class="tea-sticky__aside">一席可选两款，由茶师依当日气候与口味安排。<span>TWO INFUSIONS PER SEAT</span></p>
+          </aside>
+
+          <div class="tea-list">
+            <nav class="tea-jumps" aria-label="快速选择茶品">
+              <span class="tea-jumps__label">选茶 <i>SELECT</i></span>
+              <a class="tea-jump" href="#tea-longjing" data-tea-jump="0" aria-current="true">明前龙井</a>
+              <a class="tea-jump" href="#tea-baihao" data-tea-jump="1">福鼎白毫</a>
+              <a class="tea-jump" href="#tea-rougui" data-tea-jump="2">武夷肉桂</a>
+              <a class="tea-jump" href="#tea-dancong" data-tea-jump="3">凤凰单丛</a>
+              <a class="tea-jump" href="#tea-puer" data-tea-jump="4">古树熟普</a>
+            </nav>
+
+            <article class="tea-entry is-active" id="tea-longjing" data-tea-entry="0" aria-labelledby="tea-name-0">
+              <div class="tea-entry__head">
+                <span class="tea-entry__num" aria-hidden="true">一</span>
+                <div>
+                  <p class="tea-entry__en">PRE-QINGMING LONGJING <span>·</span> GREEN TEA</p>
+                  <h3 id="tea-name-0">明前龙井</h3>
+                </div>
+              </div>
+              <p class="tea-entry__lead">清明前七日，狮峰山晨雾未散。茶农采下一芽一叶初展，竹篓不过夜；摊青四小时，一锅只炒三两。入口是鲜嫩栗仁、微火炒豆与一缕清兰，回甘里带着山泉的凉。</p>
+              <dl class="tea-entry__specs">
+                <div><dt>山场</dt><dd>浙江 · 杭州 · 狮峰山</dd></div>
+                <div><dt>海拔</dt><dd>280 米 · 群体种</dd></div>
+                <div><dt>火候</dt><dd>手工辉锅 · 文火收香</dd></div>
+                <div><dt>风味</dt><dd>嫩栗、炒豆、清兰、回甘</dd></div>
+                <div><dt>汤色</dt><dd><span class="tea-dot" style="--dot:#c9943e"></span>杏黄明净</dd></div>
+              </dl>
+              <div class="tea-entry__foot"><span class="tea-entry__price">¥168 <small>/ 泡</small></span><span class="tea-entry__chip">一席二泡 · 80℃ 蟹眼水</span></div>
+              <svg class="tea-entry__glyph" viewBox="0 0 220 220" aria-hidden="true" focusable="false">
+                <circle cx="110" cy="110" r="92" fill="none" stroke="currentColor" stroke-width=".8" stroke-dasharray="1 10"/>
+                <path d="M28 150 Q62 112 91 124 Q117 135 145 94 Q166 64 194 91" fill="none" stroke="currentColor" stroke-width="1.2"/>
+                <path d="M46 164 Q79 127 107 142 Q139 160 171 119" fill="none" stroke="currentColor" stroke-width=".8" opacity=".65"/>
+                <path d="M72 180 Q100 148 127 160 Q153 172 184 140" fill="none" stroke="currentColor" stroke-width=".6" opacity=".4"/>
+              </svg>
+            </article>
+
+            <article class="tea-entry" id="tea-baihao" data-tea-entry="1" aria-labelledby="tea-name-1">
+              <div class="tea-entry__head">
+                <span class="tea-entry__num" aria-hidden="true">二</span>
+                <div>
+                  <p class="tea-entry__en">FUDING SILVER NEEDLE <span>·</span> WHITE TEA</p>
+                  <h3 id="tea-name-1">福鼎白毫</h3>
+                </div>
+              </div>
+              <p class="tea-entry__lead">只取肥壮单芽，薄摊竹匾，借太姥山晨光与海风萎凋。不炒不揉，是最接近一片叶子本来样子的茶。三年内清饮如槐花蜜露，五载之后煮饮，有温柔的陈香。</p>
+              <dl class="tea-entry__specs">
+                <div><dt>山场</dt><dd>福建 · 福鼎 · 太姥山</dd></div>
+                <div><dt>海拔</dt><dd>620 米 · 头春单芽</dd></div>
+                <div><dt>火候</dt><dd>日光萎凋 · 不炒不揉</dd></div>
+                <div><dt>风味</dt><dd>槐花、蜜露、毫香、清甜</dd></div>
+                <div><dt>汤色</dt><dd><span class="tea-dot" style="--dot:#dfc37c"></span>浅杏黄</dd></div>
+              </dl>
+              <div class="tea-entry__foot"><span class="tea-entry__price">¥148 <small>/ 泡</small></span><span class="tea-entry__chip">三年陈 · 90℃ 缓注</span></div>
+              <svg class="tea-entry__glyph" viewBox="0 0 220 220" aria-hidden="true" focusable="false">
+                <circle cx="110" cy="110" r="92" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="2 7" opacity=".2"/>
+                <path d="M68 164 Q100 115 116 62 Q136 112 163 160 Z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+                <path d="M90 144 Q118 147 143 141 M99 126 Q119 129 136 124 M110 104 Q123 107 131 102" fill="none" stroke="currentColor" stroke-width=".7" opacity=".7"/>
+              </svg>
+            </article>
+
+            <article class="tea-entry" id="tea-rougui" data-tea-entry="2" aria-labelledby="tea-name-2">
+              <div class="tea-entry__head">
+                <span class="tea-entry__num" aria-hidden="true">三</span>
+                <div>
+                  <p class="tea-entry__en">WUYI ROCK OOLONG <span>·</span> ROUGUI</p>
+                  <h3 id="tea-name-2">武夷肉桂</h3>
+                </div>
+              </div>
+              <p class="tea-entry__lead">正岩坑涧，日照短，苔藓厚。五月采开面三叶，荔枝炭三道文火，退火三月方出窖。中足火不夺桂皮辛香，反而把山场的清凉感留在尾水，岩骨与花香并存。</p>
+              <dl class="tea-entry__specs">
+                <div><dt>山场</dt><dd>福建 · 武夷山 · 慧苑坑</dd></div>
+                <div><dt>海拔</dt><dd>360 米 · 正岩老丛</dd></div>
+                <div><dt>火候</dt><dd>荔枝炭焙 · 三道文火</dd></div>
+                <div><dt>风味</dt><dd>桂皮、熟果、兰底、岩韵</dd></div>
+                <div><dt>汤色</dt><dd><span class="tea-dot" style="--dot:#b05f2a"></span>橙红透亮</dd></div>
+              </dl>
+              <div class="tea-entry__foot"><span class="tea-entry__price">¥228 <small>/ 泡</small></span><span class="tea-entry__chip">退火三月 · 98℃ 沸水快出</span></div>
+              <svg class="tea-entry__glyph" viewBox="0 0 220 220" aria-hidden="true" focusable="false">
+                <circle cx="110" cy="110" r="92" fill="none" stroke="currentColor" stroke-width=".8"/>
+                <path d="M34 160 L76 102 L100 128 L132 76 L165 122 L188 108 L188 178 L34 178 Z" fill="none" stroke="currentColor" stroke-width="1.1"/>
+                <path d="M57 154 L85 126 L110 149 M108 128 L135 98 L156 122" fill="none" stroke="currentColor" stroke-width=".7" opacity=".65"/>
+                <circle cx="164" cy="62" r="20" fill="none" stroke="currentColor" stroke-width=".7" opacity=".55"/>
+              </svg>
+            </article>
+
+            <article class="tea-entry" id="tea-dancong" data-tea-entry="3" aria-labelledby="tea-name-3">
+              <div class="tea-entry__head">
+                <span class="tea-entry__num" aria-hidden="true">四</span>
+                <div>
+                  <p class="tea-entry__en">PHOENIX DANCONG <span>·</span> HONEY ORCHID</p>
+                  <h3 id="tea-name-3">凤凰单丛</h3>
+                </div>
+              </div>
+              <p class="tea-entry__lead">乌岽村的老茶树，单株采摘、单株制作，一树一味。午后炭焙，瓷罐藏香。沸水高冲，蜜兰香先起，随后是海拔千米的清冷山韵，杏仁微苦化作悠长喉甘。</p>
+              <dl class="tea-entry__specs">
+                <div><dt>山场</dt><dd>广东 · 潮州 · 乌岽山</dd></div>
+                <div><dt>海拔</dt><dd>1,080 米 · 蜜兰香单株</dd></div>
+                <div><dt>火候</dt><dd>炭焙两次 · 退火一季</dd></div>
+                <div><dt>风味</dt><dd>蜜兰、山韵、杏仁、喉甘</dd></div>
+                <div><dt>汤色</dt><dd><span class="tea-dot" style="--dot:#d19a3e"></span>金黄澄澈</dd></div>
+              </dl>
+              <div class="tea-entry__foot"><span class="tea-entry__price">¥198 <small>/ 泡</small></span><span class="tea-entry__chip">老丛单株 · 100℃ 高冲</span></div>
+              <svg class="tea-entry__glyph" viewBox="0 0 220 220" aria-hidden="true" focusable="false">
+                <circle cx="110" cy="110" r="92" fill="none" stroke="currentColor" stroke-width=".8" stroke-dasharray="5 6" opacity=".55"/>
+                <path d="M40 160 Q70 98 104 74 Q126 59 144 90 Q155 110 177 102" fill="none" stroke="currentColor" stroke-width="1.2"/>
+                <path d="M106 76 Q92 104 106 136 Q124 102 106 76 Z M142 94 Q131 118 148 136 Q159 112 142 94 Z M74 108 Q57 128 67 152 Q85 134 74 108 Z" fill="none" stroke="currentColor" stroke-width=".8" opacity=".75"/>
+              </svg>
+            </article>
+
+            <article class="tea-entry" id="tea-puer" data-tea-entry="4" aria-labelledby="tea-name-4">
+              <div class="tea-entry__head">
+                <span class="tea-entry__num" aria-hidden="true">五</span>
+                <div>
+                  <p class="tea-entry__en">ANCIENT TREE RIPE PU'ER <span>·</span> 2019</p>
+                  <h3 id="tea-name-4">古树熟普</h3>
+                </div>
+              </div>
+              <p class="tea-entry__lead">百年古树春料，小堆离地发酵，入陶缸在昆明干仓静放七年。茶汤稠滑，有红枣煮水的温甜，也有老木与糯米的沉静。适合围炉，亦宜雨夜独饮。</p>
+              <dl class="tea-entry__specs">
+                <div><dt>山场</dt><dd>云南 · 西双版纳 · 勐海</dd></div>
+                <div><dt>海拔</dt><dd>1,600 米 · 古树春料</dd></div>
+                <div><dt>火候</dt><dd>渥堆发酵 · 干仓陈化</dd></div>
+                <div><dt>风味</dt><dd>枣香、糯甜、木质、稠滑</dd></div>
+                <div><dt>汤色</dt><dd><span class="tea-dot" style="--dot:#792e20"></span>琥珀酒红</dd></div>
+              </dl>
+              <div class="tea-entry__foot"><span class="tea-entry__price">¥238 <small>/ 泡</small></span><span class="tea-entry__chip">七年干仓 · 100℃ 醒茶两道</span></div>
+              <svg class="tea-entry__glyph" viewBox="0 0 220 220" aria-hidden="true" focusable="false">
+                <circle cx="110" cy="110" r="92" fill="none" stroke="currentColor" stroke-width=".8" opacity=".65"/>
+                <circle cx="110" cy="110" r="68" fill="none" stroke="currentColor" stroke-width=".8" opacity=".45"/>
+                <circle cx="110" cy="110" r="44" fill="none" stroke="currentColor" stroke-width=".8" opacity=".3"/>
+                <path d="M58 122 C 80 92 130 92 162 118 M74 144 C 96 122 128 122 150 142 M94 158 C 108 147 122 147 134 158" fill="none" stroke="currentColor" stroke-width="1" opacity=".65"/>
+              </svg>
+            </article>
+
+            <p class="sr-only" id="tea-live" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== 02 CRAFT ============================== -->
+    <section class="craft section" id="craft" aria-labelledby="craft-title">
+      <div class="container craft__container">
+        <header class="section-head section-head--light reveal">
+          <p class="section-index"><span>02</span><span>手作</span><span class="en">THE HAND &amp; THE LEAF</span></p>
+          <div class="section-head__row">
+            <h2 id="craft-title">一片叶子，<br><em>五重手意。</em></h2>
+            <div class="section-head__note">
+              <p>好茶不是被制造出来的，是被照看出来的。从枝头到茶盏，要走过五道缓慢的手艺，也要走过一段不肯催促的时间。</p>
+              <p class="small-en">FIVE STAGES · FIVE SECONDS EACH</p>
+            </div>
+          </div>
+        </header>
+
+        <div class="craft__stage" id="craft-stage" role="group" aria-roledescription="制茶工序轮播" aria-label="五道制茶工序，每五秒自动流转">
+          <div class="craft__visual">
+            <div class="craft__art-stack" aria-hidden="true">
+              <!-- 01 采青 -->
+              <figure class="craft-art is-active" data-craft-art="0">
+                <svg viewBox="0 0 480 480" focusable="false">
+                  <defs>
+                    <radialGradient id="cf1-glow" cx="50%" cy="44%" r="60%">
+                      <stop offset="0" stop-color="#376856" stop-opacity=".65"/>
+                      <stop offset="1" stop-color="#17352c" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="cf1-leaf" x1="0" y1="1" x2="1" y2="0">
+                      <stop offset="0" stop-color="#3d6051"/>
+                      <stop offset=".5" stop-color="#789885"/>
+                      <stop offset="1" stop-color="#c2d1b8"/>
+                    </linearGradient>
+                    <linearGradient id="cf1-leaf2" x1="0" y1="1" x2="1" y2="0">
+                      <stop offset="0" stop-color="#345648"/>
+                      <stop offset="1" stop-color="#9bb49d"/>
+                    </linearGradient>
+                  </defs>
+                  <circle cx="240" cy="240" r="218" fill="url(#cf1-glow)"/>
+                  <circle cx="240" cy="240" r="214" fill="none" stroke="#eadcc3" stroke-width=".8" opacity=".3"/>
+                  <circle cx="240" cy="240" r="226" fill="none" stroke="#eadcc3" stroke-width=".6" opacity=".16" stroke-dasharray="1 8"/>
+                  <g fill="none" stroke="#eadcc3" stroke-width="1.2" opacity=".5">
+                    <circle cx="112" cy="182" r="10"/>
+                    <circle cx="121" cy="170" r="3"/>
+                    <circle cx="403" cy="212" r="6"/>
+                    <circle cx="380" cy="312" r="8"/>
+                  </g>
+                  <path d="M89 350 C 110 229 209 118 373 67" fill="none" stroke="#eadcc3" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="2 10" opacity=".42"/>
+                  <g class="cf-sway">
+                    <path d="M132 391 C 178 331 228 283 284 222 C 315 188 346 145 376 96" fill="none" stroke="#eadcc3" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M199 312 C 177 283 153 256 116 237 C 145 219 180 226 209 250 C 223 266 224 288 213 305 Z" fill="url(#cf1-leaf2)"/>
+                    <path d="M230 278 C 239 237 268 199 307 184 C 302 224 285 256 254 280 C 244 287 235 286 230 278Z" fill="url(#cf1-leaf)"/>
+                    <path d="M276 222 C 266 190 274 148 299 122 C 320 157 322 190 300 224 C 290 233 280 231 276 222Z" fill="url(#cf1-leaf2)"/>
+                    <path d="M317 181 C 341 169 377 177 405 201 C 370 220 340 218 322 199 C 316 193 315 186 317 181Z" fill="url(#cf1-leaf)"/>
+                    <path d="M348 143 C 361 115 386 95 412 94 C 411 121 390 147 364 156Z" fill="url(#cf1-leaf2)"/>
+                    <path d="M372 101 C 379 79 396 64 417 61 C 417 82 404 103 385 110Z" fill="#cbd7bd"/>
+                    <g fill="none" stroke="#f2e7d3" stroke-width="1" opacity=".36" stroke-linecap="round">
+                      <path d="M209 250 C 204 272 208 291 210 303"/>
+                      <path d="M307 184 C 291 215 274 249 249 271"/>
+                      <path d="M299 122 C 294 159 293 193 295 219"/>
+                      <path d="M405 201 C 376 202 347 194 327 186"/>
+                      <path d="M412 94 C 391 111 375 133 361 146"/>
+                    </g>
+                  </g>
+                  <g fill="none" stroke="#eadcc3" opacity=".42" stroke-width="1">
+                    <path d="M80 290 q18 4 29 17 M394 345 q-13 12 -29 19"/>
+                  </g>
+                </svg>
+              </figure>
+
+              <!-- 02 萎凋 -->
+              <figure class="craft-art" data-craft-art="1">
+                <svg viewBox="0 0 480 480" focusable="false">
+                  <defs>
+                    <radialGradient id="cf2-glow" cx="50%" cy="44%" r="60%">
+                      <stop offset="0" stop-color="#356554" stop-opacity=".65"/>
+                      <stop offset="1" stop-color="#17352c" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="cf2-leaf" x1="0" y1="1" x2="1" y2="0">
+                      <stop offset="0" stop-color="#375c4d"/>
+                      <stop offset="1" stop-color="#a1b69d"/>
+                    </linearGradient>
+                    <clipPath id="cf2-tray"><ellipse cx="240" cy="286" rx="168" ry="66"/></clipPath>
+                  </defs>
+                  <circle cx="240" cy="240" r="218" fill="url(#cf2-glow)"/>
+                  <circle cx="240" cy="240" r="214" fill="none" stroke="#eadcc3" stroke-width=".8" opacity=".3"/>
+                  <g class="cf-sun" fill="none" stroke="#d3b47c" opacity=".5" stroke-width="1.2">
+                    <circle cx="380" cy="104" r="28"/>
+                    <path d="M380 57 V43 M380 165 V151 M333 104 H319 M441 104 H427 M347 71 l-10 -10 M423 137 l10 10 M413 71 l10 -10 M347 137 l-10 10"/>
+                  </g>
+                  <g class="cf-wind" fill="none" stroke="#eadcc3" stroke-width="1.4" stroke-linecap="round" opacity=".44">
+                    <path d="M62 148 C 118 119 162 127 197 143 C 225 156 252 154 276 140"/>
+                    <path d="M79 184 C 126 160 165 164 196 179"/>
+                    <path d="M315 190 C 355 175 391 182 419 202"/>
+                  </g>
+                  <g fill="#a1b69d" opacity=".55">
+                    <path d="M289 132 C 299 116 320 109 332 116 C 323 130 303 137 289 132Z" transform="rotate(-16 310 122)"/>
+                    <path d="M106 214 C 95 198 97 180 107 170 C 118 181 119 201 106 214Z"/>
+                    <path d="M402 247 C 413 231 431 224 442 228 C 434 242 416 251 402 247Z"/>
+                  </g>
+                  <ellipse cx="240" cy="311" rx="177" ry="32" fill="#091d17" opacity=".45"/>
+                  <ellipse cx="240" cy="286" rx="178" ry="74" fill="#193f33" stroke="#e3d3b7" stroke-width="2"/>
+                  <ellipse cx="240" cy="278" rx="162" ry="62" fill="#254c3e" stroke="#bfae92" stroke-width="1" opacity=".85"/>
+                  <g clip-path="url(#cf2-tray)" fill="none" stroke="#e1d0b4" opacity=".2" stroke-width="1">
+                    <path d="M72 286 Q240 226 408 286"/>
+                    <path d="M84 264 Q240 205 396 264"/>
+                    <path d="M100 306 Q240 253 380 306"/>
+                    <path d="M92 240 Q240 191 388 240"/>
+                    <path d="M144 218 Q240 200 336 218"/>
+                    <path d="M240 225 V335"/>
+                  </g>
+                  <g>
+                    <path d="M129 276 C 144 249 177 240 206 250 C 194 273 161 291 129 276Z" fill="url(#cf2-leaf)"/>
+                    <path d="M251 256 C 272 239 308 239 333 257 C 308 276 275 276 251 256Z" fill="url(#cf2-leaf)"/>
+                    <path d="M173 308 C 190 287 225 283 253 300 C 229 316 196 323 173 308Z" fill="url(#cf2-leaf)"/>
+                    <path d="M285 300 C 302 283 333 281 356 295 C 337 312 307 314 285 300Z" fill="url(#cf2-leaf)"/>
+                    <path d="M92 264 C 112 247 139 248 159 262 C 138 277 112 280 92 264Z" fill="url(#cf2-leaf)" opacity=".75"/>
+                    <g fill="none" stroke="#f1e5cf" stroke-width=".8" opacity=".32" stroke-linecap="round">
+                      <path d="M139 272 Q165 263 193 253"/><path d="M262 256 Q292 253 320 256"/>
+                      <path d="M185 305 Q217 299 243 300"/><path d="M295 297 Q321 295 345 295"/>
+                    </g>
+                  </g>
+                  <path d="M68 333 C 107 377 372 386 416 330" fill="none" stroke="#eadcc3" stroke-width="1" opacity=".2" stroke-linecap="round"/>
+                </svg>
+              </figure>
+
+              <!-- 03 摇青 -->
+              <figure class="craft-art" data-craft-art="2">
+                <svg viewBox="0 0 480 480" focusable="false">
+                  <defs>
+                    <radialGradient id="cf3-glow" cx="50%" cy="45%" r="60%">
+                      <stop offset="0" stop-color="#376856" stop-opacity=".65"/>
+                      <stop offset="1" stop-color="#17352c" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="cf3-leaf" x1="0" y1="1" x2="1" y2="0">
+                      <stop offset="0" stop-color="#375c4d"/>
+                      <stop offset="1" stop-color="#a7baa2"/>
+                    </linearGradient>
+                    <clipPath id="cf3-basket"><ellipse cx="240" cy="250" rx="133" ry="48"/></clipPath>
+                  </defs>
+                  <circle cx="240" cy="240" r="218" fill="url(#cf3-glow)"/>
+                  <circle cx="240" cy="240" r="214" fill="none" stroke="#eadcc3" stroke-width=".8" opacity=".3"/>
+                  <g class="cf-motion" fill="none" stroke="#eadcc3" stroke-linecap="round" opacity=".42">
+                    <path d="M64 302 C 20 229 58 122 155 82" stroke-width="1.6" stroke-dasharray="3 11"/>
+                    <path d="M411 295 C 468 223 426 120 327 75" stroke-width="1.6" stroke-dasharray="3 11"/>
+                    <path d="M108 388 C 211 430 337 416 407 361" stroke-width="1.2" stroke-dasharray="2 10"/>
+                  </g>
+                  <g fill="#c8ad77" opacity=".55">
+                    <circle cx="98" cy="202" r="3"/><circle cx="384" cy="188" r="2.6"/><circle cx="364" cy="376" r="2.2"/>
+                  </g>
+                  <g transform="rotate(-11 240 250)">
+                    <path d="M104 242 Q240 310 376 242" fill="none" stroke="#eadcc3" stroke-width="1" opacity=".35"/>
+                    <ellipse cx="240" cy="250" rx="154" ry="65" fill="#193f33" stroke="#e6d5b9" stroke-width="2"/>
+                    <ellipse cx="240" cy="243" rx="140" ry="53" fill="#0e2b23" stroke="#b3a186" stroke-width="1.2"/>
+                    <g clip-path="url(#cf3-basket)" fill="none" stroke="#d9c5a3" opacity=".2" stroke-width="1">
+                      <ellipse cx="240" cy="243" rx="132" ry="44"/>
+                      <ellipse cx="240" cy="243" rx="102" ry="32"/>
+                      <ellipse cx="240" cy="243" rx="68" ry="20"/>
+                      <path d="M110 243 H370 M130 210 L350 276 M350 210 L130 276 M150 188 L330 298 M330 188 L150 298"/>
+                    </g>
+                    <g>
+                      <path d="M123 246 C 143 221 177 219 204 234 C 186 256 152 264 123 246Z" fill="url(#cf3-leaf)"/>
+                      <path d="M240 212 C 263 194 298 198 320 218 C 295 234 264 231 240 212Z" fill="url(#cf3-leaf)"/>
+                      <path d="M172 271 C 193 250 229 248 254 264 C 231 282 198 287 172 271Z" fill="url(#cf3-leaf)"/>
+                      <path d="M271 254 C 292 236 323 237 346 253 C 322 271 294 272 271 254Z" fill="url(#cf3-leaf)"/>
+                      <path d="M68 232 C 103 227 122 198 154 190" fill="none" stroke="#eadcc3" stroke-width="9" stroke-linecap="round"/>
+                      <path d="M412 232 C 377 227 358 198 326 190" fill="none" stroke="#eadcc3" stroke-width="9" stroke-linecap="round"/>
+                      <path d="M68 232 C 103 227 122 198 154 190" fill="none" stroke="#bda887" stroke-width="1.2" opacity=".6"/>
+                      <path d="M412 232 C 377 227 358 198 326 190" fill="none" stroke="#bda887" stroke-width="1.2" opacity=".6"/>
+                    </g>
+                  </g>
+                </svg>
+              </figure>
+
+              <!-- 04 焙火 -->
+              <figure class="craft-art" data-craft-art="3">
+                <svg viewBox="0 0 480 480" focusable="false">
+                  <defs>
+                    <radialGradient id="cf4-glow" cx="50%" cy="62%" r="58%">
+                      <stop offset="0" stop-color="#6b4a2e" stop-opacity=".68"/>
+                      <stop offset=".55" stop-color="#2e4638" stop-opacity=".2"/>
+                      <stop offset="1" stop-color="#17352c" stop-opacity="0"/>
+                    </radialGradient>
+                    <radialGradient id="cf4-fire" cx="50%" cy="56%" r="62%">
+                      <stop offset="0" stop-color="#ffd997"/>
+                      <stop offset=".28" stop-color="#e98e45"/>
+                      <stop offset=".62" stop-color="#b53c26"/>
+                      <stop offset="1" stop-color="#6f2318" stop-opacity=".15"/>
+                    </radialGradient>
+                    <clipPath id="cf4-basket-clip">
+                      <path d="M130 153 C 132 205 140 252 156 278 C 198 293 282 293 324 278 C 340 252 348 205 350 153 Z"/>
+                    </clipPath>
+                  </defs>
+                  <circle cx="240" cy="240" r="218" fill="url(#cf4-glow)"/>
+                  <circle cx="240" cy="240" r="214" fill="none" stroke="#eadcc3" stroke-width=".8" opacity=".3"/>
+                  <circle class="cf-ember-glow" cx="240" cy="350" r="126" fill="url(#cf4-fire)" opacity=".6"/>
+                  <g class="cf-heat" fill="none" stroke="#eadcc3" stroke-linecap="round" opacity=".38">
+                    <path d="M198 105 C 183 84 209 72 193 49" stroke-width="1.5"/>
+                    <path d="M246 97 C 228 73 257 59 240 34" stroke-width="1.2"/>
+                    <path d="M292 110 C 279 89 299 77 287 55" stroke-width="1.4"/>
+                  </g>
+                  <!-- roasting basket -->
+                  <path d="M130 153 C 132 205 140 252 156 278 C 198 293 282 293 324 278 C 340 252 348 205 350 153 Z" fill="#21483b" stroke="#e5d5b9" stroke-width="1.8"/>
+                  <g clip-path="url(#cf4-basket-clip)" fill="none" stroke="#e0ceb2" opacity=".2" stroke-width="1">
+                    <path d="M134 177 Q240 205 346 177"/><path d="M137 206 Q240 234 343 206"/>
+                    <path d="M143 235 Q240 262 337 235"/><path d="M151 263 Q240 287 329 263"/>
+                    <path d="M162 153 L169 279 M193 155 L197 288 M224 155 L224 291 M256 155 L258 291 M287 155 L292 288 M317 154 L312 279"/>
+                  </g>
+                  <ellipse cx="240" cy="153" rx="110" ry="23" fill="#2e5546" stroke="#e5d5b9" stroke-width="1.6"/>
+                  <ellipse cx="240" cy="155" rx="92" ry="14" fill="#102c24" stroke="#bca889" stroke-width=".8"/>
+                  <g fill="#92a88f">
+                    <path d="M169 153 C 180 140 198 137 214 145 C 202 158 183 161 169 153Z"/>
+                    <path d="M227 150 C 240 137 261 138 275 150 C 259 161 241 162 227 150Z"/>
+                    <path d="M283 153 C 293 142 309 142 320 151 C 309 161 294 162 283 153Z"/>
+                  </g>
+                  <!-- stove body -->
+                  <path d="M123 270 C 126 312 146 360 177 390 L 303 390 C 334 360 354 312 357 270 Z" fill="#15362d" stroke="#e5d5b9" stroke-width="1.7"/>
+                  <path d="M158 326 Q240 296 322 326 L 307 384 Q240 408 173 384 Z" fill="#0a1d17" stroke="#b89767" stroke-width="1" opacity=".9"/>
+                  <path d="M178 337 Q240 316 302 337 L 295 380 Q240 397 185 380 Z" fill="url(#cf4-fire)" class="cf-ember"/>
+                  <g fill="#f8d48d" opacity=".8">
+                    <ellipse cx="210" cy="355" rx="10" ry="6"/><ellipse cx="249" cy="363" rx="13" ry="7"/>
+                    <ellipse cx="277" cy="351" rx="7" ry="4"/><ellipse cx="230" cy="374" rx="7" ry="4"/>
+                  </g>
+                  <g fill="none" stroke="#eadcc3" stroke-width="2.6" stroke-linecap="round" opacity=".55">
+                    <path d="M109 308 Q240 282 371 308"/><path d="M109 298 Q240 273 371 298"/>
+                    <path d="M130 369 Q240 392 350 369"/>
+                  </g>
+                  <g fill="none" stroke="#eadcc3" stroke-linecap="round" stroke-width="1.2" opacity=".4">
+                    <path d="M102 260 Q92 266 97 274 M378 260 Q388 266 383 274"/>
+                  </g>
+                  <g fill="#eadcc3" opacity=".3"><circle cx="119" cy="148" r="2"/><circle cx="360" cy="122" r="1.5"/><circle cx="88" cy="202" r="1.4"/></g>
+                </svg>
+              </figure>
+
+              <!-- 05 藏养 -->
+              <figure class="craft-art" data-craft-art="4">
+                <svg viewBox="0 0 480 480" focusable="false">
+                  <defs>
+                    <radialGradient id="cf5-glow" cx="50%" cy="44%" r="60%">
+                      <stop offset="0" stop-color="#396552" stop-opacity=".62"/>
+                      <stop offset="1" stop-color="#17352c" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="cf5-jar" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#4a7664"/>
+                      <stop offset=".42" stop-color="#234c3e"/>
+                      <stop offset="1" stop-color="#102c24"/>
+                    </linearGradient>
+                  </defs>
+                  <circle cx="240" cy="240" r="218" fill="url(#cf5-glow)"/>
+                  <circle cx="240" cy="240" r="214" fill="none" stroke="#eadcc3" stroke-width=".8" opacity=".3"/>
+                  <circle class="cf-moon" cx="240" cy="214" r="145" fill="#eadcc3" opacity=".11"/>
+                  <circle cx="240" cy="214" r="166" fill="none" stroke="#eadcc3" stroke-width=".8" opacity=".28"/>
+                  <circle cx="240" cy="214" r="180" fill="none" stroke="#eadcc3" stroke-width=".6" opacity=".14" stroke-dasharray="1 8"/>
+                  <g fill="#eadcc3" opacity=".55">
+                    <circle cx="88" cy="127" r="1.6"/><circle cx="132" cy="82" r="1"/><circle cx="354" cy="91" r="1.3"/>
+                    <circle cx="392" cy="152" r="1.7"/><circle cx="71" cy="252" r="1.2"/><circle cx="403" cy="291" r="1"/>
+                  </g>
+                  <path class="cf-aroma" d="M190 96 C 171 72 204 54 184 24" fill="none" stroke="#eadcc3" stroke-width="1.3" stroke-linecap="round" opacity=".38" stroke-dasharray="3 7"/>
+                  <ellipse cx="240" cy="396" rx="118" ry="18" fill="#071913" opacity=".6"/>
+                  <g class="cf-jar">
+                    <path d="M178 157 C 153 180 134 219 130 264 C 126 316 160 370 240 380 C 320 370 354 316 350 264 C 346 219 327 180 302 157 Z" fill="url(#cf5-jar)" stroke="#e5d5b9" stroke-width="2"/>
+                    <path d="M171 225 C 150 278 174 335 222 361" fill="none" stroke="#f0e1c7" stroke-width="2.2" opacity=".28" stroke-linecap="round"/>
+                    <path d="M319 206 C 340 250 339 310 303 345" fill="none" stroke="#0b211a" stroke-width="1.5" opacity=".35"/>
+                    <path d="M174 156 C 177 135 199 121 240 119 C 281 121 303 135 306 156 C 286 171 193 171 174 156 Z" fill="#aa9471" stroke="#eadbc2" stroke-width="1.3"/>
+                    <ellipse cx="240" cy="119" rx="39" ry="10" fill="#c3ad87" stroke="#8f7c5e" stroke-width="1"/>
+                    <rect x="204" y="226" width="72" height="91" fill="#e9dcc3" stroke="#a58966" stroke-width=".8" transform="rotate(-2 240 272)"/>
+                    <g fill="none" stroke="#544b3e" stroke-width="1" opacity=".48" stroke-linecap="round" transform="rotate(-2 240 272)">
+                      <path d="M216 246 H263 M216 261 H253 M216 276 H260 M216 291 H244"/>
+                    </g>
+                    <g transform="translate(248 297) rotate(-2)">
+                      <rect width="21" height="21" fill="#b33b27"/>
+                      <path d="M10.5 4 L15.5 11 H12.9 L16.4 16 H4.6 L8.1 11 H5.5 Z" fill="#f2e6d0" opacity=".9"/>
+                    </g>
+                    <g fill="none" stroke="#eadcc3" stroke-width=".8" opacity=".22">
+                      <path d="M111 260 C 94 239 95 220 108 204"/><path d="M368 249 C 385 225 386 204 371 188"/>
+                    </g>
+                  </g>
+                  <path d="M74 391 Q240 432 406 391" fill="none" stroke="#eadcc3" stroke-width=".8" opacity=".22"/>
+                </svg>
+              </figure>
+            </div>
+
+            <div class="craft__visual-foot">
+              <span class="craft__count"><b id="craft-count">01</b> / 05</span>
+              <span class="craft__art-name" id="craft-art-name">采青</span>
+            </div>
+            <span class="seal craft__seal" aria-hidden="true"><span>手</span><span>作</span></span>
+          </div>
+
+          <div class="craft__panel">
+            <div class="craft__steps" role="group" aria-label="选择制茶工序">
+              <button class="craft-step is-active" type="button" data-craft-step="0" aria-controls="craft-panel-0" aria-current="step"><span class="craft-step__no">01</span><span class="craft-step__zh">采青</span></button>
+              <button class="craft-step" type="button" data-craft-step="1" aria-controls="craft-panel-1"><span class="craft-step__no">02</span><span class="craft-step__zh">萎凋</span></button>
+              <button class="craft-step" type="button" data-craft-step="2" aria-controls="craft-panel-2"><span class="craft-step__no">03</span><span class="craft-step__zh">摇青</span></button>
+              <button class="craft-step" type="button" data-craft-step="3" aria-controls="craft-panel-3"><span class="craft-step__no">04</span><span class="craft-step__zh">焙火</span></button>
+              <button class="craft-step" type="button" data-craft-step="4" aria-controls="craft-panel-4"><span class="craft-step__no">05</span><span class="craft-step__zh">藏养</span></button>
+            </div>
+
+            <div class="craft__panels">
+              <article class="craft-panel is-active" id="craft-panel-0" data-craft-panel="0" aria-labelledby="craft-step-title-0">
+                <p class="craft-panel__kicker">一候 · 露未晞 <span>PLUCKING</span></p>
+                <h3 id="craft-step-title-0">趁晨雾未散，<br>只取一芽二叶。</h3>
+                <p class="craft-panel__desc">天光未亮，茶山还浸在雾里。采茶人循着一芽二叶的标准，只取枝头初展的嫩叶；竹篓垫着湿布，鲜叶不过夜，不叠压。从枝头到山腰茶室，不过一小时。</p>
+                <dl class="craft-panel__facts">
+                  <div><dt>时令</dt><dd>清明前七日 · 日出之前</dd></div>
+                  <div><dt>手记</dt><dd>指尖不碰叶面，只捏住嫩茎轻轻一提，带露入篓。</dd></div>
+                </dl>
+              </article>
+              <article class="craft-panel" id="craft-panel-1" data-craft-panel="1" aria-labelledby="craft-step-title-1" hidden>
+                <p class="craft-panel__kicker">二候 · 风走过叶脉 <span>WITHERING</span></p>
+                <h3 id="craft-step-title-1">把春天薄薄摊开，<br>等山风来读。</h3>
+                <p class="craft-panel__desc">鲜叶薄薄摊在竹筛上，像把一整个春天铺开。山风穿过廊下，带走叶中多余的水分，青草气渐渐退去，花香在叶脉里苏醒。每隔一个时辰，用手背试探叶温，再轻轻翻动一次。</p>
+                <dl class="craft-panel__facts">
+                  <div><dt>时令</dt><dd>摊青四至六小时 · 山风与薄光</dd></div>
+                  <div><dt>手记</dt><dd>叶缘微卷、叶质变软，手背贴上去不再发凉，便是恰好。</dd></div>
+                </dl>
+              </article>
+              <article class="craft-panel" id="craft-panel-2" data-craft-panel="2" aria-labelledby="craft-step-title-2" hidden>
+                <p class="craft-panel__kicker">三候 · 看青做青 <span>SHAKING</span></p>
+                <h3 id="craft-step-title-2">轻摇三遍，<br>把花香摇醒。</h3>
+                <p class="craft-panel__desc">竹筛轻摇，鲜叶在筛面碰撞、回旋，叶缘悄悄泛起一圈红。摇过，便摊开晾；晾透，再摇。三遍之后，花香一层层被唤醒。摇青没有钟表可依，全凭鼻尖闻到的香气与手心的湿度。</p>
+                <dl class="craft-panel__facts">
+                  <div><dt>时令</dt><dd>三摇三晾 · 每一次间隔四十分钟</dd></div>
+                  <div><dt>手记</dt><dd>第一遍闻青气，第二遍闻花香，第三遍闻见山场的凉意。</dd></div>
+                </dl>
+              </article>
+              <article class="craft-panel" id="craft-panel-3" data-craft-panel="3" aria-labelledby="craft-step-title-3" hidden>
+                <p class="craft-panel__kicker">四候 · 火与耐心 <span>ROASTING</span></p>
+                <h3 id="craft-step-title-3">三道文火，<br>把山场焙进汤里。</h3>
+                <p class="craft-panel__desc">焙笼架在炭火之上，茶师隔灰取温。头道走水，二道固香，三道慢炖出汤感。火不能急，急了夺香；也不能断，断了茶会返青。七日后退火，桂皮香与清苦的山场气才算真正落定。</p>
+                <dl class="craft-panel__facts">
+                  <div><dt>时令</dt><dd>荔枝炭 · 三道文火 · 七日</dd></div>
+                  <div><dt>手记</dt><dd>手背悬在焙笼上方三寸，能停三息而不灼，火候便到了。</dd></div>
+                </dl>
+              </article>
+              <article class="craft-panel" id="craft-panel-4" data-craft-panel="4" aria-labelledby="craft-step-title-4" hidden>
+                <p class="craft-panel__kicker">五候 · 与时间同坐 <span>RESTING</span></p>
+                <h3 id="craft-step-title-4">入陶缸，封存，<br>交给时间慢慢说。</h3>
+                <p class="craft-panel__desc">新茶入陶缸，以宣纸与杉木封口，放进干爽的藏茶室。春去秋来，火气褪尽，香气由张扬转为温厚。藏养不是等待，而是日复一日的照看：避光、避潮、避异味，每隔一月开缸透一次气。</p>
+                <dl class="craft-panel__facts">
+                  <div><dt>时令</dt><dd>陶缸干仓 · 一年起，五年陈</dd></div>
+                  <div><dt>手记</dt><dd>开缸时先闻缸口，再闻叶底；香气沉下去了，汤感才会厚起来。</dd></div>
+                </dl>
+              </article>
+            </div>
+
+            <div class="craft__controls">
+              <div class="craft__timer" id="craft-timer" role="progressbar" aria-label="距下一道工序的时间" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+                <span class="craft__timer-track" aria-hidden="true"><span class="craft__timer-fill" id="craft-progress"></span></span>
+                <span class="craft__timer-label" id="craft-time-label" aria-hidden="true">5.0s</span>
+              </div>
+              <div class="craft__buttons">
+                <button class="icon-btn icon-btn--dark" id="craft-prev" type="button" aria-label="上一道工序">
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+                </button>
+                <button class="craft-pause" id="craft-pause" type="button" aria-pressed="false">
+                  <svg class="icon" aria-hidden="true"><use id="craft-pause-icon" href="#i-pause"></use></svg>
+                  <span id="craft-pause-label">暂停流转</span>
+                </button>
+                <button class="icon-btn icon-btn--dark" id="craft-next" type="button" aria-label="下一道工序">
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </button>
+              </div>
+              <p class="craft__status" id="craft-status" role="status" aria-live="polite">每五秒，流转至下一道工序</p>
+            </div>
+          </div>
+        </div>
+        <p class="craft__footnote reveal">一候火候，二候天气，三候心静。<span>PATIENCE IS AN INGREDIENT.</span></p>
+      </div>
+    </section>
+
+    <!-- ============================== 03 WARE ============================== -->
+    <section class="ware section" id="ware" aria-labelledby="ware-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-index"><span>03</span><span>茶器</span><span class="en">OBJECTS FOR THE TABLE</span></p>
+          <div class="section-head__row">
+            <h2 id="ware-title">器为茶之父，<br><em>亦为席上山水。</em></h2>
+            <div class="section-head__note">
+              <p>茶师从各地窑口与匠人手中，挑来几件耐看、耐用的器物。它们不必成套，放在一起却自然成席。挑一件喜欢的，先记在茶席清单里。</p>
+              <p class="small-en">FIVE OBJECTS · HANDPICKED IN SMALL BATCHES</p>
+            </div>
+          </div>
+        </header>
+
+        <div class="ware-grid">
+          <!-- 01 featured teapot -->
+          <article class="ware-card ware-card--feature reveal" data-product="teapot">
+            <div class="ware-card__plate">
+              <span class="ware-card__no">01</span>
+              <span class="ware-card__tag">柴窑 · 落灰釉</span>
+              <svg class="ware-card__svg" viewBox="0 0 480 380" role="img" aria-label="柴烧提梁壶，圆腹、长流、拱形提梁，釉面有松柴落灰的斑驳光泽。">
+                <defs>
+                  <linearGradient id="w1-clay" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#a08a6e"/>
+                    <stop offset=".3" stop-color="#76634d"/>
+                    <stop offset=".7" stop-color="#42382c"/>
+                    <stop offset="1" stop-color="#231e18"/>
+                  </linearGradient>
+                  <linearGradient id="w1-ash" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#d2c1a8" stop-opacity=".7"/>
+                    <stop offset="1" stop-color="#d2c1a8" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <ellipse cx="245" cy="330" rx="166" ry="22" fill="#17352c" opacity=".12"/>
+                <path d="M337 193 C 370 180 393 153 414 133 C 424 124 439 129 439 141 C 437 161 400 214 361 243 Z" fill="#5b4b3a" stroke="#2c261f" stroke-width="1.2"/>
+                <ellipse cx="427" cy="139" rx="10" ry="5" transform="rotate(-32 427 139)" fill="#191a15"/>
+                <path d="M164 163 C 156 64 334 54 348 154" fill="none" stroke="#3c3228" stroke-width="18" stroke-linecap="round"/>
+                <path d="M164 163 C 156 64 334 54 348 154" fill="none" stroke="#9e8868" stroke-width="2.2" stroke-dasharray="2 5" opacity=".72"/>
+                <g fill="none" stroke="#d3bd96" stroke-width="1.4" opacity=".42" stroke-linecap="round">
+                  <path d="M176 134 l-8 7 M 170 112 l-9 5 M 179 92 l-10 2 M 198 74 l-8 -3 M 232 63 l-4 -8 M 273 61 l4 -8 M 306 71 l8 -5 M 330 92 l9 0 M 342 116 l9 3"/>
+                </g>
+                <path d="M170 157 C 127 175 113 224 140 271 C 162 310 207 328 254 327 C 312 326 359 299 379 256 C 399 210 371 162 326 148 C 287 136 208 139 170 157 Z" fill="url(#w1-clay)" stroke="#28231b" stroke-width="1.2"/>
+                <path d="M173 158 C 203 180 290 190 335 152 C 323 140 287 136 250 138 C 212 139 187 144 173 158 Z" fill="url(#w1-ash)"/>
+                <path d="M150 216 C 158 250 188 277 223 290" fill="none" stroke="#f0e2c7" stroke-width="2.2" opacity=".24" stroke-linecap="round"/>
+                <g fill="#f2e3c4" opacity=".2">
+                  <circle cx="196" cy="200" r="1.5"/><circle cx="226" cy="183" r="1"/><circle cx="271" cy="180" r="1.2"/>
+                  <circle cx="305" cy="198" r="1.5"/><circle cx="351" cy="232" r="1.2"/><circle cx="254" cy="308" r="1.1"/>
+                </g>
+                <g fill="none" stroke="#d6c4a5" stroke-width=".8" opacity=".2">
+                  <path d="M195 303 C 208 311 223 317 238 319"/><path d="M206 229 C 227 244 259 248 289 239"/>
+                </g>
+                <ellipse cx="253" cy="146" rx="64" ry="18" fill="#4c4032" stroke="#221d16" stroke-width="1"/>
+                <path d="M192 146 C 196 123 218 112 253 111 C 288 112 310 123 315 146 C 292 164 216 164 192 146 Z" fill="url(#w1-clay)" stroke="#2b251e" stroke-width="1"/>
+                <path d="M208 134 C 226 122 279 121 300 133" fill="none" stroke="#f0dfc2" stroke-width="1.4" opacity=".3" stroke-linecap="round"/>
+                <rect x="249" y="98" width="9" height="15" fill="#3b3228"/>
+                <circle cx="253" cy="95" r="10" fill="#4b3e31" stroke="#211c16" stroke-width="1"/>
+                <g transform="translate(317 250) rotate(6)">
+                  <rect width="27" height="27" fill="#a53826" opacity=".88"/>
+                  <path d="M13.5 6 L19 14 H16.1 L20.3 20 H6.7 L10.9 14 H8 Z" fill="#f0e3cc" opacity=".9"/>
+                </g>
+              </svg>
+            </div>
+            <div class="ware-card__info">
+              <div class="ware-card__heading">
+                <h3>青岚 <span>·</span> 柴烧提梁壶</h3>
+                <p class="ware-card__en">WOOD-FIRED TEAPOT</p>
+              </div>
+              <p class="ware-card__material">岩矿陶 · 松柴落灰</p>
+              <p class="ware-card__desc">一壶两杯，适合三人围坐。柴窑出品，每把壶的落灰与火痕都不相同；壶身厚拙，聚热而保温，最适合老丛与岩茶。</p>
+              <div class="ware-card__buy">
+                <span class="ware-card__price"><small>¥</small>1,280</span>
+                <button class="add-btn" type="button" data-add="teapot" aria-label="将青岚 · 柴烧提梁壶加入茶席清单"><span>加入茶席清单</span></button>
+              </div>
+              <p class="ware-card__stock">柴窑手作 · 本期余三把</p>
+            </div>
+          </article>
+
+          <!-- 02 cup -->
+          <article class="ware-card reveal" data-product="cup" data-delay="1">
+            <div class="ware-card__plate ware-card__plate--pale">
+              <span class="ware-card__no">02</span>
+              <svg class="ware-card__svg" viewBox="0 0 480 380" role="img" aria-label="月白釉手作敛口杯，杯身圆润，釉色青白。">
+                <defs>
+                  <linearGradient id="w2-body" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#f5f2e7"/>
+                    <stop offset=".38" stop-color="#dce3d7"/>
+                    <stop offset=".75" stop-color="#b8c9b9"/>
+                    <stop offset="1" stop-color="#869f90"/>
+                  </linearGradient>
+                  <radialGradient id="w2-inside" cx="42%" cy="30%" r="80%">
+                    <stop offset="0" stop-color="#eef1e7"/>
+                    <stop offset=".55" stop-color="#b5c7b7"/>
+                    <stop offset="1" stop-color="#7b9586"/>
+                  </radialGradient>
+                </defs>
+                <ellipse cx="240" cy="329" rx="138" ry="19" fill="#17352c" opacity=".11"/>
+                <path d="M116 156 C 116 183 119 208 132 245 C 149 296 185 320 240 324 C 295 320 331 296 348 245 C 361 208 364 183 364 156 C 302 192 178 192 116 156 Z" fill="url(#w2-body)" stroke="#526b5f" stroke-width="1.2"/>
+                <path d="M139 190 C 145 241 170 282 205 302" fill="none" stroke="#fffdf5" stroke-width="3" opacity=".5" stroke-linecap="round"/>
+                <path d="M336 186 C 332 240 311 278 282 299" fill="none" stroke="#4b6b5d" stroke-width="1.3" opacity=".23"/>
+                <g fill="none" stroke="#5f7d6f" stroke-width=".65" opacity=".28">
+                  <path d="M159 227 l16 9 l-8 13 l15 10 l-4 14 l14 11"/>
+                  <path d="M316 241 l-10 8 l8 12 l-12 9 l2 15"/>
+                  <path d="M196 282 l12 -8 l12 9 l14 -6"/>
+                  <path d="M283 282 l9 8 l13 -7"/>
+                </g>
+                <ellipse cx="240" cy="156" rx="124" ry="38" fill="#eae7da" stroke="#526b5f" stroke-width="1.2"/>
+                <ellipse cx="240" cy="156" rx="109" ry="29" fill="url(#w2-inside)" stroke="#6f8778" stroke-width=".8"/>
+                <ellipse cx="238" cy="164" rx="86" ry="18" fill="#c6d4bf" opacity=".42"/>
+                <path d="M160 152 C 184 139 210 135 235 135" fill="none" stroke="#fffdf7" stroke-width="2" opacity=".6" stroke-linecap="round"/>
+                <path d="M196 322 Q240 335 284 322" fill="none" stroke="#6e8677" stroke-width="3.5" opacity=".6" stroke-linecap="round"/>
+                <path d="M208 330 Q240 339 273 330" fill="none" stroke="#f8f3e7" stroke-width="1.2" opacity=".7" stroke-linecap="round"/>
+                <path d="M372 306 C 386 291 403 290 414 296 C 404 313 388 319 372 306Z" fill="#82947c" opacity=".55"/>
+                <path d="M376 306 Q394 303 408 298" fill="none" stroke="#f2e9d7" stroke-width=".8" opacity=".55"/>
+              </svg>
+            </div>
+            <div class="ware-card__info">
+              <div class="ware-card__heading">
+                <h3>月白 <span>·</span> 敛口杯</h3>
+                <p class="ware-card__en">MOON-WHITE TEACUP</p>
+              </div>
+              <p class="ware-card__material">高白泥 · 月白釉</p>
+              <p class="ware-card__desc">杯口微敛，聚香留韵；釉色如雨后初晴的薄云。适合一人独饮，也适合作为席上的主人杯。</p>
+              <div class="ware-card__buy">
+                <span class="ware-card__price"><small>¥</small>260</span>
+                <button class="add-btn" type="button" data-add="cup" aria-label="将月白 · 敛口杯加入茶席清单"><span>加入茶席清单</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 glass fairness pitcher -->
+          <article class="ware-card reveal" data-product="pitcher" data-delay="2">
+            <div class="ware-card__plate ware-card__plate--pale">
+              <span class="ware-card__no">03</span>
+              <svg class="ware-card__svg" viewBox="0 0 480 380" role="img" aria-label="手工吹制琉璃公道杯，透明清透，带把手和鸟喙形出水口。">
+                <defs>
+                  <linearGradient id="w3-glass" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#9fb9ab" stop-opacity=".28"/>
+                    <stop offset=".28" stop-color="#f3f8f1" stop-opacity=".66"/>
+                    <stop offset=".55" stop-color="#b3ccbd" stop-opacity=".22"/>
+                    <stop offset=".82" stop-color="#f8fcf7" stop-opacity=".56"/>
+                    <stop offset="1" stop-color="#8aa497" stop-opacity=".32"/>
+                  </linearGradient>
+                  <linearGradient id="w3-gold" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#c39b58" stop-opacity=".1"/>
+                    <stop offset=".5" stop-color="#dcb979" stop-opacity=".34"/>
+                    <stop offset="1" stop-color="#aa8246" stop-opacity=".08"/>
+                  </linearGradient>
+                </defs>
+                <ellipse cx="233" cy="328" rx="136" ry="19" fill="#17352c" opacity=".1"/>
+                <path d="M319 187 C 386 186 389 270 328 286" fill="none" stroke="#769489" stroke-width="10" opacity=".72" stroke-linecap="round"/>
+                <path d="M319 187 C 386 186 389 270 328 286" fill="none" stroke="#f9fcf7" stroke-width="2.5" opacity=".62" stroke-linecap="round"/>
+                <path d="M148 133 C 151 185 156 250 171 295 C 177 313 200 323 235 323 C 270 323 293 313 299 295 C 314 250 319 185 322 133 Z" fill="url(#w3-glass)" stroke="#4d7064" stroke-width="1.5"/>
+                <path d="M148 133 C 129 132 115 124 109 115 C 127 115 140 118 152 119 Z" fill="#dce8df" fill-opacity=".66" stroke="#4d7064" stroke-width="1.3"/>
+                <path d="M156 229 C 192 240 286 240 317 228 L 316 248 C 280 262 198 262 166 247 Z" fill="url(#w3-gold)"/>
+                <path d="M155 229 C 192 240 286 240 316 229" fill="none" stroke="#d7b778" stroke-width="1.1" opacity=".6"/>
+                <ellipse cx="235" cy="133" rx="87" ry="18" fill="#eef5ee" fill-opacity=".35" stroke="#4d7064" stroke-width="1.5"/>
+                <path d="M150 133 C 184 145 288 146 320 133" fill="none" stroke="#ffffff" stroke-width="2" opacity=".62"/>
+                <path d="M171 171 C 175 229 182 273 198 297" fill="none" stroke="#ffffff" stroke-width="5" opacity=".46" stroke-linecap="round"/>
+                <path d="M295 163 C 291 218 284 261 270 292" fill="none" stroke="#3d5f53" stroke-width="1.6" opacity=".25" stroke-linecap="round"/>
+                <ellipse cx="235" cy="319" rx="66" ry="11" fill="none" stroke="#4d7064" stroke-width="1.3" opacity=".72"/>
+                <ellipse cx="235" cy="320" rx="48" ry="7" fill="none" stroke="#f9fcf8" stroke-width="1.2" opacity=".55"/>
+                <g fill="none" stroke="#f9fdf9" stroke-width=".7" opacity=".55">
+                  <circle cx="209" cy="250" r="3.5"/><circle cx="224" cy="279" r="2"/><circle cx="283" cy="220" r="2.5"/>
+                  <circle cx="270" cy="267" r="1.6"/><circle cx="194" cy="209" r="1.4"/>
+                </g>
+                <g fill="none" stroke="#5d7f71" stroke-width=".8" opacity=".28">
+                  <path d="M165 153 H306"/><path d="M160 171 Q235 183 311 172"/>
+                </g>
+              </svg>
+            </div>
+            <div class="ware-card__info">
+              <div class="ware-card__heading">
+                <h3>澄心 <span>·</span> 公道杯</h3>
+                <p class="ware-card__en">HAND-BLOWN GLASS PITCHER</p>
+              </div>
+              <p class="ware-card__material">手工吹制琉璃</p>
+              <p class="ware-card__desc">分茶匀汤，可观汤色流转；每只杯壁的细泡与弧线皆为手作痕迹。断水利落，不夺茶香。</p>
+              <div class="ware-card__buy">
+                <span class="ware-card__price"><small>¥</small>380</span>
+                <button class="add-btn" type="button" data-add="pitcher" aria-label="将澄心 · 公道杯加入茶席清单"><span>加入茶席清单</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 ebony tea scoop -->
+          <article class="ware-card reveal" data-product="scoop" data-delay="1">
+            <div class="ware-card__plate">
+              <span class="ware-card__no">04</span>
+              <svg class="ware-card__svg" viewBox="0 0 480 380" role="img" aria-label="老乌木茶则，弧形如舟，系着一枚朱砂色小珠。">
+                <defs>
+                  <linearGradient id="w4-wood" x1="0" y1="1" x2="1" y2="0">
+                    <stop offset="0" stop-color="#281f1a"/>
+                    <stop offset=".45" stop-color="#49372c"/>
+                    <stop offset="1" stop-color="#725844"/>
+                  </linearGradient>
+                  <linearGradient id="w4-inner" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#211915"/>
+                    <stop offset="1" stop-color="#554133"/>
+                  </linearGradient>
+                </defs>
+                <ellipse cx="247" cy="326" rx="177" ry="20" fill="#17352c" opacity=".11"/>
+                <path d="M56 296 C 122 285 186 265 242 228 C 302 188 360 165 421 170 C 446 172 452 191 432 211 C 387 255 323 288 255 311 C 193 332 119 335 68 314 C 51 307 47 299 56 296 Z" fill="url(#w4-wood)" stroke="#201814" stroke-width="1.2"/>
+                <path d="M256 222 C 303 185 356 174 408 179 C 389 200 344 230 296 249 C 274 244 259 237 256 222 Z" fill="url(#w4-inner)" stroke="#c0a27a" stroke-width="1" opacity=".95"/>
+                <path d="M266 222 C 312 191 354 183 395 183" fill="none" stroke="#e7d4b6" stroke-width="2" opacity=".3" stroke-linecap="round"/>
+                <g fill="none" stroke="#0e0c0a" opacity=".32" stroke-width=".8">
+                  <path d="M88 304 C 170 288 236 254 300 216 C 342 191 382 180 418 182"/>
+                  <path d="M96 313 C 166 303 237 274 309 238"/>
+                  <path d="M130 284 C 191 266 247 238 296 208"/>
+                </g>
+                <g fill="none" stroke="#e3ceb0" opacity=".16" stroke-width=".8">
+                  <path d="M112 299 C 180 282 243 251 305 214 C 348 187 384 178 420 180"/>
+                  <path d="M180 300 C 230 282 275 257 314 232"/>
+                </g>
+                <circle cx="77" cy="302" r="6" fill="#8d3323" stroke="#e4d2b9" stroke-width="1.4"/>
+                <path d="M77 308 C 70 335 104 352 128 342 C 143 336 143 325 134 322" fill="none" stroke="#8d3323" stroke-width="2" stroke-linecap="round"/>
+                <path d="M241 224 C 288 193 352 170 413 172" fill="none" stroke="#f4e5d0" stroke-width="1.4" opacity=".38" stroke-linecap="round"/>
+                <g transform="translate(356 280) rotate(18)" opacity=".78">
+                  <rect width="22" height="22" fill="#a43827"/>
+                  <path d="M11 5 L16 12 H13.4 L17 16 H5 L8.6 12 H6 Z" fill="#f2e6d0" opacity=".88"/>
+                </g>
+              </svg>
+            </div>
+            <div class="ware-card__info">
+              <div class="ware-card__heading">
+                <h3>听松 <span>·</span> 乌木茶则</h3>
+                <p class="ware-card__en">EBONY TEA SCOOP</p>
+              </div>
+              <p class="ware-card__material">老乌木 · 手作打磨</p>
+              <p class="ware-card__desc">取茶听声，木纹如溪流。握在掌中微凉，日久经茶汤与手温摩挲，会泛起一层温润的光。</p>
+              <div class="ware-card__buy">
+                <span class="ware-card__price"><small>¥</small>320</span>
+                <button class="add-btn" type="button" data-add="scoop" aria-label="将听松 · 乌木茶则加入茶席清单"><span>加入茶席清单</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 walnut tea tray -->
+          <article class="ware-card reveal" data-product="tray" data-delay="2">
+            <div class="ware-card__plate ware-card__plate--pale">
+              <span class="ware-card__no">05</span>
+              <svg class="ware-card__svg" viewBox="0 0 480 380" role="img" aria-label="胡桃木整木挖制茶盘，盘面设有排水槽和六道木格。">
+                <defs>
+                  <linearGradient id="w5-wood" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#806044"/>
+                    <stop offset=".42" stop-color="#5a4331"/>
+                    <stop offset="1" stop-color="#2b211a"/>
+                  </linearGradient>
+                </defs>
+                <ellipse cx="240" cy="327" rx="190" ry="23" fill="#17352c" opacity=".11"/>
+                <path d="M48 178 Q60 148 126 138 L 352 142 Q 419 146 430 174 L 428 286 Q 420 315 356 322 L 122 318 Q 55 312 47 286 Z" fill="#33261d" stroke="#1c1510" stroke-width="1.2"/>
+                <path d="M56 168 Q68 144 132 138 L 348 141 Q 408 146 424 166 L 420 270 Q 409 299 350 304 L 128 301 Q 65 295 56 272 Z" fill="url(#w5-wood)" stroke="#201812" stroke-width="1.2"/>
+                <path d="M102 182 Q112 166 152 163 L 332 165 Q 374 168 383 181 L 378 258 Q 366 275 328 278 L 148 275 Q 107 270 100 256 Z" fill="#2d221a" stroke="#9b7c5a" stroke-width="1" opacity=".9"/>
+                <g stroke="#1a1410" stroke-width="8" stroke-linecap="round" opacity=".62">
+                  <path d="M148 182 L143 252"/><path d="M189 174 L186 265"/><path d="M232 172 L232 268"/><path d="M276 172 L278 268"/><path d="M318 177 L322 261"/><path d="M352 186 L357 250"/>
+                </g>
+                <g stroke="#a5835f" stroke-width="4.5" stroke-linecap="round" opacity=".82">
+                  <path d="M144 180 L139 250"/><path d="M185 172 L182 262"/><path d="M228 170 L228 265"/><path d="M272 170 L274 265"/><path d="M314 175 L318 258"/><path d="M348 184 L353 248"/>
+                </g>
+                <circle cx="240" cy="234" r="11" fill="#1e1712" stroke="#b5946d" stroke-width="1.3"/>
+                <circle cx="236" cy="231" r="4" fill="#0d0b09"/>
+                <g fill="none" stroke="#d4c3a8" opacity=".25">
+                  <ellipse cx="240" cy="234" rx="25" ry="8"/><ellipse cx="240" cy="234" rx="39" ry="13"/><ellipse cx="240" cy="234" rx="52" ry="17" opacity=".45"/>
+                </g>
+                <path d="M65 172 Q85 149 135 146 L342 148" fill="none" stroke="#c2a27d" stroke-width="1.8" opacity=".35" stroke-linecap="round"/>
+                <g fill="none" stroke="#1b1310" opacity=".3" stroke-width=".8">
+                  <path d="M78 202 C 86 238 83 263 75 283"/><path d="M389 188 C 394 216 398 249 391 281"/><path d="M69 171 Q98 149 160 143"/>
+                </g>
+                <g fill="none" stroke="#d1b38b" stroke-width="1" opacity=".3" stroke-linecap="round">
+                  <path d="M71 291 Q87 285 95 295 M80 300 Q96 294 104 304 M394 296 Q379 290 371 301"/>
+                </g>
+              </svg>
+            </div>
+            <div class="ware-card__info">
+              <div class="ware-card__heading">
+                <h3>溪石 <span>·</span> 胡桃木茶盘</h3>
+                <p class="ware-card__en">WALNUT TEA TRAY</p>
+              </div>
+              <p class="ware-card__material">整木挖制 · 天然生漆</p>
+              <p class="ware-card__desc">循木纹挖制水线，底部暗槽引流。六道木格可稳稳托住一壶两杯，盘面只以湿布拭养，忌久浸。</p>
+              <div class="ware-card__buy">
+                <span class="ware-card__price"><small>¥</small>860</span>
+                <button class="add-btn" type="button" data-add="tray" aria-label="将溪石 · 胡桃木茶盘加入茶席清单"><span>加入茶席清单</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="ware-note reveal">
+          <p><span>小记</span> 手作器物每件略有不同，色泽与纹理以实物为准。清单只记录于本机，不设在线支付；到店或致电时告知茶师，我们会为您留器。</p>
+          <a class="link-arrow" href="#reserve">
+            <span>预约时到店赏器</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== 04 JOURNAL ============================== -->
+    <section class="journal section" id="journal" aria-labelledby="journal-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-index"><span>04</span><span>茶笺</span><span class="en">NOTES FROM THE HILLS</span></p>
+          <div class="section-head__row">
+            <h2 id="journal-title">山居无事，<br><em>唯茶与字。</em></h2>
+            <div class="section-head__note">
+              <p>一些关于雨、雾、炭火与茶山的笔记，写在客人散去之后。点开任意一篇，在字里坐一会儿。</p>
+              <p class="small-en">THREE ESSAYS · PUBLISHED SLOWLY</p>
+            </div>
+          </div>
+        </header>
+
+        <div class="journal-list">
+          <article class="journal-item reveal">
+            <button class="journal-hit" type="button" data-journal-open="0" aria-haspopup="dialog" aria-controls="reader-layer" aria-label="阅读《雨落梅家坞》全文"></button>
+            <div class="journal-item__art" aria-hidden="true">
+              <svg viewBox="0 0 240 160" preserveAspectRatio="xMidYMid slice" focusable="false">
+                <defs>
+                  <linearGradient id="j1-sky" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#ded9cb"/>
+                    <stop offset="1" stop-color="#c7cdc0"/>
+                  </linearGradient>
+                </defs>
+                <rect width="240" height="160" fill="url(#j1-sky)"/>
+                <circle cx="180" cy="41" r="25" fill="#e9d9ba" opacity=".9"/>
+                <path d="M0 98 Q32 74 58 82 Q85 51 112 72 Q140 40 168 64 Q198 53 240 82 L240 160 H0Z" fill="#82998b" opacity=".55"/>
+                <path d="M0 112 Q40 94 72 101 Q105 76 134 96 Q168 74 201 98 Q222 90 240 96 L240 160 H0Z" fill="#466758" opacity=".62"/>
+                <path d="M0 136 Q42 118 77 124 Q120 99 159 119 Q197 110 240 126 L240 160 H0Z" fill="#1a3a30" opacity=".82"/>
+                <g transform="translate(98 100)">
+                  <path d="M-17 8 L0 -6 L20 8 Z" fill="#162e27"/>
+                  <rect x="-11" y="8" width="25" height="16" fill="#e6d9c2"/>
+                  <rect x="-3" y="12" width="7" height="10" fill="#bc693e"/>
+                  <path d="M9 14 h10 M9 19 h10" stroke="#9c8f7d" stroke-width="1"/>
+                </g>
+                <g stroke="#f6efe2" stroke-width=".75" opacity=".5" stroke-linecap="round">
+                  <path d="M17 21 l-9 22 M44 16 l-8 19 M73 28 l-10 24 M103 17 l-8 19 M127 34 l-8 19 M155 20 l-9 21 M188 60 l-9 21 M215 44 l-8 19"/>
+                  <path d="M512 0" opacity="0"/>
+                </g>
+                <path d="M0 143 Q60 132 118 140 T240 137" fill="none" stroke="#e9dfcc" stroke-width="1" opacity=".3"/>
+              </svg>
+            </div>
+            <div class="journal-item__body">
+              <p class="journal-item__meta"><span>其一</span><time datetime="2026-04-18">2026.04.18</time><span>沈知白</span><span>6 分钟</span></p>
+              <h3 id="journal-title-0">雨落梅家坞</h3>
+              <p class="journal-item__excerpt">暮春的雨落在梅家坞，先打湿瓦檐，再顺着茶山的等高线慢慢往下走。那天没有客人，我们便生起炭炉，把一泡龙井喝到了第五水。</p>
+            </div>
+            <div class="journal-item__action" aria-hidden="true">
+              <span>阅读全文</span>
+              <span class="journal-item__arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+            </div>
+          </article>
+
+          <article class="journal-item reveal">
+            <button class="journal-hit" type="button" data-journal-open="1" aria-haspopup="dialog" aria-controls="reader-layer" aria-label="阅读《一盏单丛里的雾》全文"></button>
+            <div class="journal-item__art journal-item__art--cool" aria-hidden="true">
+              <svg viewBox="0 0 240 160" preserveAspectRatio="xMidYMid slice" focusable="false">
+                <rect width="240" height="160" fill="#d7d5c9"/>
+                <circle cx="63" cy="41" r="28" fill="#e7d8ba" opacity=".86"/>
+                <path d="M-10 160 L34 76 Q48 45 61 72 L92 127 L125 63 Q142 28 159 63 L194 112 L221 79 L258 144 V160Z" fill="#738d7d" opacity=".6"/>
+                <path d="M9 160 L60 99 Q75 75 94 108 L123 137 L151 99 Q168 80 182 105 L216 160Z" fill="#36594b" opacity=".72"/>
+                <path d="M0 130 Q64 112 124 128 T240 121 L240 160 H0Z" fill="#173a2f" opacity=".82"/>
+                <g fill="#f0e7d8">
+                  <ellipse cx="112" cy="103" rx="98" ry="10" opacity=".56"/>
+                  <ellipse cx="166" cy="124" rx="80" ry="8" opacity=".46"/>
+                  <ellipse cx="70" cy="78" rx="52" ry="6" opacity=".32"/>
+                </g>
+                <g fill="none" stroke="#17352c" stroke-width="1" opacity=".45" stroke-linecap="round">
+                  <path d="M165 51 q5 -5 10 0 q5 -5 10 0"/>
+                  <path d="M190 66 q4 -4 8 0 q4 -4 8 0"/>
+                </g>
+                <path d="M170 135 C 182 116 196 113 207 120" fill="none" stroke="#d9b77e" stroke-width="1.3" opacity=".65"/>
+                <g fill="#b9c3ad" opacity=".75">
+                  <path d="M174 131 C 183 118 197 117 207 122 C 198 135 184 138 174 131Z"/>
+                  <path d="M155 145 C 163 134 177 133 186 137 C 179 148 165 151 155 145Z"/>
+                </g>
+              </svg>
+            </div>
+            <div class="journal-item__body">
+              <p class="journal-item__meta"><span>其二</span><time datetime="2026-07-09">2026.07.09</time><span>林见山</span><span>5 分钟</span></p>
+              <h3 id="journal-title-1">一盏单丛里的雾</h3>
+              <p class="journal-item__excerpt">乌岽的雾是有重量的。它落在肩上，落在茶树上，也落进一盏单丛的蜜兰香里。老柯说，山会自己打开，茶也是。</p>
+            </div>
+            <div class="journal-item__action" aria-hidden="true">
+              <span>阅读全文</span>
+              <span class="journal-item__arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+            </div>
+          </article>
+
+          <article class="journal-item reveal">
+            <button class="journal-hit" type="button" data-journal-open="2" aria-haspopup="dialog" aria-controls="reader-layer" aria-label="阅读《围炉记》全文"></button>
+            <div class="journal-item__art" aria-hidden="true">
+              <svg viewBox="0 0 240 160" preserveAspectRatio="xMidYMid slice" focusable="false">
+                <rect width="240" height="160" fill="#dcd4c5"/>
+                <circle cx="183" cy="41" r="29" fill="#ead9b9" opacity=".92"/>
+                <circle cx="183" cy="41" r="37" fill="none" stroke="#bda783" stroke-width=".7" opacity=".55"/>
+                <path d="M0 118 Q52 103 98 116 T240 104 V160 H0Z" fill="#315146" opacity=".74"/>
+                <path d="M0 139 Q70 122 130 138 T240 131 V160 H0Z" fill="#18382e" opacity=".86"/>
+                <!-- plum branch -->
+                <g fill="none" stroke="#142a23" stroke-linecap="round">
+                  <path d="M-6 46 C 28 49 45 65 71 75 C 88 82 106 82 125 97" stroke-width="3"/>
+                  <path d="M47 66 C 55 48 73 43 90 45 M71 75 C 78 61 90 55 106 56 M87 81 C 98 93 112 97 126 102" stroke-width="1.5"/>
+                </g>
+                <g fill="#b33b27" opacity=".8">
+                  <circle cx="63" cy="54" r="3.4"/><circle cx="81" cy="42" r="2.7"/><circle cx="92" cy="62" r="3.1"/>
+                  <circle cx="112" cy="58" r="2.5"/><circle cx="119" cy="101" r="2.8"/><circle cx="46" cy="78" r="2.6"/>
+                </g>
+                <g transform="translate(116 111)">
+                  <ellipse cx="4" cy="30" rx="45" ry="6" fill="#091b15" opacity=".5"/>
+                  <path d="M-22 20 Q4 33 30 20" fill="none" stroke="#a08b6c" stroke-width="2"/>
+                  <path d="M-15 3 Q4 -10 23 3 L 19 22 Q4 29 -11 22 Z" fill="#1f3e33" stroke="#d8c7a9" stroke-width="1"/>
+                  <ellipse cx="4" cy="3" rx="19" ry="6" fill="#315448" stroke="#d8c7a9" stroke-width=".8"/>
+                  <path d="M4 4 V-13" stroke="#b8a386" stroke-width="2.5" stroke-linecap="round"/>
+                  <path d="M4 -3 C 19 -3 22 8 12 12" fill="none" stroke="#b8a386" stroke-width="2" stroke-linecap="round"/>
+                  <g fill="none" stroke="#e9dcc3" stroke-width="1" opacity=".5" stroke-linecap="round">
+                    <path d="M-2 -15 C -9 -23 3 -28 -2 -38"/><path d="M11 -16 C 5 -25 16 -29 12 -40"/>
+                  </g>
+                  <g fill="#d16a42"><circle cx="-7" cy="18" r="2.2"/><circle cx="6" cy="21" r="1.8"/><circle cx="14" cy="17" r="1.4"/></g>
+                </g>
+                <g transform="translate(47 124)">
+                  <ellipse cx="0" cy="3" rx="8" ry="3" fill="#a33a27" opacity=".8"/>
+                  <path d="M-6 -2 Q0 -11 6 -2" fill="none" stroke="#b59469" stroke-width="2"/>
+                </g>
+              </svg>
+            </div>
+            <div class="journal-item__body">
+              <p class="journal-item__meta"><span>其三</span><time datetime="2026-12-06">2026.12.06</time><span>周砚秋</span><span>7 分钟</span></p>
+              <h3 id="journal-title-2">围炉记</h3>
+              <p class="journal-item__excerpt">落了第一场霜，茶室的炉子就点起来了。围炉不必说话，听水声，看炭火，把一只橘子烤到微焦，也很好。</p>
+            </div>
+            <div class="journal-item__action" aria-hidden="true">
+              <span>阅读全文</span>
+              <span class="journal-item__arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== 05 RESERVE ============================== -->
+    <section class="reserve section" id="reserve" aria-labelledby="reserve-title">
+      <div class="container reserve__inner">
+        <div class="reserve__aside reveal">
+          <p class="section-index section-index--light"><span>05</span><span>预约</span><span class="en">RESERVE A SEAT</span></p>
+          <h2 id="reserve-title">留一席，<br>给不赶时间的你。</h2>
+          <p class="reserve__lede">每日只设三席，每席至多四位。请提前一日留下讯息，我们会为您温壶备水，等山雾散去，也等您来。</p>
+          <dl class="reserve__details">
+            <div>
+              <dt>茶舍</dt>
+              <dd>杭州市西湖区梅灵南路 · 云栖里 17 号<br><span>沿石阶上行三十步，见朱印即到。</span></dd>
+            </div>
+            <div>
+              <dt>致电</dt>
+              <dd><a href="tel:057187650216">0571 · 8765 0216</a></dd>
+            </div>
+            <div>
+              <dt>营业</dt>
+              <dd>每日 10:00 — 21:00<br><span>最晚入席 19:00</span></dd>
+            </div>
+          </dl>
+          <p class="reserve__tip"><span class="seal seal--sm" aria-hidden="true"><span>候</span><span>茶</span></span><span>一盏茶的时间，<br>足够山色从窗前走过。</span></p>
+          <span class="reserve__watermark" aria-hidden="true">候茶</span>
+        </div>
+
+        <div class="reserve__main reveal" data-delay="1">
+          <div class="reserve-form-wrap" id="reserve-form-wrap">
+            <p class="reserve-form__kicker">茶帖 <span>· TEA INVITATION</span></p>
+            <h3 class="reserve-form__title">请留下您的茶席意向</h3>
+            <form class="reserve-form" id="reserve-form" novalidate>
+              <div class="form-grid">
+                <div class="field" data-field="name">
+                  <label for="res-name">称呼 <span class="req">必填</span></label>
+                  <input id="res-name" name="name" type="text" autocomplete="name" maxlength="30" placeholder="如：林女士 / 沈先生" required aria-describedby="err-name">
+                  <p class="field__error" id="err-name" role="alert" hidden></p>
+                </div>
+
+                <div class="field" data-field="phone">
+                  <label for="res-phone">手机号码 <span class="req">必填</span></label>
+                  <input id="res-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="23" placeholder="11 位中国大陆手机号" required aria-describedby="phone-hint err-phone">
+                  <p class="field__hint" id="phone-hint">可含空格或连字符，我们会自动去除后核对。</p>
+                  <p class="field__error" id="err-phone" role="alert" hidden></p>
+                </div>
+
+                <div class="field" data-field="date">
+                  <label for="res-date">到访日期 <span class="req">必填</span></label>
+                  <input id="res-date" name="date" type="date" required aria-describedby="date-hint err-date">
+                  <p class="field__hint" id="date-hint">请选择今日或之后的日期。</p>
+                  <p class="field__error" id="err-date" role="alert" hidden></p>
+                </div>
+
+                <div class="field" data-field="time">
+                  <label for="res-time">到访时段 <span class="req">必填</span></label>
+                  <div class="select-wrap">
+                    <select id="res-time" name="time" required aria-describedby="err-time">
+                      <option value="">请选择时段</option>
+                      <option value="10:00">上午席 · 10:00 — 11:30</option>
+                      <option value="13:30">午后席 · 13:30 — 15:00</option>
+                      <option value="15:30">申时席 · 15:30 — 17:00</option>
+                      <option value="19:00">暮色席 · 19:00 — 20:30</option>
+                    </select>
+                    <svg class="icon select-wrap__icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+                  </div>
+                  <p class="field__error" id="err-time" role="alert" hidden></p>
+                </div>
+
+                <div class="field" data-field="party">
+                  <label for="res-party">入席人数 <span class="req">必填</span></label>
+                  <input id="res-party" name="party" type="number" inputmode="numeric" min="1" max="12" step="1" value="2" required aria-describedby="party-hint err-party">
+                  <p class="field__hint" id="party-hint">每席 1 — 12 位；八位以上请致电安排包席。</p>
+                  <p class="field__error" id="err-party" role="alert" hidden></p>
+                </div>
+
+                <div class="field" data-field="tea">
+                  <label for="res-tea">茶品或茶席 <span class="req">必填</span></label>
+                  <div class="select-wrap">
+                    <select id="res-tea" name="tea" required aria-describedby="err-tea">
+                      <option value="">请选择茶品或茶席</option>
+                      <option value="明前龙井 · 双人品鉴">明前龙井 · 双人品鉴</option>
+                      <option value="福鼎白毫 · 清饮三泡">福鼎白毫 · 清饮三泡</option>
+                      <option value="武夷肉桂 · 岩骨花香">武夷肉桂 · 岩骨花香</option>
+                      <option value="凤凰单丛 · 蜜兰山韵">凤凰单丛 · 蜜兰山韵</option>
+                      <option value="古树熟普 · 围炉暖席">古树熟普 · 围炉暖席</option>
+                      <option value="四时茶席 · 主理人配茶">四时茶席 · 主理人配茶</option>
+                    </select>
+                    <svg class="icon select-wrap__icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+                  </div>
+                  <p class="field__error" id="err-tea" role="alert" hidden></p>
+                </div>
+
+                <div class="field field--full" data-field="notes">
+                  <label for="res-notes">附言 <span class="optional">选填</span></label>
+                  <textarea id="res-notes" name="notes" rows="3" maxlength="300" placeholder="口味偏好、忌口、同行长者或孩童，或想留的一句话……" aria-describedby="notes-count"></textarea>
+                  <p class="field__count" id="notes-count"><span id="notes-used">0</span> / 300</p>
+                </div>
+              </div>
+
+              <div class="form-foot">
+                <button class="btn btn--solid" type="submit">
+                  <span>生成茶帖</span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </button>
+                <p>提交后仅在本机生成茶帖并记录意向，不会自动发送或扣款。请保存茶帖，并致电茶舍确认席位。</p>
+              </div>
+            </form>
+          </div>
+
+          <!-- Generated real DOM confirmation -->
+          <article class="tie-card" id="tie-card" tabindex="-1" aria-labelledby="tie-title" hidden>
+            <header class="tie-card__top">
+              <p>山屿茶事 <span>SHANYU TEA HOUSE</span></p>
+              <span class="seal" aria-hidden="true"><span>山</span><span>屿</span></span>
+            </header>
+            <div class="tie-card__rule" aria-hidden="true"><span></span></div>
+            <p class="tie-card__kicker">茶 帖 · TEA INVITATION</p>
+            <h3 id="tie-title">茶帖已生成</h3>
+            <p class="tie-card__intro">预约意向已记录于本机。请保存茶帖，并致电茶舍确认席位与茶品；席位以茶师电话回复为准。</p>
+            <p class="tie-card__code-row"><span>帖号</span><strong id="tie-code">SY-000000</strong></p>
+            <dl class="tie-card__details">
+              <div><dt>邀约</dt><dd id="tie-name">—</dd></div>
+              <div><dt>到访</dt><dd><span id="tie-date">—</span><span class="tie-card__sep">·</span><span id="tie-time">—</span></dd></div>
+              <div><dt>人数</dt><dd id="tie-party">—</dd></div>
+              <div><dt>茶席</dt><dd id="tie-tea">—</dd></div>
+              <div><dt>手机</dt><dd id="tie-phone">—</dd></div>
+              <div><dt>附言</dt><dd id="tie-notes">—</dd></div>
+            </dl>
+            <div class="tie-card__notice">
+              <p>此为预约意向记录，非实时确认。如需改期或取消，请直接致电茶舍。</p>
+              <a class="tie-card__tel" href="tel:057187650216">0571 · 8765 0216</a>
+            </div>
+            <div class="tie-card__actions">
+              <button class="btn btn--solid" type="button" id="tie-copy"><span>复制茶帖</span><svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button>
+              <button class="btn btn--line" type="button" id="tie-print"><span>打印 / 存为 PDF</span></button>
+              <button class="text-btn" type="button" id="tie-new">再约一席</button>
+            </div>
+            <p class="tie-card__copy-status" id="tie-copy-status" role="status" aria-live="polite"></p>
+            <footer class="tie-card__footer">山屿茶事 · 杭州市西湖区梅灵南路 · 每日 10:00 — 21:00</footer>
+          </article>
+
+          <p class="sr-only" id="reserve-live" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer__top">
+      <div class="footer__statement reveal">
+        <p class="eyebrow">山屿茶事 <span>SHANYU TEA HOUSE</span></p>
+        <h2 id="footer-title">山高水长，<br><em>吃茶去。</em></h2>
+        <span class="seal footer__seal" aria-hidden="true"><span>四</span><span>时</span></span>
+      </div>
+
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h3>卷目 <span>INDEX</span></h3>
+          <a href="#teas">01 &nbsp; 茶单</a>
+          <a href="#craft">02 &nbsp; 手作</a>
+          <a href="#ware">03 &nbsp; 茶器</a>
+          <a href="#journal">04 &nbsp; 茶笺</a>
+          <a href="#reserve">05 &nbsp; 预约</a>
+          <a href="../index.html">↗ &nbsp; 四境总入口</a>
+        </div>
+        <div class="footer__col">
+          <h3>来访 <span>VISIT</span></h3>
+          <p>杭州市西湖区梅灵南路<br>云栖里 17 号</p>
+          <a class="footer__tel" href="tel:057187650216">0571 · 8765 0216</a>
+          <p>每日 10:00 — 21:00<br><span>最晚入席 19:00</span></p>
+        </div>
+        <div class="footer__col footer__col--note">
+          <h3>小笺 <span>NOTE</span></h3>
+          <p>茶席预约请提前一日。若遇山雨，我们会提前致电与您改期；迟到逾三十分钟，席位将让与候补客人。</p>
+          <p>茶单随节气略作调整，以当日茶师手写水牌为准。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 山屿茶事 · SHANYU TEA HOUSE</p>
+      <p>本站为东方茶事品牌概念站。茶单、器物与茶席信息为虚构创作；预约仅在本机生成茶帖并记录意向，不构成在线支付或实时确认。</p>
+      <a class="footer__toplink" href="#top">回到卷首 <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a>
+    </div>
+
+    <div class="footer__land" aria-hidden="true">
+      <svg viewBox="0 0 1440 250" preserveAspectRatio="xMidYMax slice" focusable="false">
+        <path d="M0 250 L0 172 C 133 127 221 151 323 107 C 421 65 500 98 592 77 C 708 50 792 112 884 125 C 1003 143 1072 73 1188 96 C 1281 114 1349 157 1440 139 L1440 250Z" fill="#071712" opacity=".7"/>
+        <g fill="none" stroke="#eadcc3" stroke-width=".8" opacity=".13">
+          <path d="M0 161 C 129 122 226 157 330 111 C 428 69 510 104 598 85 C 713 62 794 124 890 134 C 1005 148 1074 83 1188 105 C 1280 122 1354 163 1440 148"/>
+          <path d="M0 185 C 135 151 220 177 331 134 C 430 96 516 128 607 109 C 719 86 801 144 897 154 C 1012 170 1080 107 1189 129 C 1286 150 1356 185 1440 170"/>
+          <path d="M0 210 C 145 178 236 197 346 160 C 443 126 525 153 620 135 C 733 115 816 171 910 182 C 1022 196 1090 139 1193 160 C 1297 180 1356 210 1440 198"/>
+          <path d="M0 234 C 153 207 244 221 358 190 C 458 162 540 184 636 170 C 747 151 832 200 928 213 C 1035 226 1100 175 1201 193 C 1302 210 1364 235 1440 225"/>
+        </g>
+        <path d="M1183 250 C 1195 223 1219 200 1246 202 C 1269 203 1281 225 1305 221 C 1333 216 1358 182 1398 173 C 1420 168 1434 171 1440 174 L1440 250Z" fill="#0b211b"/>
+      </svg>
+    </div>
+  </footer>
+
+  <!-- ============================== CART DRAWER ============================== -->
+  <div class="layer cart-layer" id="cart-layer" hidden aria-hidden="true">
+    <div class="layer__scrim" data-cart-close aria-hidden="true"></div>
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" tabindex="-1">
+      <header class="cart-drawer__head">
+        <div>
+          <p class="eyebrow">YOUR TEA TABLE</p>
+          <h2 id="cart-title">茶席清单</h2>
+        </div>
+        <button class="icon-btn" id="cart-close" type="button" aria-label="关闭茶席清单">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </header>
+      <p class="cart-drawer__note">将喜欢的器物暂记于此。清单保存在本机，到店或致电时告知茶师即可。</p>
+
+      <div class="cart-drawer__items" id="cart-items"></div>
+      <div class="cart-empty" id="cart-empty" hidden>
+        <svg viewBox="0 0 180 150" aria-hidden="true" focusable="false">
+          <circle cx="90" cy="72" r="58" fill="none" stroke="currentColor" stroke-width=".8" stroke-dasharray="1 8"/>
+          <path d="M39 65 C 52 116 128 116 141 65 Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+          <ellipse cx="90" cy="65" rx="51" ry="14" fill="none" stroke="currentColor" stroke-width="1.3"/>
+          <ellipse cx="90" cy="68" rx="40" ry="9" fill="currentColor" opacity=".12"/>
+          <path d="M63 35 C 54 25 72 20 63 9 M 92 31 C 83 20 101 15 92 2 M 121 35 C 112 25 130 20 121 9" fill="none" stroke="currentColor" stroke-width="1" opacity=".45" stroke-linecap="round"/>
+          <path d="M27 135 H153" stroke="currentColor" stroke-width=".8" opacity=".3"/>
+        </svg>
+        <p>茶席尚空，<br>去挑一件趁手的器物吧。</p>
+        <button class="text-btn" id="cart-browse" type="button">回看茶器</button>
+      </div>
+
+      <footer class="cart-drawer__foot">
+        <div class="cart-subtotal"><span>小计 <small>SUBTOTAL</small></span><strong id="cart-subtotal">¥0</strong></div>
+        <p class="cart-drawer__small">本页不设在线支付。器物的取送与包装，请与茶师电话确认。</p>
+        <div class="cart-drawer__actions">
+          <a class="btn btn--solid" href="tel:057187650216" id="cart-call">
+            <span>致电茶师预留</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+          </a>
+          <button class="btn btn--line" id="cart-clear" type="button" disabled><span>清空清单</span></button>
+        </div>
+        <p class="cart-drawer__status" id="cart-status" role="status" aria-live="polite"></p>
+      </footer>
+    </aside>
+  </div>
+
+  <!-- ============================== JOURNAL READER ============================== -->
+  <div class="layer reader-layer" id="reader-layer" hidden aria-hidden="true">
+    <div class="layer__scrim layer__scrim--reader" data-reader-close aria-hidden="true"></div>
+    <section class="reader-book" role="dialog" aria-modal="true" aria-labelledby="reader-title" tabindex="-1">
+      <aside class="reader-book__cover" aria-hidden="true">
+        <p class="reader-book__kicker">山屿茶笺 <span>JOURNAL</span></p>
+        <span class="reader-book__num" id="reader-cover-num">01</span>
+        <p class="reader-book__vertical" id="reader-cover-vertical">雨落梅家坞</p>
+        <div class="reader-book__motif">
+          <svg viewBox="0 0 360 520" preserveAspectRatio="xMidYMax slice" focusable="false">
+            <circle cx="238" cy="164" r="84" fill="#e9dcc3" opacity=".1"/>
+            <circle cx="238" cy="164" r="95" fill="none" stroke="#e9dcc3" stroke-width=".7" opacity=".22"/>
+            <path d="M0 368 C 62 326 106 334 152 292 C 188 259 218 268 250 294 C 285 323 312 290 360 257 L360 520 L0 520Z" fill="#0a211b" opacity=".62"/>
+            <g fill="none" stroke="#eadcc3" stroke-width=".8" opacity=".22">
+              <path d="M0 349 C 64 311 111 320 155 281 C 190 250 219 258 253 283 C 285 307 317 281 360 248"/>
+              <path d="M0 384 C 72 350 113 350 165 314 C 202 289 226 292 255 311 C 291 336 324 310 360 291"/>
+              <path d="M0 419 C 77 389 122 383 175 350 C 206 331 231 329 260 343 C 295 360 328 343 360 331"/>
+              <path d="M0 455 C 86 427 133 415 184 390 C 218 372 243 371 271 381 C 303 393 331 385 360 374"/>
+              <path d="M0 488 C 90 465 143 450 196 429 C 227 416 251 413 280 420 C 308 428 336 425 360 416"/>
+            </g>
+            <g fill="none" stroke="#eadcc3" stroke-width="1.1" stroke-linecap="round" opacity=".35">
+              <path d="M89 174 q8 -8 16 0 q8 -8 16 0"/><path d="M132 200 q6 -6 11 0 q7 -6 13 0"/>
+            </g>
+          </svg>
+        </div>
+        <p class="reader-book__cover-note">山居无事，唯茶与字。</p>
+      </aside>
+
+      <div class="reader-book__page">
+        <header class="reader-book__top">
+          <p class="eyebrow">READING ROOM <span>·</span> 山中茶笺</p>
+          <div class="reader-book__tools">
+            <span class="reader-book__counter" id="reader-counter">01 / 03</span>
+            <button class="icon-btn" id="reader-close" type="button" aria-label="关闭阅读器">
+              <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+            </button>
+          </div>
+        </header>
+
+        <div class="reader-book__scroll" id="reader-scroll" tabindex="-1">
+          <article class="reader-article" aria-labelledby="reader-title">
+            <p class="reader-article__meta">
+              <span id="reader-category">山居 · 春雨</span>
+              <time id="reader-date" datetime="2026-04-18">2026.04.18</time>
+              <span id="reader-author">沈知白</span>
+              <span id="reader-readtime">6 分钟</span>
+            </p>
+            <h2 id="reader-title">雨落梅家坞</h2>
+            <p class="reader-article__standfirst" id="reader-standfirst">暮春的雨落在梅家坞，先打湿瓦檐，再顺着茶山的等高线慢慢往下走。</p>
+            <div class="reader-prose" id="reader-prose"></div>
+            <footer class="reader-article__end">
+              <span class="seal seal--sm" aria-hidden="true"><span>山</span><span>屿</span></span>
+              <p>文 / <span id="reader-author-end">沈知白</span><br><span>插图 / 山屿茶事手绘</span></p>
+            </footer>
+          </article>
+        </div>
+
+        <footer class="reader-book__bottom">
+          <button class="reader-nav" id="reader-prev" type="button">
+            <span class="reader-nav__dir"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg>上一篇</span>
+            <span class="reader-nav__title" id="reader-prev-title">—</span>
+          </button>
+          <button class="reader-nav reader-nav--next" id="reader-next" type="button">
+            <span class="reader-nav__dir">下一篇<svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+            <span class="reader-nav__title" id="reader-next-title">—</span>
+          </button>
+        </footer>
+        <p class="sr-only" id="reader-live" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

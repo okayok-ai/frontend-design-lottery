@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Frontend Design Lottery"
+message: "If you use this benchmark, skill or arena, please cite the repository and its recorded run."
+abstract: "One frozen frontend brief, multiple model runs, four independent websites and an entrance hall per run, compared on a public six-criterion rubric."
+type: software
+authors:
+  - name: "Okayok"
+version: 1.0.0
+date-released: "2026-12-19"
+license: MIT
+url: "https://github.com/okayok-ai/frontend-design-lottery"
+repository-code: "https://github.com/okayok-ai/frontend-design-lottery"

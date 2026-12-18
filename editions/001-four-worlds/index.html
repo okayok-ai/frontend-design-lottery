@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0c0b">
+  <meta name="description" content="四境——一次前端设计抽卡：山屿茶事、AXIOM、ORÉLIA、KERN 四个独立世界，从同一扇门进入。">
+  <title>四境 · Four Worlds — 前端设计抽卡</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23090a09'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23f3efe6' stroke-width='2'/%3E%3Cpath d='M16 32h32M32 16v32M17 47 47 17' stroke='%23f3efe6' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23d9ff43'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="hall.css">
+  <script src="hall.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#exhibition">跳到四境展厅</a>
+  <h1 class="sr-only">四境 · Four Worlds — 一次前端设计抽卡</h1>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <a class="brand" href="../../index.html" aria-label="返回 Frontend Design Lottery 抽卡大厅">
+      <svg class="brand__mark" viewBox="0 0 42 42" aria-hidden="true">
+        <circle cx="21" cy="21" r="19.5" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M11 21h20M21 11v20" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="21" cy="21" r="7" fill="currentColor"/>
+        <path d="M7 35 35 7" stroke="currentColor" stroke-width="1.2"/>
+      </svg>
+      <span class="brand__cn">四境</span>
+      <span class="brand__en"><strong>FOUR WORLDS</strong><span>DESIGN LOTTERY · VOL. 01</span></span>
+    </a>
+
+    <p class="masthead__note"><span class="pulse" aria-hidden="true"></span>一次前端设计抽卡 · 四座独立之境</p>
+
+    <nav class="direct" aria-label="四境直达链接">
+      <a href="01-tea/index.html" data-direct="tea"><span>01</span>山屿茶事</a>
+      <a href="02-axiom/index.html" data-direct="axiom"><span>02</span>AXIOM</a>
+      <a href="03-orelia/index.html" data-direct="orelia"><span>03</span>ORÉLIA</a>
+      <a href="04-kern/index.html" data-direct="kern"><span>04</span>KERN</a>
+    </nav>
+
+    <button class="guide-button" id="openGuide" type="button" aria-haspopup="dialog" aria-controls="guideDialog">
+      <span>观展说明</span>
+      <span class="guide-button__mark" aria-hidden="true">?</span>
+    </button>
+  </header>
+
+  <div class="mobile-index" aria-label="四境直达链接">
+    <a href="01-tea/index.html"><span>01</span>山屿茶事</a>
+    <a href="02-axiom/index.html"><span>02</span>AXIOM</a>
+    <a href="03-orelia/index.html"><span>03</span>ORÉLIA</a>
+    <a href="04-kern/index.html"><span>04</span>KERN</a>
+  </div>
+
+  <main class="exhibition" id="exhibition" data-active="" aria-label="四境交互式展厅" tabindex="-1">
+    <!-- 01 · 山屿茶事 -->
+    <a class="world world--tea" data-world="tea" data-index="0" href="01-tea/index.html" aria-label="进入 01 山屿茶事，东方静奢茶事">
+      <div class="world__art tea-art" aria-hidden="true">
+        <span class="tea-art__sun"></span>
+        <span class="tea-art__mist tea-art__mist--one"></span>
+        <span class="tea-art__mist tea-art__mist--two"></span>
+        <svg class="tea-art__mountains" viewBox="0 0 900 540" preserveAspectRatio="xMidYMax slice">
+          <path class="mount mount--far" d="M0 384C92 358 138 302 198 322c60 20 85 69 148 42 70-30 108-126 188-101 70 22 96 127 174 101 67-22 107-86 188-55v231H0Z"/>
+          <path class="mount mount--mid" d="M0 430c88-28 147-83 226-61 60 17 105 75 177 58 85-20 123-108 217-82 78 22 116 111 196 87 38-11 62-35 84-55v163H0Z"/>
+          <path class="mount mount--near" d="M0 493c102-14 166-58 256-36 94 22 150 64 246 41 98-24 167-73 258-38 51 19 91 30 140 23v57H0Z"/>
+          <path class="mount-line" d="M0 458c127-27 189-60 296-37 118 26 175 63 278 28 110-37 192-60 326-9"/>
+        </svg>
+        <svg class="tea-art__bowl" viewBox="0 0 320 310">
+          <defs>
+            <radialGradient id="teaSoup" cx="46%" cy="42%" r="64%">
+              <stop offset="0" stop-color="#d5a15f"/>
+              <stop offset=".58" stop-color="#a9682f"/>
+              <stop offset="1" stop-color="#6d3d1f"/>
+            </radialGradient>
+            <linearGradient id="teaCeramic" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f4ecdc"/>
+              <stop offset=".52" stop-color="#d7cab2"/>
+              <stop offset="1" stop-color="#a99a80"/>
+            </linearGradient>
+          </defs>
+          <g class="steam">
+            <path d="M128 122c-27-31 28-43 0-79-20-27 5-37 10-43"/>
+            <path d="M164 111c31-36-26-51 3-86 20-24-2-36-10-40"/>
+            <path d="M197 124c-19-24 21-34 0-62-15-21 4-31 10-38"/>
+          </g>
+          <ellipse cx="160" cy="224" rx="110" ry="38" fill="#7a6850" opacity=".22"/>
+          <path d="M52 142c3 63 35 122 86 142h44c51-20 83-79 86-142Z" fill="url(#teaCeramic)"/>
+          <path d="M88 247c13 21 33 35 52 44h40c20-9 39-23 52-44-22 18-45 29-72 31-28-2-51-13-72-31Z" fill="#8f7e66" opacity=".55"/>
+          <ellipse cx="160" cy="142" rx="108" ry="34" fill="#f2e9d8"/>
+          <ellipse cx="160" cy="142" rx="98" ry="27" fill="url(#teaSoup)"/>
+          <ellipse cx="137" cy="134" rx="40" ry="8" fill="#f2c78f" opacity=".36"/>
+          <g class="ripples" fill="none" stroke="#f4d7a9" stroke-width="1.1">
+            <ellipse cx="160" cy="144" rx="26" ry="6"/>
+            <ellipse cx="160" cy="144" rx="61" ry="14"/>
+            <ellipse cx="160" cy="144" rx="87" ry="20"/>
+          </g>
+          <path d="M48 141c0 11 50 24 112 24s112-13 112-24" fill="none" stroke="#f5ecd9" stroke-width="2.2"/>
+        </svg>
+        <i class="tea-leaf tea-leaf--one"></i>
+        <i class="tea-leaf tea-leaf--two"></i>
+        <i class="tea-leaf tea-leaf--three"></i>
+      </div>
+
+      <div class="world__top">
+        <span class="world__no">01</span>
+        <span class="world__kind">ORIENT · 静奢</span>
+      </div>
+
+      <div class="world__spine" aria-hidden="true">
+        <span class="spine__no">NO. 01</span>
+        <span class="spine__title">山屿茶事</span>
+        <span class="spine__kind">东方静奢茶事</span>
+      </div>
+
+      <div class="world__copy">
+        <p class="world__eyebrow">ORIENTAL QUIET LUXURY <span>／ 东方静奢</span></p>
+        <h2 class="world__title tea-title"><span>山屿</span><span>茶事</span></h2>
+        <p class="world__roman">SHANYU <span>·</span> A TEA HOUSE IN THE MOUNTAINS</p>
+        <p class="world__desc">宣纸为席，松烟作墨。五款中国茶随卷在盏中换色；把一味山气、一段火候与一席留白，慢慢交还给你。</p>
+        <ul class="world__tags" aria-label="体验特色">
+          <li>滚动换汤</li><li>五道工艺</li><li>山中日志</li>
+        </ul>
+        <span class="world__enter"><span>入境</span><span class="enter__arrow" aria-hidden="true">↗</span></span>
+      </div>
+
+      <div class="world__foot"><span>30°N · 119°E</span><span>山屿茶事 / 卷一</span></div>
+    </a>
+
+    <!-- 02 · AXIOM -->
+    <a class="world world--axiom" data-world="axiom" data-index="1" href="02-axiom/index.html" aria-label="进入 02 AXIOM，暗黑未来主义数字工作室">
+      <div class="world__art axiom-art" aria-hidden="true">
+        <div class="axiom-grid"></div>
+        <svg class="axiom-ribbons" viewBox="0 0 900 720" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="axiomLime" x1="0" y1="0" x2="1" y2="0.4">
+              <stop offset="0" stop-color="#cfff39" stop-opacity="0"/>
+              <stop offset=".3" stop-color="#d9ff43" stop-opacity=".95"/>
+              <stop offset=".7" stop-color="#8cf6dd" stop-opacity=".55"/>
+              <stop offset="1" stop-color="#d9ff43" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="axiomPale" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#edffd0" stop-opacity="0"/>
+              <stop offset=".5" stop-color="#d9ff43" stop-opacity=".42"/>
+              <stop offset="1" stop-color="#f3ffdf" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <g class="ribbon ribbon--a"><path d="M-80 520C100 268 242 648 430 420 610 201 676 372 970 98"/></g>
+          <g class="ribbon ribbon--b"><path d="M-60 250C96 446 272 118 448 334 636 565 744 300 980 466"/></g>
+          <g class="ribbon ribbon--c"><path d="M-40 642C152 426 304 610 512 468 712 332 730 520 958 280"/></g>
+          <g class="ribbon ribbon--d"><path d="M90 790C198 614 290 706 432 610 596 501 716 470 840 228"/></g>
+          <g class="ribbon ribbon--e"><path d="M190-60C224 116 404 94 468 254 532 414 636 358 746 520"/></g>
+        </svg>
+        <span class="axiom-cross axiom-cross--a">+</span>
+        <span class="axiom-cross axiom-cross--b">+</span>
+        <span class="axiom-coord">31.2304°N / 121.4737°E</span>
+      </div>
+
+      <div class="world__top">
+        <span class="world__no">02</span>
+        <span class="world__kind">DIGITAL · 未来</span>
+      </div>
+
+      <div class="world__spine" aria-hidden="true">
+        <span class="spine__no">NO. 02</span>
+        <span class="spine__title spine__title--mono">AXIOM</span>
+        <span class="spine__kind">暗黑未来主义数字工作室</span>
+      </div>
+
+      <div class="world__copy">
+        <p class="world__eyebrow">DIGITAL STUDIO / EXPERIMENTAL SYSTEMS <span>／ 未来</span></p>
+        <h2 class="world__title axiom-title" aria-label="AXIOM">AXIOM<span class="axiom-title__dot" aria-hidden="true">.</span></h2>
+        <p class="world__roman">MAKE SIGNAL <span>／</span> FROM STATIC</p>
+        <p class="world__desc">把策略、设计与代码熔成一道荧光信号。实时丝绸粒子、六则未来案例，以及一座可以亲手调频的生成艺术实验室。</p>
+        <ul class="world__tags" aria-label="体验特色">
+          <li>实时粒子场</li><li>六案多重筛选</li><li>LAB 生成艺术</li>
+        </ul>
+        <span class="world__enter"><span>访问工作室</span><span class="enter__arrow" aria-hidden="true">↗</span></span>
+      </div>
+
+      <div class="world__foot"><span>SHANGHAI / REMOTE</span><span>AXIOM® / 2026</span></div>
+    </a>
+
+    <!-- 03 · ORÉLIA -->
+    <a class="world world--orelia" data-world="orelia" data-index="2" href="03-orelia/index.html" aria-label="进入 03 ORÉLIA，装饰艺术高级香氛">
+      <div class="world__art orelia-art" aria-hidden="true">
+        <span class="orelia-art__rays"></span>
+        <span class="orelia-art__halo"></span>
+        <svg class="orelia-art__fan" viewBox="0 0 700 710" preserveAspectRatio="xMidYMid slice">
+          <g fill="none" stroke="currentColor">
+            <path d="M84 500a266 266 0 0 1 532 0"/>
+            <path d="M111 500a239 239 0 0 1 478 0"/>
+            <path d="M141 500a209 209 0 0 1 418 0"/>
+            <path d="M181 500a169 169 0 0 1 338 0"/>
+            <path d="M350 218v530M102 340l496 300M598 340 102 640M40 500h620"/>
+            <path d="M177 294 350 500l173-206M202 332l148 168 148-168"/>
+          </g>
+          <g fill="currentColor">
+            <path d="m350 234 8 22 22 8-22 8-8 22-8-22-22-8 22-8Z"/>
+            <circle cx="350" cy="172" r="2.5"/><circle cx="294" cy="184" r="1.6"/><circle cx="406" cy="184" r="1.6"/>
+          </g>
+        </svg>
+        <svg class="orelia-art__bottle" viewBox="0 0 260 390">
+          <defs>
+            <linearGradient id="orGlass" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#3c2b1b" stop-opacity=".9"/>
+              <stop offset=".46" stop-color="#b98443" stop-opacity=".65"/>
+              <stop offset="1" stop-color="#20140c" stop-opacity=".92"/>
+            </linearGradient>
+            <linearGradient id="orGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f0d797"/>
+              <stop offset=".5" stop-color="#c8a76a"/>
+              <stop offset="1" stop-color="#8d6a3b"/>
+            </linearGradient>
+          </defs>
+          <g fill="none" stroke="url(#orGold)" stroke-linejoin="round">
+            <path d="M106 86h48l8 46c28 14 46 40 46 78v112c0 30-24 54-54 54h-48c-30 0-54-24-54-54V210c0-38 18-64 46-78Z" fill="url(#orGlass)" stroke-width="2"/>
+            <path d="M98 53h64v33H98z" fill="#15100a" stroke-width="2.5"/>
+            <path d="M93 53h74M98 64h64M104 75h52" stroke-width="1"/>
+            <path d="M86 166c31 13 58 13 88 0M86 334c31 11 58 11 88 0" opacity=".8"/>
+            <path d="M100 196v116M110 194v119" stroke-width=".7" opacity=".65"/>
+            <rect x="95" y="226" width="70" height="54" rx="0" fill="#15100b" fill-opacity=".65" stroke-width="1.2"/>
+            <path d="M107 249h46M112 261h36" stroke-width="1"/>
+          </g>
+          <text x="130" y="245" fill="#e8cf98" font-size="10" letter-spacing="3" text-anchor="middle" font-family="Georgia,serif">ORÉLIA</text>
+          <text x="130" y="273" fill="#c8a76a" font-size="5.5" letter-spacing="2" text-anchor="middle" font-family="Georgia,serif">PARFUM · PARIS</text>
+          <path d="M74 208c7-22 18-36 32-44" fill="none" stroke="#f3dfad" stroke-width="1.5" opacity=".5"/>
+        </svg>
+        <span class="or-star or-star--a"></span><span class="or-star or-star--b"></span><span class="or-star or-star--c"></span>
+      </div>
+
+      <div class="world__top">
+        <span class="world__no">03</span>
+        <span class="world__kind">PARFUM · 香氛</span>
+      </div>
+
+      <div class="world__spine" aria-hidden="true">
+        <span class="spine__no">NO. 03</span>
+        <span class="spine__title spine__title--deco">ORÉLIA</span>
+        <span class="spine__kind">装饰艺术高级香氛</span>
+      </div>
+
+      <div class="world__copy">
+        <p class="world__eyebrow">ART DECO HAUTE PARFUMERIE <span>／ 香氛</span></p>
+        <h2 class="world__title orelia-title">ORÉLIA</h2>
+        <p class="world__roman">L’ART DU PARFUM <span>·</span> PARIS — SHANGHAI</p>
+        <p class="world__desc">黑曜石上的鎏金几何，三支香与一座可探索的香调金字塔。为一只香水瓶刻下你的名字，再把它安放进礼盒。</p>
+        <ul class="world__tags" aria-label="体验特色">
+          <li>香调金字塔</li><li>氛围滤镜</li><li>刻字礼盒</li>
+        </ul>
+        <span class="world__enter"><span>进入香室</span><span class="enter__arrow" aria-hidden="true">↗</span></span>
+      </div>
+
+      <div class="world__foot"><span>48.8566°N · 2.3522°E</span><span>ORÉLIA / ÉDITION 03</span></div>
+    </a>
+
+    <!-- 04 · KERN -->
+    <a class="world world--kern" data-world="kern" data-index="3" href="04-kern/index.html" aria-label="进入 04 KERN，瑞士编辑风格独立杂志">
+      <div class="world__art kern-art" aria-hidden="true">
+        <div class="kern-art__grid"></div>
+        <span class="kern-art__block"></span>
+        <span class="kern-art__disc"></span>
+        <span class="kern-art__giant">K</span>
+        <span class="kern-art__micro kern-art__micro--a">ORDNUNG</span>
+        <span class="kern-art__micro kern-art__micro--b">Nº 07 / TEMPO</span>
+        <span class="kern-art__rule"></span>
+        <div class="kern-art__ticker"><div><span>RHYTHM</span><i>✳</i><span>SPEED</span><i>✳</i><span>SILENCE</span><i>✳</i><span>RHYTHM</span><i>✳</i><span>SPEED</span><i>✳</i><span>SILENCE</span><i>✳</i></div></div>
+      </div>
+
+      <div class="world__top">
+        <span class="world__no">04</span>
+        <span class="world__kind">EDITORIAL · 编辑</span>
+      </div>
+
+      <div class="world__spine" aria-hidden="true">
+        <span class="spine__no">NO. 04</span>
+        <span class="spine__title spine__title--kern">KERN</span>
+        <span class="spine__kind">瑞士编辑风格独立杂志</span>
+      </div>
+
+      <div class="world__copy">
+        <p class="world__eyebrow">INDEPENDENT JOURNAL / SWISS GRID <span>／ 编辑</span></p>
+        <h2 class="world__title kern-title">KERN<span class="kern-title__reg">®</span></h2>
+        <p class="world__roman">Nº 07 <span>—</span> TEMPO / 节奏专号</p>
+        <p class="world__desc">粗黑无衬线、工业橙与严格十二栏网格。八篇文章、一份会随滚动追踪的目录、六格胶片，以及可以由你重新排版的阅读现场。</p>
+        <ul class="world__tags" aria-label="体验特色">
+          <li>网格 / 列表视图</li><li>阅读排版调节</li><li>胶片灯箱</li>
+        </ul>
+        <span class="world__enter"><span>翻开本期</span><span class="enter__arrow" aria-hidden="true">↗</span></span>
+      </div>
+
+      <div class="world__foot"><span>47.3769°N · 8.5417°E</span><span>KERN / ISSUE 07</span></div>
+      <span class="kern-crop kern-crop--tl" aria-hidden="true"></span>
+      <span class="kern-crop kern-crop--br" aria-hidden="true"></span>
+    </a>
+  </main>
+
+  <footer class="floorbar">
+    <div class="floorbar__now" aria-live="polite">
+      <span class="floorbar__label">NOW VIEWING</span>
+      <span id="floorText">四境并置 · 请选择一境靠近</span>
+    </div>
+    <div class="floorbar__hint" aria-hidden="true">
+      <span class="hint-desktop"><kbd>←</kbd><kbd>→</kbd> 预览</span>
+      <span>悬停展开</span><span>点击入境</span>
+    </div>
+    <div class="floorbar__meta"><span>原生 HTML / CSS / ES6</span><span>NO BUILD · 2026</span></div>
+  </footer>
+
+  <dialog class="guide-dialog" id="guideDialog" aria-labelledby="guideTitle">
+    <div class="guide-dialog__inner">
+      <header class="guide-dialog__head">
+        <p class="guide-dialog__kicker">HOW TO WANDER / 观展说明</p>
+        <button class="guide-dialog__close" id="closeGuide" type="button" aria-label="关闭观展说明">关闭 <span aria-hidden="true">×</span></button>
+      </header>
+      <div class="guide-dialog__title-row">
+        <h2 id="guideTitle">四种目光，<br>一扇展厅。</h2>
+        <p>这不是一张静态导航页。四个世界共用一扇门，各有自己的速度、字体、气息与玩法。靠近一境，让它展开；再往前一步，就真正走进去。</p>
+      </div>
+
+      <ol class="guide-steps">
+        <li><span>01</span><div><h3>靠近</h3><p>移动鼠标悬停任一画面，或按 <kbd>←</kbd> <kbd>→</kbd> 逐境预览。它会在原地平滑展开。</p></div></li>
+        <li><span>02</span><div><h3>读它</h3><p>展开后能看到该境的策展简介、代表色彩与交互线索。顶部的直达目录随时可以带你入场。</p></div></li>
+        <li><span>03</span><div><h3>入境</h3><p>点击画面，或按压「入境」，进入完整的独立网站。每一境都能单独双击 <code>index.html</code> 运行，页脚也都设有返回此处的「四境总入口」。</p></div></li>
+      </ol>
+
+      <div class="guide-direct">
+        <p class="guide-direct__label">四境直达 / ENTER DIRECTLY</p>
+        <div class="guide-direct__grid">
+          <a href="01-tea/index.html"><span>01</span><strong>山屿茶事</strong><small>东方静奢 · 茶席与山中日志</small><i aria-hidden="true">↗</i></a>
+          <a href="02-axiom/index.html"><span>02</span><strong>AXIOM</strong><small>暗黑未来 · 数字工作室与生成实验室</small><i aria-hidden="true">↗</i></a>
+          <a href="03-orelia/index.html"><span>03</span><strong>ORÉLIA</strong><small>装饰艺术 · 高级香氛与刻字礼盒</small><i aria-hidden="true">↗</i></a>
+          <a href="04-kern/index.html"><span>04</span><strong>KERN</strong><small>瑞士编辑 · 独立杂志第 07 期</small><i aria-hidden="true">↗</i></a>
+        </div>
+      </div>
+
+      <footer class="guide-dialog__foot">
+        <p><strong>观展提示</strong>　键盘可用 <kbd>Tab</kbd> 聚焦任一境，<kbd>Enter</kbd> 入境；<kbd>Esc</kbd> 收起当前展开。触屏与窄屏下四境会排成可滚动的目录，直接点按即可。</p>
+        <p>整座展厅为纯前端原生实现，不需要安装、构建或联网。所有表单与清单仅使用浏览器本地存储，不会上传。</p>
+      </footer>
+    </div>
+  </dialog>
+
+  <noscript>
+    <div class="noscript">四境的动态展厅需要启用 JavaScript。你仍可通过 <a href="01-tea/index.html">山屿茶事</a>、<a href="02-axiom/index.html">AXIOM</a>、<a href="03-orelia/index.html">ORÉLIA</a>、<a href="04-kern/index.html">KERN</a> 直接进入。</div>
+  </noscript>
+</body>
+</html>

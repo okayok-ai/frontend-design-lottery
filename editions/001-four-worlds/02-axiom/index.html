@@ -1,0 +1,1315 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#060807">
+  <meta name="description" content="AXIOM 是一家独立的数字设计工作室。我们用策略、字体、代码与空间，为有野心的品牌制造无法被忽略的信号。">
+  <title>AXIOM — 数字设计工作室 / Signal Over Noise</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23060807'/%3E%3Cpath d='M4 28 12 4h8l8 24h-5l-2-6H11l-2 6H4Zm9-11h6l-3-8-3 8Z' fill='%23d9ff43'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容 <span>SKIP TO CONTENT</span></a>
+
+  <canvas id="silkField" class="silk-field" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner wrap">
+      <a class="brand" href="#top" aria-label="AXIOM，返回页面顶部">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path d="M1.5 30 11.4 2h8.8L30.5 30h-6.8l-2.3-7H10.4l-2.3 7H1.5Zm10-12.6h5.7L14.3 8l-2.8 9.4Z" fill="currentColor" fill-rule="evenodd"/>
+          <path d="M22 2h5.2L30 8.6h-5.2L22 2Z" fill="currentColor"/>
+        </svg>
+        <span class="brand-word">AXIOM</span>
+        <span class="brand-sub">STUDIO<span>/SH</span></span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+        <a href="#work"><span class="nav-index">01</span><span class="nav-cn">工作</span><span class="nav-en">WORK</span></a>
+        <a href="#lab"><span class="nav-index">02</span><span class="nav-cn">实验室</span><span class="nav-en">LAB</span></a>
+        <a href="#method"><span class="nav-index">03</span><span class="nav-cn">方法</span><span class="nav-en">METHOD</span></a>
+        <a href="#brief"><span class="nav-index">04</span><span class="nav-cn">简报</span><span class="nav-en">BRIEF</span></a>
+        <p class="nav-note">独立数字设计工作室<br>上海 · 31.2304° N / 121.4737° E</p>
+      </nav>
+
+      <div class="header-clock" aria-label="上海当前时间">
+        <span class="clock-label">SHANGHAI <i>UTC+8</i></span>
+        <time id="shanghaiClock" datetime="">--:--:--</time>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="打开导航菜单">
+        <span class="menu-text">MENU</span>
+        <span class="menu-bars" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-annotations wrap" aria-hidden="true">
+        <span>[ INDEPENDENT DIGITAL DESIGN STUDIO ]</span>
+        <span>SHANGHAI / 31.2304° N — 121.4737° E</span>
+        <span>EST. 2019 — OPEN FOR TRANSMISSIONS</span>
+      </div>
+
+      <div class="hero-inner wrap">
+        <p class="hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span> SIGNAL SYSTEMS FOR AMBITIOUS BRANDS <span class="hero-eyebrow-cn">上海 · 独立创意实践</span></p>
+        <h1 class="hero-title" id="hero-title" aria-label="Signal over noise.">
+          <span class="hero-line">SIGNAL</span>
+          <span class="hero-line hero-line--outline">OVER</span>
+          <span class="hero-line hero-line--acid">NOISE<span class="hero-period">.</span></span>
+        </h1>
+
+        <div class="hero-foot">
+          <p class="hero-copy">
+            <span class="hero-copy-lead">我们不做安全的背景板。</span>
+            AXIOM 是一家独立的数字设计工作室，把策略、字体、代码与空间，编织成无法被划走的品牌信号。
+          </p>
+          <div class="hero-actions">
+            <a class="button button--acid" href="#work"><span>查看精选案例</span><small>SELECTED WORK</small><span class="button-arrow" aria-hidden="true">↓</span></a>
+            <a class="button button--line" href="#brief"><span>启动一个项目</span><small>START A BRIEF</small><span class="button-arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-rail wrap">
+        <a class="scroll-cue" href="#work"><span class="scroll-line" aria-hidden="true"></span><span>SCROLL TO TRANSMIT</span><span class="scroll-cn">向下滚动 / 01—06</span></a>
+        <div class="hero-rail-meta" aria-hidden="true">
+          <span>BRAND SYSTEMS</span><span>DIGITAL EXPERIENCES</span><span>SPATIAL STORIES</span>
+        </div>
+        <span class="hero-rail-index" aria-hidden="true">INDEX 001 — 006</span>
+      </div>
+    </section>
+
+    <div class="signal-strip" aria-hidden="true">
+      <div class="signal-track">
+        <div class="signal-group">
+          <span>SIGNAL ≠ DECORATION</span><span>STRATEGY</span><span>IDENTITY</span><span>DIGITAL</span><span>MOTION</span><span>SPACE</span><span>SIGNAL ≠ DECORATION</span><span>STRATEGY</span><span>IDENTITY</span>
+        </div>
+        <div class="signal-group">
+          <span>SIGNAL ≠ DECORATION</span><span>STRATEGY</span><span>IDENTITY</span><span>DIGITAL</span><span>MOTION</span><span>SPACE</span><span>SIGNAL ≠ DECORATION</span><span>STRATEGY</span><span>IDENTITY</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section work" id="work" aria-labelledby="work-title">
+      <div class="work-ghost" aria-hidden="true">WORK</div>
+      <div class="wrap">
+        <header class="section-heading work-heading">
+          <div class="section-heading-main">
+            <p class="section-kicker"><span>02</span> SELECTED WORK <i>/</i> 精选案例</p>
+            <h2 class="display-title" id="work-title">不追逐趋势，<br>我们制造<span class="acid">信号</span>。</h2>
+          </div>
+          <div class="section-heading-side">
+            <p class="section-side-index" aria-hidden="true">06 / 06</p>
+            <p class="section-intro">六个项目，六种语法。它们来自文化、科技、出版、出行与地域文旅——共同点是：没有一个是“还可以”。</p>
+            <p class="section-micro">SELECTED CASES · 2024—2026<br>ALL WORK IS FICTIONAL, BUILT FOR THIS PORTFOLIO.</p>
+          </div>
+        </header>
+
+        <div class="filter-console" role="region" aria-label="案例筛选器">
+          <div class="filter-top">
+            <div class="filter-title">
+              <span class="mono-label">FILTER MATRIX</span>
+              <span class="filter-sub">双轴交叉筛选 <i>·</i> 同时应用两个维度</span>
+            </div>
+            <p class="filter-count" id="filterCount" role="status" aria-live="polite"><span id="resultCount">06</span> <small>/ 06</small> <span>RESULTS</span></p>
+          </div>
+
+          <div class="filter-row">
+            <p class="filter-label" id="filterDisciplineLabel"><span>01</span> DISCIPLINE <small>学科</small></p>
+            <div class="filter-options" role="group" aria-labelledby="filterDisciplineLabel" data-filter-group="discipline">
+              <button class="filter-chip" type="button" data-value="all" aria-pressed="true">全部 <span>ALL</span></button>
+              <button class="filter-chip" type="button" data-value="brand" aria-pressed="false">品牌识别 <span>BRAND</span></button>
+              <button class="filter-chip" type="button" data-value="digital" aria-pressed="false">数字体验 <span>DIGITAL</span></button>
+              <button class="filter-chip" type="button" data-value="spatial" aria-pressed="false">空间叙事 <span>SPATIAL</span></button>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <p class="filter-label" id="filterMarketLabel"><span>02</span> MARKET <small>市场</small></p>
+            <div class="filter-options" role="group" aria-labelledby="filterMarketLabel" data-filter-group="market">
+              <button class="filter-chip" type="button" data-value="all" aria-pressed="true">全部 <span>ALL</span></button>
+              <button class="filter-chip" type="button" data-value="cn" aria-pressed="false">中国 <span>CN</span></button>
+              <button class="filter-chip" type="button" data-value="apac" aria-pressed="false">亚太 <span>APAC</span></button>
+              <button class="filter-chip" type="button" data-value="eu" aria-pressed="false">欧洲 <span>EU</span></button>
+              <button class="filter-chip" type="button" data-value="global" aria-pressed="false">国际 <span>GLOBAL</span></button>
+            </div>
+          </div>
+
+          <div class="filter-foot">
+            <p class="filter-logic"><span class="logic-tag">A × B</span> 交叉逻辑 <strong>AND</strong> <span id="filterLogicText">全部学科 × 全部市场</span></p>
+            <button class="filter-reset" id="filterReset" type="button">重置筛选 <span>RESET</span> <span aria-hidden="true">↺</span></button>
+          </div>
+        </div>
+
+        <div class="project-list" id="projectList">
+          <article class="project" data-case="echo-sea" data-discipline="brand" data-market="cn" aria-labelledby="caseName-echo-sea">
+            <div class="project-rail" aria-hidden="true"><span class="rail-num">01</span><span class="rail-line"></span><span>BRAND SYSTEM</span><span class="rail-spacer"></span><span>2026 / CN</span></div>
+            <div class="project-grid">
+              <button class="project-art" type="button" data-open-case="echo-sea" aria-haspopup="dialog" aria-label="查看《回声之海》案例详情">
+                <svg class="project-svg art-echo" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                  <defs>
+                    <radialGradient id="echoGlow" cx="72%" cy="56%" r="66%">
+                      <stop offset="0" stop-color="#d9ff43" stop-opacity=".26"/>
+                      <stop offset=".48" stop-color="#97c43a" stop-opacity=".1"/>
+                      <stop offset="1" stop-color="#060807" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="echoBand" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#d9ff43" stop-opacity="0"/>
+                      <stop offset=".24" stop-color="#d9ff43" stop-opacity=".85"/>
+                      <stop offset=".65" stop-color="#f1f4e6" stop-opacity=".6"/>
+                      <stop offset="1" stop-color="#d9ff43" stop-opacity="0"/>
+                    </linearGradient>
+                    <clipPath id="echoClip"><rect width="800" height="600"/></clipPath>
+                  </defs>
+                  <rect width="800" height="600" fill="#07110d"/>
+                  <rect width="800" height="600" fill="url(#echoGlow)"/>
+                  <g clip-path="url(#echoClip)">
+                    <g stroke="#e9f2df" stroke-width="1" opacity=".055">
+                      <path d="M0 100H800M0 200H800M0 300H800M0 400H800M0 500H800"/>
+                      <path d="M100 0V600M200 0V600M300 0V600M400 0V600M500 0V600M600 0V600M700 0V600"/>
+                    </g>
+                    <g fill="none" stroke="#d9ff43">
+                      <circle cx="558" cy="338" r="44" opacity=".72" stroke-width="1.5"/>
+                      <circle cx="558" cy="338" r="92" opacity=".36" stroke-width="1.2" stroke-dasharray="3 7"/>
+                      <circle cx="558" cy="338" r="148" opacity=".34" stroke-width="1.2"/>
+                      <circle cx="558" cy="338" r="213" opacity=".18" stroke-width="24" stroke-dasharray="1 13"/>
+                      <circle class="echo-arc" cx="558" cy="338" r="188" opacity=".9" stroke-width="3" stroke-dasharray="290 990"/>
+                      <ellipse cx="558" cy="338" rx="268" ry="56" opacity=".26" transform="rotate(-17 558 338)"/>
+                      <ellipse cx="558" cy="338" rx="268" ry="56" opacity=".2" transform="rotate(22 558 338)"/>
+                      <path d="M-30 421C92 340 186 291 292 347S484 449 592 373S752 298 830 334" stroke="url(#echoBand)" stroke-width="26" opacity=".18"/>
+                      <path d="M-20 407C101 326 195 277 301 333S493 435 601 359S761 284 839 320" stroke="url(#echoBand)" stroke-width="2.5" opacity=".86"/>
+                      <path d="M-20 437C101 356 195 307 301 363S493 465 601 389S761 314 839 350" stroke="url(#echoBand)" stroke-width="1.2" opacity=".55"/>
+                    </g>
+                    <g fill="#d9ff43">
+                      <circle cx="558" cy="338" r="5"/>
+                      <circle cx="421" cy="266" r="3"/>
+                      <circle cx="695" cy="352" r="3"/>
+                      <circle cx="600" cy="205" r="2.5"/>
+                    </g>
+                    <g stroke="#d9ff43" stroke-width="1" opacity=".62">
+                      <path d="M558 112V152M558 524V564M332 338H382M734 338H784"/>
+                    </g>
+                    <g fill="#eef3e4" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing=".1em">
+                      <text x="340" y="326">SOURCE DEPTH</text>
+                      <text x="569" y="160">SIGNAL / 001</text>
+                    </g>
+                    <path d="M36 89V326" stroke="#d9ff43" stroke-width="1" opacity=".7"/>
+                    <circle cx="36" cy="89" r="4" fill="#d9ff43"/>
+                  </g>
+                  <g fill="#eef3e4" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing=".11em">
+                    <text x="52" y="52">ECHO SEA / 回声之海</text>
+                    <text x="52" y="70" opacity=".55">AN ACOUSTIC IDENTITY SYSTEM</text>
+                  </g>
+                  <g fill="#eef3e4" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+                    <text x="52" y="215" font-size="26" font-weight="600">把深海，</text>
+                    <text x="52" y="250" font-size="26" font-weight="600">变成回声。</text>
+                  </g>
+                  <text x="52" y="280" fill="#d9ff43" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing=".12em">SINCE 1986 · SONAR ARCHIVE</text>
+                  <text x="48" y="512" fill="#eef3e4" font-family="Space Grotesk, sans-serif" font-size="88" font-weight="700" letter-spacing="-5">11,034</text>
+                  <text x="365" y="512" fill="#d9ff43" font-family="Space Grotesk, sans-serif" font-size="23" font-weight="600">M</text>
+                  <text x="52" y="541" fill="#a9b4a3" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing=".12em">METRES BELOW / 最深记录</text>
+                  <text x="748" y="566" fill="#eef3e4" opacity=".65" font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing=".12em" text-anchor="end">SOUND IS A SHAPE — 001</text>
+                </svg>
+                <span class="project-art-hint">OPEN CASE <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="project-copy">
+                <p class="project-meta"><span>BRAND IDENTITY</span><i>·</i><span>品牌识别</span></p>
+                <h3 class="project-name" id="caseName-echo-sea"><button type="button" data-open-case="echo-sea" aria-haspopup="dialog"><span class="project-name-en">ECHO SEA</span><span class="project-name-cn">回声之海</span><span class="project-name-arrow" aria-hidden="true">↗</span></button></h3>
+                <p class="project-client"><span>CLIENT</span> 回声海洋研究所</p>
+                <p class="project-desc">把 11,034 米深处的声呐数据，翻译成一套会呼吸的海洋文化品牌系统。</p>
+                <ul class="project-tags" aria-label="服务范围"><li>品牌策略</li><li>视觉识别</li><li>声音系统</li><li>展览导视</li></ul>
+                <dl class="project-facts">
+                  <div><dt>FIELD</dt><dd>海洋文化机构 / 公共展览</dd></div>
+                  <div><dt>MARKET / YEAR</dt><dd>中国 / 2026</dd></div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project project--alt" data-case="night-archive" data-discipline="digital" data-market="apac" aria-labelledby="caseName-night-archive">
+            <div class="project-rail" aria-hidden="true"><span class="rail-num">02</span><span class="rail-line"></span><span>DIGITAL EXPERIENCE</span><span class="rail-spacer"></span><span>2025 / APAC</span></div>
+            <div class="project-grid">
+              <button class="project-art" type="button" data-open-case="night-archive" aria-haspopup="dialog" aria-label="查看《夜行档案》案例详情">
+                <svg class="project-svg art-night" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                  <defs>
+                    <pattern id="nightGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+                      <path d="M32 0H0V32" fill="none" stroke="#060807" stroke-width="1" opacity=".22"/>
+                    </pattern>
+                    <pattern id="nightLines" width="6" height="8" patternUnits="userSpaceOnUse">
+                      <path d="M0 6H6" stroke="#eef3e4" stroke-width="1.5" opacity=".28"/>
+                    </pattern>
+                    <linearGradient id="nightFade" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#f4f5e9"/>
+                      <stop offset="1" stop-color="#d8ddcb"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="800" height="600" fill="#d9ff43"/>
+                  <rect width="800" height="600" fill="url(#nightGrid)"/>
+                  <rect width="800" height="56" fill="#070a08"/>
+                  <text x="32" y="34" fill="#d9ff43" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing=".13em">NIGHT ARCHIVE / 夜行档案</text>
+                  <text x="330" y="34" fill="#eef3e4" opacity=".66" font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing=".12em">VOL. 04 — THE HOURS AFTER DARK</text>
+
+                  <g fill="#060807" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">
+                    <text x="28" y="178" font-size="118" letter-spacing="-7">夜行</text>
+                    <text x="28" y="288" font-size="118" letter-spacing="-7">档案</text>
+                  </g>
+                  <g fill="#060807">
+                    <path d="M34 322H292" stroke="#060807" stroke-width="1.5"/>
+                    <text x="34" y="349" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing=".13em">AN ARCHIVE FOR THE HOURS</text>
+                    <text x="34" y="366" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing=".13em">AFTER DARK. MOVE SIDEWAYS.</text>
+                    <text x="34" y="395" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">没有目录。只有入口。</text>
+                  </g>
+                  <g transform="translate(34 422)">
+                    <circle cx="38" cy="38" r="37" fill="none" stroke="#060807" stroke-width="1.4"/>
+                    <path d="M22 48L54 28M46 28h10v10" fill="none" stroke="#060807" stroke-width="2"/>
+                    <text x="0" y="91" fill="#060807" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing=".12em">DRAG TO WANDER / 拖动漫游</text>
+                  </g>
+                  <g fill="#060807" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing=".1em" opacity=".8">
+                    <text x="190" y="454">TIME</text><text x="190" y="474">MOOD</text><text x="190" y="494">PLACE</text>
+                    <path d="M235 451h60M235 471h42M235 491h52" stroke="#060807" stroke-width="1"/>
+                  </g>
+
+                  <g class="na-float na-float--a" transform="rotate(-6 463 315)">
+                    <rect x="352" y="128" width="238" height="354" fill="#070a08"/>
+                    <rect x="365" y="141" width="212" height="328" fill="none" stroke="#d9ff43" stroke-opacity=".25"/>
+                    <text x="374" y="174" fill="#d9ff43" font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing=".12em">FILE 014 / 23:47</text>
+                    <text x="374" y="221" fill="#eef3e4" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="600">失眠者</text>
+                    <text x="374" y="255" fill="#eef3e4" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="600">地图</text>
+                    <g fill="#eef3e4" opacity=".86">
+                      <rect x="374" y="280" width="164" height="3"/><rect x="374" y="291" width="205" height="3"/>
+                      <rect x="374" y="302" width="186" height="3"/><rect x="374" y="313" width="143" height="3"/>
+                      <rect x="374" y="324" width="198" height="3"/><rect x="374" y="335" width="108" height="3"/>
+                    </g>
+                    <rect x="374" y="356" width="212" height="52" fill="url(#nightLines)" opacity=".8"/>
+                    <text x="374" y="435" fill="#d9ff43" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing=".1em">READING TIME / 06:12</text>
+                    <text x="374" y="452" fill="#d9ff43" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing=".1em">TAGS — INSOMNIA, CITY, WALK</text>
+                    <circle cx="379" cy="459" r="3" fill="#d9ff43"/>
+                  </g>
+
+                  <g class="na-float na-float--b" transform="rotate(4 612 282)">
+                    <rect x="494" y="101" width="236" height="360" fill="url(#nightFade)"/>
+                    <rect x="512" y="119" width="200" height="324" fill="none" stroke="#060807" stroke-opacity=".25"/>
+                    <text x="523" y="143" fill="#060807" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing=".12em">N° 023 — ESSAY / 随笔</text>
+                    <text x="523" y="171" fill="#060807" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing=".12em">THE CITY IS A BODY</text>
+                    <path d="M523 183H684" stroke="#060807" stroke-width="1"/>
+                    <text x="513" y="334" fill="#060807" font-family="Space Grotesk, sans-serif" font-size="186" font-weight="700" letter-spacing="-16">N</text>
+                    <circle cx="649" cy="256" r="31" fill="#d9ff43"/>
+                    <path d="M630 258L648 239L667 258" fill="none" stroke="#060807" stroke-width="2"/>
+                    <g fill="#060807">
+                      <rect x="523" y="376" width="169" height="2.3"/><rect x="523" y="386" width="142" height="2.3"/>
+                      <rect x="523" y="396" width="179" height="2.3"/><rect x="523" y="406" width="122" height="2.3"/>
+                    </g>
+                    <text x="523" y="432" fill="#060807" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing=".1em">OPEN FILE <tspan fill="#060807">↗</tspan></text>
+                  </g>
+
+                  <g class="na-float na-float--c" transform="rotate(8 454 430)">
+                    <rect x="353" y="384" width="187" height="112" fill="#d9ff43"/>
+                    <rect x="353" y="384" width="187" height="112" fill="none" stroke="#060807" stroke-width="1.3"/>
+                    <text x="367" y="406" fill="#060807" font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing=".1em">AUDIO NOTE / 02:14</text>
+                    <g fill="#060807">
+                      <rect x="367" y="430" width="2.5" height="14"/><rect x="373" y="423" width="2.5" height="28"/>
+                      <rect x="379" y="434" width="2.5" height="9"/><rect x="385" y="417" width="2.5" height="40"/>
+                      <rect x="391" y="428" width="2.5" height="19"/><rect x="397" y="421" width="2.5" height="33"/>
+                      <rect x="403" y="435" width="2.5" height="9"/><rect x="409" y="415" width="2.5" height="44"/>
+                      <rect x="415" y="425" width="2.5" height="25"/><rect x="421" y="432" width="2.5" height="12"/>
+                      <rect x="427" y="419" width="2.5" height="38"/><rect x="433" y="430" width="2.5" height="17"/>
+                      <rect x="439" y="426" width="2.5" height="24"/><rect x="445" y="437" width="2.5" height="7"/>
+                      <rect x="451" y="421" width="2.5" height="34"/><rect x="457" y="431" width="2.5" height="15"/>
+                    </g>
+                    <circle cx="509" cy="448" r="16" fill="#060807"/>
+                    <path d="M504 441L516 448L504 455Z" fill="#d9ff43"/>
+                    <text x="368" y="482" fill="#060807" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11">把凌晨两点，存进档案。</text>
+                  </g>
+
+                  <rect x="0" y="545" width="800" height="55" fill="#070a08"/>
+                  <text x="32" y="572" fill="#d9ff43" font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing=".14em">BROWSE BY 01 TIME · 02 MOOD · 03 PLACE</text>
+                  <text x="32" y="588" fill="#eef3e4" opacity=".58" font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing=".12em">EVERY PATH IS A NEW EDITION / 每条路径都是新版本</text>
+                  <g fill="#eef3e4">
+                    <rect x="676" y="560" width="2" height="24"/><rect x="681" y="560" width="5" height="24"/>
+                    <rect x="690" y="560" width="1.5" height="24"/><rect x="695" y="560" width="4" height="24"/>
+                    <rect x="702" y="560" width="2" height="24"/><rect x="707" y="560" width="6" height="24"/>
+                    <rect x="716" y="560" width="1.5" height="24"/><rect x="721" y="560" width="3" height="24"/>
+                    <rect x="727" y="560" width="5" height="24"/><rect x="736" y="560" width="1.5" height="24"/>
+                    <rect x="741" y="560" width="4" height="24"/><rect x="748" y="560" width="2" height="24"/>
+                    <rect x="753" y="560" width="5" height="24"/><rect x="762" y="560" width="1.5" height="24"/>
+                  </g>
+                </svg>
+                <span class="project-art-hint">OPEN CASE <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="project-copy">
+                <p class="project-meta"><span>DIGITAL EXPERIENCE</span><i>·</i><span>数字体验</span></p>
+                <h3 class="project-name" id="caseName-night-archive"><button type="button" data-open-case="night-archive" aria-haspopup="dialog"><span class="project-name-en">NIGHT ARCHIVE</span><span class="project-name-cn">夜行档案</span><span class="project-name-arrow" aria-hidden="true">↗</span></button></h3>
+                <p class="project-client"><span>CLIENT</span> 夜行出版社</p>
+                <p class="project-desc">为午夜写作者建造的一座非线性数字档案馆——每一条阅读路径，都不重复。</p>
+                <ul class="project-tags" aria-label="服务范围"><li>数字策略</li><li>产品设计</li><li>编辑系统</li><li>前端开发</li></ul>
+                <dl class="project-facts">
+                  <div><dt>FIELD</dt><dd>独立出版 / 城市文化</dd></div>
+                  <div><dt>MARKET / YEAR</dt><dd>亚太 / 2025</dd></div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-case="zero-garden" data-discipline="spatial" data-market="eu" aria-labelledby="caseName-zero-garden">
+            <div class="project-rail" aria-hidden="true"><span class="rail-num">03</span><span class="rail-line"></span><span>SPATIAL NARRATIVE</span><span class="rail-spacer"></span><span>2026 / EU</span></div>
+            <div class="project-grid">
+              <button class="project-art" type="button" data-open-case="zero-garden" aria-haspopup="dialog" aria-label="查看《零度花园》案例详情">
+                <svg class="project-svg art-zero" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                  <defs>
+                    <radialGradient id="zeroGlow" cx="70%" cy="55%" r="58%">
+                      <stop offset="0" stop-color="#d9ff43" stop-opacity=".29"/>
+                      <stop offset=".4" stop-color="#7da839" stop-opacity=".1"/>
+                      <stop offset="1" stop-color="#06100b" stop-opacity="0"/>
+                    </radialGradient>
+                    <radialGradient id="zeroCore">
+                      <stop offset="0" stop-color="#f5f9dc"/>
+                      <stop offset=".5" stop-color="#d9ff43"/>
+                      <stop offset="1" stop-color="#8fb52e" stop-opacity=".15"/>
+                    </radialGradient>
+                    <pattern id="zeroDots" width="20" height="20" patternUnits="userSpaceOnUse">
+                      <circle cx="1" cy="1" r="1" fill="#eef3e4" opacity=".11"/>
+                    </pattern>
+                  </defs>
+                  <rect width="800" height="600" fill="#06100b"/>
+                  <rect width="800" height="600" fill="url(#zeroDots)"/>
+                  <rect width="800" height="600" fill="url(#zeroGlow)"/>
+
+                  <g stroke="#d9ff43" fill="none" opacity=".14">
+                    <path d="M568 96L-30 528M568 96L108 620M568 96L270 620M568 96L434 620M568 96L598 620M568 96L762 620M568 96L880 552"/>
+                    <path d="M0 544H800M0 563H800M0 584H800M0 525H800"/>
+                  </g>
+
+                  <g transform="translate(568 492)" fill="none" stroke="#d9ff43">
+                    <ellipse rx="238" ry="49" opacity=".3" stroke-width="1.1"/>
+                    <ellipse rx="184" ry="37" opacity=".42" stroke-width="1.1" stroke-dasharray="2 7"/>
+                    <ellipse rx="120" ry="23" opacity=".28" stroke-width="1.1"/>
+                    <path d="M-266 0H266M0 -66V66" opacity=".3" stroke-width="1"/>
+                  </g>
+
+                  <circle cx="568" cy="330" r="228" fill="url(#zeroGlow)" opacity=".65"/>
+                  <circle cx="568" cy="330" r="190" fill="#07120d" fill-opacity=".68" stroke="#eef3e4" stroke-opacity=".28" stroke-width="1"/>
+                  <circle cx="568" cy="330" r="174" fill="none" stroke="#d9ff43" stroke-opacity=".5" stroke-width="1" stroke-dasharray="3 8"/>
+                  <circle cx="568" cy="330" r="217" fill="none" stroke="#eef3e4" stroke-opacity=".16" stroke-width="1"/>
+                  <path d="M330 330H806M568 86V574" fill="none" stroke="#d9ff43" stroke-opacity=".3" stroke-width="1"/>
+
+                  <g class="zg-spin" fill="none" stroke-linecap="round">
+                    <g stroke="#d9ff43" opacity=".34" stroke-width="1.3">
+                      <ellipse cx="568" cy="330" rx="37" ry="161"/>
+                      <ellipse cx="568" cy="330" rx="46" ry="158" transform="rotate(13 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="55" ry="152" transform="rotate(26 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="62" ry="145" transform="rotate(39 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="68" ry="137" transform="rotate(52 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="72" ry="129" transform="rotate(65 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="76" ry="122" transform="rotate(78 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="78" ry="116" transform="rotate(91 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="78" ry="111" transform="rotate(104 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="77" ry="106" transform="rotate(117 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="74" ry="101" transform="rotate(130 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="70" ry="96" transform="rotate(143 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="64" ry="91" transform="rotate(156 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="56" ry="86" transform="rotate(169 568 330)"/>
+                    </g>
+                    <g stroke="#eef3e4" opacity=".72" stroke-width="1.4">
+                      <ellipse cx="568" cy="330" rx="34" ry="153" transform="rotate(6 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="44" ry="146" transform="rotate(32 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="56" ry="135" transform="rotate(58 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="67" ry="123" transform="rotate(84 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="75" ry="111" transform="rotate(110 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="75" ry="100" transform="rotate(136 568 330)"/>
+                      <ellipse cx="568" cy="330" rx="66" ry="91" transform="rotate(162 568 330)"/>
+                    </g>
+                    <g fill="#d9ff43" fill-opacity=".13" stroke="#d9ff43" stroke-width="1.2">
+                      <path d="M568 330C512 273 513 190 568 168C623 191 624 273 568 330Z"/>
+                      <path d="M568 330C515 287 514 204 568 184C622 205 622 288 568 330Z" transform="rotate(51 568 330)"/>
+                      <path d="M568 330C506 293 505 220 568 198C631 221 631 294 568 330Z" transform="rotate(102 568 330)"/>
+                      <path d="M568 330C506 293 505 220 568 198C631 221 631 294 568 330Z" transform="rotate(153 568 330)"/>
+                      <path d="M568 330C515 287 514 204 568 184C622 205 622 288 568 330Z" transform="rotate(204 568 330)"/>
+                      <path d="M568 330C512 273 513 190 568 168C623 191 624 273 568 330Z" transform="rotate(255 568 330)"/>
+                      <path d="M568 330C518 267 519 190 568 170C617 191 618 267 568 330Z" transform="rotate(306 568 330)"/>
+                    </g>
+                  </g>
+                  <circle cx="568" cy="330" r="51" fill="#06100b" stroke="#d9ff43" stroke-width="1.2"/>
+                  <circle cx="568" cy="330" r="33" fill="url(#zeroCore)"/>
+                  <circle cx="568" cy="330" r="7" fill="#07110c"/>
+                  <g fill="#d9ff43" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing=".09em">
+                    <text x="583" y="128">PETAL / 14</text>
+                    <text x="731" y="335">GROWTH FIELD</text>
+                    <text x="586" y="552">ROOTLESS / 无土</text>
+                  </g>
+                  <g stroke="#d9ff43" stroke-width="1" opacity=".7">
+                    <path d="M568 112V132M755 330H773M568 528V546M340 330H358"/>
+                    <path d="M698 156L710 144M726 482L744 495"/>
+                  </g>
+
+                  <g fill="#eef3e4" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing=".12em">
+                    <text x="34" y="48">ZERO GARDEN / 零度花园</text>
+                    <text x="34" y="66" opacity=".6">GROWTH WITHOUT SOIL — BERLIN</text>
+                  </g>
+                  <g fill="#eef3e4" font-family="Space Grotesk, sans-serif" font-weight="700">
+                    <text x="28" y="150" font-size="96" letter-spacing="-6">ZERO</text>
+                    <text x="28" y="228" font-size="86" letter-spacing="-6">GARDEN</text>
+                  </g>
+                  <g fill="#eef3e4" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="500">
+                    <text x="34" y="278">没有土壤，</text>
+                    <text x="34" y="307">照样生长。</text>
+                  </g>
+                  <text x="34" y="334" fill="#d9ff43" font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing=".12em">280 M² / ADAPTIVE FLAGSHIP / 2026</text>
+
+                  <g transform="translate(34 453)">
+                    <path d="M0 0H282" stroke="#eef3e4" stroke-opacity=".23"/>
+                    <g font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing=".1em">
+                      <text y="21" fill="#a9b4a3">TEMP</text><text x="58" y="21" fill="#eef3e4">18.4°C</text>
+                      <text y="42" fill="#a9b4a3">pH</text><text x="58" y="42" fill="#eef3e4">6.8</text>
+                      <text y="63" fill="#a9b4a3">RH</text><text x="58" y="63" fill="#eef3e4">72%</text>
+                    </g>
+                    <g fill="#d9ff43">
+                      <rect x="156" y="12" width="25" height="7"/><rect x="156" y="33" width="40" height="7" opacity=".65"/>
+                      <rect x="156" y="54" width="19" height="7" opacity=".4"/>
+                    </g>
+                    <g fill="#a9b4a3" font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing=".11em">
+                      <text x="205" y="20">GROWTH STAGE</text><text x="205" y="41">NUTRIENT A/B</text><text x="205" y="62">ZERO SOIL</text>
+                    </g>
+                  </g>
+                  <text x="766" y="575" fill="#eef3e4" opacity=".52" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing=".11em">52.5200° N / 13.4050° E — STUDY 03</text>
+                </svg>
+                <span class="project-art-hint">OPEN CASE <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="project-copy">
+                <p class="project-meta"><span>SPATIAL NARRATIVE</span><i>·</i><span>空间叙事</span></p>
+                <h3 class="project-name" id="caseName-zero-garden"><button type="button" data-open-case="zero-garden" aria-haspopup="dialog"><span class="project-name-en">ZERO GARDEN</span><span class="project-name-cn">零度花园</span><span class="project-name-arrow" aria-hidden="true">↗</span></button></h3>
+                <p class="project-client"><span>CLIENT</span> 零度植物实验室</p>
+                <p class="project-desc">一座没有土壤的花园。用雾、光与数据，为植物实验室造一个可被观看的生长现场。</p>
+                <ul class="project-tags" aria-label="服务范围"><li>空间概念</li><li>展陈设计</li><li>导视系统</li><li>交互装置</li></ul>
+                <dl class="project-facts">
+                  <div><dt>FIELD</dt><dd>生物科技 / 未来零售</dd></div>
+                  <div><dt>MARKET / YEAR</dt><dd>欧洲 / 2026</dd></div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project project--alt" data-case="velocity-cult" data-discipline="digital" data-market="cn" aria-labelledby="caseName-velocity-cult">
+            <div class="project-rail" aria-hidden="true"><span class="rail-num">04</span><span class="rail-line"></span><span>DIGITAL LAUNCH</span><span class="rail-spacer"></span><span>2024 / CN</span></div>
+            <div class="project-grid">
+              <button class="project-art" type="button" data-open-case="velocity-cult" aria-haspopup="dialog" aria-label="查看《速度迷信》案例详情">
+                <svg class="project-svg art-velocity" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                  <defs>
+                    <radialGradient id="velocityGlow" cx="69%" cy="52%" r="52%">
+                      <stop offset="0" stop-color="#d9ff43" stop-opacity=".2"/>
+                      <stop offset=".5" stop-color="#b6cc3a" stop-opacity=".05"/>
+                      <stop offset="1" stop-color="#0a0c0a" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="velocitySlash" x1="0" y1="1" x2="1" y2="0">
+                      <stop offset="0" stop-color="#d9ff43" stop-opacity="0"/>
+                      <stop offset="1" stop-color="#d9ff43" stop-opacity=".8"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="800" height="600" fill="#0a0c0a"/>
+                  <rect width="800" height="600" fill="url(#velocityGlow)"/>
+                  <g fill="#d9ff43">
+                    <path d="M-80 600L800 40V70L-42 600Z" opacity=".035"/>
+                    <path d="M0 600L800 120V133L29 600Z" opacity=".04"/>
+                    <path d="M120 600L800 217V225L151 600Z" opacity=".055"/>
+                  </g>
+                  <path d="M-50 178L652 -40H800L-50 226Z" fill="url(#velocitySlash)" opacity=".06"/>
+                  <g stroke="#eef3e4" stroke-width="1" opacity=".06">
+                    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M0 500H800"/>
+                    <path d="M100 0V600M200 0V600M300 0V600M400 0V600M500 0V600M600 0V600M700 0V600"/>
+                  </g>
+
+                  <g>
+                    <circle cx="566" cy="306" r="219" fill="none" stroke="#eef3e4" stroke-opacity=".12" stroke-width="1"/>
+                    <circle cx="566" cy="306" r="180" fill="#0b0e0b" fill-opacity=".65" stroke="#eef3e4" stroke-opacity=".3" stroke-width="1.2"/>
+                    <circle cx="566" cy="306" r="158" fill="none" stroke="#d9ff43" stroke-opacity=".48" stroke-width="25" stroke-dasharray="1.5 10"/>
+                    <circle cx="566" cy="306" r="126" fill="none" stroke="#eef3e4" stroke-opacity=".18" stroke-width="1"/>
+                    <circle cx="566" cy="306" r="100" fill="none" stroke="#eef3e4" stroke-opacity=".12" stroke-width="1" stroke-dasharray="2 6"/>
+                    <circle cx="566" cy="306" r="180" fill="none" stroke="#d9ff43" stroke-width="4" stroke-dasharray="570 570" transform="rotate(136 566 306)"/>
+                    <g fill="#aab4a4" font-family="IBM Plex Mono, monospace" font-size="9.5" text-anchor="middle">
+                      <text x="411" y="392">0</text><text x="406" y="242">50</text><text x="558" y="150">100</text>
+                      <text x="720" y="242">150</text><text x="725" y="392">200</text>
+                    </g>
+                    <g class="vc-needle">
+                      <path d="M566 306L630 155" stroke="#d9ff43" stroke-width="2" opacity=".8"/>
+                      <path d="M625 161L640 148L634 170Z" fill="#d9ff43"/>
+                    </g>
+                    <circle cx="566" cy="306" r="6" fill="#d9ff43"/>
+                    <text x="566" y="356" fill="#eef3e4" font-family="Space Grotesk, sans-serif" font-size="148" font-weight="700" text-anchor="middle" letter-spacing="-10">2.7</text>
+                    <text x="566" y="385" fill="#d9ff43" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing=".14em" text-anchor="middle">0—100 KM/H / SECONDS</text>
+                    <text x="566" y="455" fill="#eef3e4" opacity=".6" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing=".13em" text-anchor="middle">TRACK MODE / NO LIMITER</text>
+                    <g stroke="#d9ff43" stroke-width="1" opacity=".8">
+                      <path d="M566 104V78M755 305H778M566 510V532M368 305H345"/>
+                    </g>
+                    <g fill="#d9ff43" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing=".1em">
+                      <text x="576" y="87">RPM 12,400</text>
+                      <text x="736" y="540">BATTERY 96%</text>
+                    </g>
+                  </g>
+
+                  <g fill="#eef3e4" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing=".12em">
+                    <text x="32" y="48">VELOCITY CULT / 速度迷信</text>
+                    <text x="32" y="66" opacity=".55">ARK MOTOR — DIGITAL LAUNCH / 2024</text>
+                  </g>
+                  <g fill="#eef3e4" font-family="Space Grotesk, sans-serif" font-weight="700">
+                    <text x="28" y="160" font-size="76" letter-spacing="-4">VELOCITY</text>
+                    <text x="28" y="252" font-size="112" letter-spacing="-6">CULT</text>
+                  </g>
+                  <text x="34" y="292" fill="#d9ff43" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600">速度，是一种迷信。</text>
+                  <g fill="#aeb8a7" font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing=".1em">
+                    <text x="34" y="326">SCROLL TO ACCELERATE.</text>
+                    <text x="34" y="343">HEAR THE MOTOR. FEEL THE TORQUE.</text>
+                    <text x="34" y="360">RESERVE BEFORE IT REDLINES.</text>
+                  </g>
+                  <g transform="translate(34 397)">
+                    <rect width="172" height="57" fill="none" stroke="#eef3e4" stroke-opacity=".3"/>
+                    <text x="13" y="20" fill="#aeb8a7" font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing=".11em">LAUNCH WINDOW</text>
+                    <text x="13" y="43" fill="#eef3e4" font-family="Space Grotesk, sans-serif" font-size="21" font-weight="600">24H / ONLINE</text>
+                    <circle cx="153" cy="30" r="4" fill="#d9ff43"/>
+                  </g>
+                  <g fill="none" stroke="#d9ff43" stroke-opacity=".6" stroke-width="1">
+                    <path d="M34 482H316M34 485H316"/>
+                    <circle cx="34" cy="482" r="3" fill="#d9ff43" stroke="none"/>
+                    <circle cx="316" cy="482" r="3" fill="#d9ff43" stroke="none"/>
+                  </g>
+                  <text x="34" y="504" fill="#eef3e4" opacity=".55" font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing=".12em">01 / IGNITION — 02 / ASCENT — 03 / LOCK-IN</text>
+
+                  <path d="M0 534H800" stroke="#eef3e4" stroke-opacity=".2"/>
+                  <g font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing=".12em">
+                    <text x="34" y="557" fill="#a9b4a3">TOP SPEED</text><text x="34" y="580" fill="#eef3e4" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="600">182 <tspan font-size="11">KM/H</tspan></text>
+                    <text x="265" y="557" fill="#a9b4a3">RANGE / WLTP</text><text x="265" y="580" fill="#eef3e4" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="600">260 <tspan font-size="11">KM</tspan></text>
+                    <text x="488" y="557" fill="#a9b4a3">PEAK TORQUE</text><text x="488" y="580" fill="#eef3e4" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="600">110 <tspan font-size="11">NM</tspan></text>
+                    <text x="766" y="575" fill="#d9ff43" text-anchor="end">ARK / 001</text>
+                  </g>
+                </svg>
+                <span class="project-art-hint">OPEN CASE <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="project-copy">
+                <p class="project-meta"><span>DIGITAL LAUNCH</span><i>·</i><span>数字体验</span></p>
+                <h3 class="project-name" id="caseName-velocity-cult"><button type="button" data-open-case="velocity-cult" aria-haspopup="dialog"><span class="project-name-en">VELOCITY CULT</span><span class="project-name-cn">速度迷信</span><span class="project-name-arrow" aria-hidden="true">↗</span></button></h3>
+                <p class="project-client"><span>CLIENT</span> 方舟机车 ARK MOTOR</p>
+                <p class="project-desc">把新车的 2.7 秒加速，做成一场在浏览器里就能听见的发布体验。</p>
+                <ul class="project-tags" aria-label="服务范围"><li>发布策略</li><li>交互体验</li><li>动态设计</li><li>前端开发</li></ul>
+                <dl class="project-facts">
+                  <div><dt>FIELD</dt><dd>高性能机车 / 新品发布</dd></div>
+                  <div><dt>MARKET / YEAR</dt><dd>中国 / 2024</dd></div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-case="off-band" data-discipline="brand" data-market="apac" aria-labelledby="caseName-off-band">
+            <div class="project-rail" aria-hidden="true"><span class="rail-num">05</span><span class="rail-line"></span><span>BRAND SYSTEM</span><span class="rail-spacer"></span><span>2025 / APAC</span></div>
+            <div class="project-grid">
+              <button class="project-art" type="button" data-open-case="off-band" aria-haspopup="dialog" aria-label="查看《异频电台》案例详情">
+                <svg class="project-svg art-offband" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                  <defs>
+                    <radialGradient id="offGlow" cx="56%" cy="42%" r="58%">
+                      <stop offset="0" stop-color="#d9ff43" stop-opacity=".16"/>
+                      <stop offset=".52" stop-color="#9bae33" stop-opacity=".04"/>
+                      <stop offset="1" stop-color="#080a08" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="offBandFade" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#d9ff43" stop-opacity=".08"/>
+                      <stop offset=".35" stop-color="#d9ff43" stop-opacity=".85"/>
+                      <stop offset=".8" stop-color="#eef3e4" stop-opacity=".65"/>
+                      <stop offset="1" stop-color="#eef3e4" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="800" height="600" fill="#080a08"/>
+                  <rect width="800" height="600" fill="url(#offGlow)"/>
+                  <g fill="none" stroke="#d9ff43" opacity=".16">
+                    <circle cx="648" cy="165" r="68"/><circle cx="648" cy="165" r="102"/><circle cx="648" cy="165" r="138"/><circle cx="648" cy="165" r="176"/>
+                  </g>
+                  <g stroke="#eef3e4" stroke-opacity=".06" stroke-width="1">
+                    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M0 500H800"/>
+                    <path d="M100 0V600M200 0V600M300 0V600M400 0V600M500 0V600M600 0V600M700 0V600"/>
+                  </g>
+                  <g fill="#d9ff43" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing=".13em">
+                    <text x="32" y="43">OFF-BAND CULTURE / 异频文化</text>
+                    <text x="32" y="61" fill="#eef3e4" opacity=".55">BRAND IDENTITY — A FREQUENCY OUT OF STEP / 2025</text>
+                  </g>
+
+                  <g transform="rotate(-5 380 280)">
+                    <text x="18" y="256" fill="none" stroke="#eef3e4" stroke-width="2" font-family="Space Grotesk, sans-serif" font-size="235" font-weight="700" letter-spacing="-13">OFF</text>
+                    <text x="70" y="410" fill="#eef3e4" font-family="Space Grotesk, sans-serif" font-size="168" font-weight="700" letter-spacing="-9">BAND</text>
+                    <path d="M72 428H513" stroke="#d9ff43" stroke-width="5"/>
+                  </g>
+
+                  <g transform="translate(728 82)" fill="#d9ff43" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="57">
+                    <text y="0">异</text><text y="69">频</text>
+                  </g>
+                  <g fill="#eef3e4">
+                    <text x="532" y="114" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing=".12em">FM / STEREO</text>
+                    <text x="532" y="133" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing=".12em">SHANGHAI — 97.3</text>
+                  </g>
+                  <text x="522" y="338" fill="#d9ff43" font-family="Space Grotesk, sans-serif" font-size="92" font-weight="700" letter-spacing="-6">97.3</text>
+                  <text x="532" y="361" fill="#eef3e4" opacity=".63" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing=".12em">TRANSMIT THE UNTRANSMITTABLE</text>
+                  <g transform="translate(532 381)">
+                    <rect width="174" height="28" fill="none" stroke="#d9ff43" stroke-opacity=".55"/>
+                    <text x="10" y="18" fill="#d9ff43" font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing=".12em">ON AIR / 24H · NO FORMAT</text>
+                    <circle cx="161" cy="14" r="3.2" fill="#d9ff43"/>
+                  </g>
+
+                  <g class="ob-wave" fill="#d9ff43">
+                    <rect class="ob-bar" x="35" y="450" width="5" height="16" style="animation-delay:-.1s"/>
+                    <rect class="ob-bar" x="55" y="444" width="5" height="28" style="animation-delay:-.5s"/>
+                    <rect class="ob-bar" x="75" y="432" width="5" height="52" style="animation-delay:-.9s"/>
+                    <rect class="ob-bar" x="95" y="441" width="5" height="34" style="animation-delay:-.3s"/>
+                    <rect class="ob-bar" x="115" y="423" width="5" height="70" style="animation-delay:-1.2s"/>
+                    <rect class="ob-bar" x="135" y="434" width="5" height="48" style="animation-delay:-.7s"/>
+                    <rect class="ob-bar" x="155" y="446" width="5" height="24" style="animation-delay:-1.5s"/>
+                    <rect class="ob-bar" x="175" y="451" width="5" height="14" style="animation-delay:-.2s"/>
+                    <rect class="ob-bar" x="195" y="442" width="5" height="32" style="animation-delay:-1.1s"/>
+                    <rect class="ob-bar" x="215" y="429" width="5" height="58" style="animation-delay:-.6s"/>
+                    <rect class="ob-bar" x="235" y="417" width="5" height="82" style="animation-delay:-1.4s"/>
+                    <rect class="ob-bar" x="255" y="423" width="5" height="70" style="animation-delay:-.4s"/>
+                    <rect class="ob-bar" x="275" y="435" width="5" height="46" style="animation-delay:-.8s"/>
+                    <rect class="ob-bar" x="295" y="443" width="5" height="30" style="animation-delay:-1.3s"/>
+                    <rect class="ob-bar" x="315" y="438" width="5" height="40" style="animation-delay:-.15s"/>
+                    <rect class="ob-bar" x="335" y="426" width="5" height="64" style="animation-delay:-1s"/>
+                    <rect class="ob-bar" x="355" y="411" width="5" height="94" style="animation-delay:-.55s"/>
+                    <rect class="ob-bar" x="375" y="424" width="5" height="68" style="animation-delay:-1.25s"/>
+                    <rect class="ob-bar" x="395" y="436" width="5" height="44" style="animation-delay:-.35s"/>
+                    <rect class="ob-bar" x="415" y="446" width="5" height="24" style="animation-delay:-.95s"/>
+                    <rect class="ob-bar" x="435" y="440" width="5" height="36" style="animation-delay:-1.45s"/>
+                    <rect class="ob-bar" x="455" y="428" width="5" height="60" style="animation-delay:-.05s"/>
+                    <rect class="ob-bar" x="475" y="419" width="5" height="78" style="animation-delay:-.65s"/>
+                    <rect class="ob-bar" x="495" y="431" width="5" height="54" style="animation-delay:-1.05s"/>
+                    <rect class="ob-bar" x="515" y="443" width="5" height="30" style="animation-delay:-1.35s"/>
+                    <rect class="ob-bar" x="535" y="449" width="5" height="18" style="animation-delay:-.25s"/>
+                    <rect class="ob-bar" x="555" y="438" width="5" height="40" style="animation-delay:-.85s"/>
+                    <rect class="ob-bar" x="575" y="424" width="5" height="68" style="animation-delay:-.45s"/>
+                    <rect class="ob-bar" x="595" y="432" width="5" height="52" style="animation-delay:-1.1s"/>
+                    <rect class="ob-bar" x="615" y="442" width="5" height="32" style="animation-delay:-.7s"/>
+                    <rect class="ob-bar" x="635" y="435" width="5" height="46" style="animation-delay:-1.4s"/>
+                    <rect class="ob-bar" x="655" y="422" width="5" height="72" style="animation-delay:-.2s"/>
+                    <rect class="ob-bar" x="675" y="430" width="5" height="56" style="animation-delay:-1s"/>
+                    <rect class="ob-bar" x="695" y="441" width="5" height="34" style="animation-delay:-.6s"/>
+                    <rect class="ob-bar" x="715" y="447" width="5" height="22" style="animation-delay:-1.3s"/>
+                    <rect class="ob-bar" x="735" y="451" width="5" height="14" style="animation-delay:-.5s"/>
+                  </g>
+                  <path d="M28 458H772" stroke="#eef3e4" stroke-opacity=".14"/>
+
+                  <g transform="translate(0 513)">
+                    <path d="M32 24H768" stroke="#d9ff43" stroke-opacity=".42" stroke-width="1"/>
+                    <path d="M32 24H768" stroke="#d9ff43" stroke-width="9" stroke-dasharray="1 16" opacity=".45"/>
+                    <g fill="#eef3e4" font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing=".08em" text-anchor="middle">
+                      <text x="58" y="50">88</text><text x="126" y="50">90</text><text x="194" y="50">92</text>
+                      <text x="262" y="50">94</text><text x="330" y="50">96</text><text x="398" y="50">98</text>
+                      <text x="466" y="50">100</text><text x="534" y="50">102</text><text x="602" y="50">104</text>
+                      <text x="670" y="50">106</text><text x="738" y="50">108</text>
+                      <text x="34" y="10" text-anchor="start" fill="#d9ff43">FM / MHz</text>
+                      <text x="766" y="10" text-anchor="end" fill="#eef3e4" opacity=".55">SCAN / MANUAL</text>
+                    </g>
+                    <path d="M374 0V67" stroke="#d9ff43" stroke-width="2"/>
+                    <circle cx="374" cy="6" r="4.5" fill="#d9ff43"/>
+                    <text x="384" y="12" fill="#d9ff43" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing=".1em">97.3 MHz</text>
+                  </g>
+                  <text x="768" y="594" fill="#eef3e4" opacity=".5" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing=".12em">BROADCASTING THE UNBROADCASTABLE / EST. 2015</text>
+                  <text x="34" y="594" fill="#d9ff43" font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing=".12em">VOL. 05 / OFF-BAND 97.3</text>
+                </svg>
+                <span class="project-art-hint">OPEN CASE <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="project-copy">
+                <p class="project-meta"><span>BRAND IDENTITY</span><i>·</i><span>品牌识别</span></p>
+                <h3 class="project-name" id="caseName-off-band"><button type="button" data-open-case="off-band" aria-haspopup="dialog"><span class="project-name-en">OFF-BAND 97.3</span><span class="project-name-cn">异频电台</span><span class="project-name-arrow" aria-hidden="true">↗</span></button></h3>
+                <p class="project-client"><span>CLIENT</span> 异频文化</p>
+                <p class="project-desc">为一座只播“不该被播出的声音”的电台，设计一套会走音的视觉识别。</p>
+                <ul class="project-tags" aria-label="服务范围"><li>品牌策略</li><li>视觉识别</li><li>动态系统</li><li>周边延展</li></ul>
+                <dl class="project-facts">
+                  <div><dt>FIELD</dt><dd>独立音乐 / 文化厂牌</dd></div>
+                  <div><dt>MARKET / YEAR</dt><dd>亚太 / 2025</dd></div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project project--alt" data-case="salt-light" data-discipline="spatial" data-market="global" aria-labelledby="caseName-salt-light">
+            <div class="project-rail" aria-hidden="true"><span class="rail-num">06</span><span class="rail-line"></span><span>SPATIAL NARRATIVE</span><span class="rail-spacer"></span><span>2024 / GLOBAL</span></div>
+            <div class="project-grid">
+              <button class="project-art" type="button" data-open-case="salt-light" aria-haspopup="dialog" aria-label="查看《盐与光》案例详情">
+                <svg class="project-svg art-salt" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                  <defs>
+                    <linearGradient id="saltPaper" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#f0f2e6"/>
+                      <stop offset="1" stop-color="#dde2cf"/>
+                    </linearGradient>
+                    <pattern id="saltGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+                      <path d="M40 0H0V40" fill="none" stroke="#0a100c" stroke-width="1" opacity=".09"/>
+                    </pattern>
+                    <pattern id="saltNoise" width="7" height="7" patternUnits="userSpaceOnUse">
+                      <circle cx="1" cy="2" r=".7" fill="#0a100c" opacity=".14"/><circle cx="5" cy="5" r=".6" fill="#0a100c" opacity=".1"/>
+                    </pattern>
+                    <clipPath id="saltDiamond"><path d="M520 144L789 300L520 456L251 300Z"/></clipPath>
+                  </defs>
+                  <rect width="800" height="600" fill="url(#saltPaper)"/>
+                  <rect width="800" height="600" fill="url(#saltGrid)"/>
+                  <rect width="800" height="600" fill="url(#saltNoise)" opacity=".72"/>
+
+                  <g fill="#d9ff43">
+                    <circle cx="657" cy="132" r="62"/>
+                    <circle cx="657" cy="132" r="82" fill="none" stroke="#d9ff43" stroke-width="1.2" stroke-dasharray="2 7"/>
+                  </g>
+                  <g class="sl-sun">
+                    <circle cx="657" cy="132" r="104" fill="none" stroke="#0a100c" stroke-opacity=".22" stroke-width="1"/>
+                    <path d="M657 20V44M657 220V244M545 132H569M745 132H769" stroke="#0a100c" stroke-width="1" opacity=".28"/>
+                  </g>
+
+                  <path d="M251 300L520 456V502L251 346Z" fill="#0a100c"/>
+                  <path d="M520 456L789 300V346L520 502Z" fill="#3a461f"/>
+                  <path d="M251 346L520 502L789 346" fill="none" stroke="#0a100c" stroke-width="1.3"/>
+                  <g clip-path="url(#saltDiamond)">
+                    <g transform="translate(0 0) scale(1 .58) rotate(45 520 300)">
+                      <rect x="330" y="110" width="380" height="380" fill="#d9ff43"/>
+                      <g fill="#0a100c">
+                        <rect x="333" y="113" width="57" height="57"/><rect x="523" y="113" width="57" height="57"/>
+                        <rect x="460" y="176" width="57" height="57"/><rect x="650" y="176" width="57" height="57"/>
+                        <rect x="333" y="240" width="57" height="57"/><rect x="523" y="240" width="57" height="57"/>
+                        <rect x="396" y="303" width="57" height="57"/><rect x="586" y="303" width="57" height="57"/>
+                        <rect x="270" y="366" width="57" height="57"/><rect x="460" y="366" width="57" height="57"/>
+                        <rect x="650" y="366" width="57" height="57"/><rect x="396" y="430" width="57" height="57"/>
+                      </g>
+                      <g fill="#f1f3e7">
+                        <rect x="396" y="113" width="57" height="57"/><rect x="586" y="113" width="57" height="57"/>
+                        <rect x="333" y="176" width="57" height="57"/><rect x="523" y="176" width="57" height="57"/>
+                        <rect x="650" y="240" width="57" height="57"/><rect x="333" y="303" width="57" height="57"/>
+                        <rect x="523" y="303" width="57" height="57"/><rect x="650" y="303" width="57" height="57"/>
+                        <rect x="586" y="366" width="57" height="57"/><rect x="333" y="430" width="57" height="57"/>
+                        <rect x="523" y="430" width="57" height="57"/><rect x="650" y="430" width="57" height="57"/>
+                      </g>
+                      <g fill="none" stroke="#0a100c" stroke-width="1.5" opacity=".44">
+                        <path d="M330 110V490M393.3 110V490M456.6 110V490M520 110V490M583.3 110V490M646.6 110V490M710 110V490"/>
+                        <path d="M330 110H710M330 173.3H710M330 236.6H710M330 300H710M330 363.3H710M330 426.6H710M330 490H710"/>
+                      </g>
+                      <rect x="330" y="110" width="380" height="380" fill="none" stroke="#0a100c" stroke-width="2.4"/>
+                    </g>
+                    <path class="sl-glint" d="M503 96L572 96L454 480L385 480Z" fill="#ffffff" opacity=".26"/>
+                    <path d="M520 144L789 300" stroke="#ffffff" stroke-width="1.5" opacity=".55"/>
+                    <path d="M512 157L520 144L533 151" fill="none" stroke="#0a100c" stroke-width="1.5"/>
+                  </g>
+                  <g fill="#0a100c" font-family="IBM Plex Mono, monospace" font-size="8" letter-spacing=".1em">
+                    <text x="382" y="207" transform="rotate(30 382 207)">01</text>
+                    <text x="491" y="238" transform="rotate(30 491 238)">02</text>
+                    <text x="603" y="257" transform="rotate(-30 603 257)">03</text>
+                    <text x="423" y="359" transform="rotate(30 423 359)">04</text>
+                    <text x="538" y="399" transform="rotate(30 538 399)">05</text>
+                    <text x="654" y="361" transform="rotate(-30 654 361)">06</text>
+                  </g>
+                  <g fill="none" stroke="#0a100c" stroke-width="1" opacity=".46">
+                    <path d="M251 300H222M789 300H774M520 144V121M520 456V478"/>
+                    <path d="M222 288V312M774 288V312M508 121H532M508 478H532"/>
+                  </g>
+                  <g fill="#0a100c" font-family="IBM Plex Mono, monospace" font-size="8" letter-spacing=".1em">
+                    <text x="227" y="282">30.7° N</text><text x="736" y="282" text-anchor="end">EVAPORATION / 06</text>
+                  </g>
+
+                  <g fill="#0a100c" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing=".12em">
+                    <text x="31" y="47">SALT &amp; LIGHT / 盐与光</text>
+                    <text x="31" y="65" opacity=".58">SHENGSI SALTWORKS — A COASTAL PAVILION / 2024</text>
+                  </g>
+                  <g fill="#0a100c" font-family="Space Grotesk, sans-serif" font-weight="700">
+                    <text x="25" y="159" font-size="100" letter-spacing="-7">SALT</text>
+                    <text x="25" y="239" font-size="86" letter-spacing="-5">&amp; LIGHT</text>
+                  </g>
+                  <path d="M300 170H328" stroke="#0a100c" stroke-width="1.2"/>
+                  <text x="300" y="163" fill="#0a100c" font-family="IBM Plex Mono, monospace" font-size="8" letter-spacing=".1em">NaCl / 97%</text>
+                  <g fill="#0a100c" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="500">
+                    <text x="31" y="278">把风、潮汐与白晶体，</text>
+                    <text x="31" y="306">折叠成一座会反光的海边展厅。</text>
+                  </g>
+                  <g fill="#0a100c" font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing=".1em">
+                    <path d="M31 328H302" stroke="#0a100c" stroke-opacity=".32"/>
+                    <text x="31" y="354" opacity=".55">01 / HERITAGE</text>
+                    <text x="31" y="387" opacity=".55">02 / MATERIAL</text>
+                    <text x="31" y="420" opacity=".55">03 / AFTERLIFE</text>
+                    <text x="31" y="471" opacity=".55">ARCHITIZER A+ 2024 — FINALIST</text>
+                  </g>
+                  <g fill="#0a100c" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="600">
+                    <text x="31" y="378">1901 <tspan font-family="IBM Plex Mono, monospace" font-size="9" font-weight="400" letter-spacing=".1em" fill-opacity=".6"> / FOUNDED</tspan></text>
+                    <text x="31" y="411">12,000 M² <tspan font-family="IBM Plex Mono, monospace" font-size="9" font-weight="400" letter-spacing=".1em" fill-opacity=".6"> / SALT PANS</tspan></text>
+                    <text x="31" y="444">+128% <tspan font-family="IBM Plex Mono, monospace" font-size="9" font-weight="400" letter-spacing=".1em" fill-opacity=".6"> / OVERNIGHT VISITORS</tspan></text>
+                  </g>
+
+                  <rect x="0" y="533" width="800" height="67" fill="#080b08"/>
+                  <text x="32" y="559" fill="#d9ff43" font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing=".13em">SHENGSI SALTWORKS / 嵊泗盐场</text>
+                  <text x="32" y="578" fill="#eef3e4" opacity=".6" font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing=".12em">SALT, TIDE, REFLECTION — A PAVILION FOR THE COAST</text>
+                  <text x="766" y="568" fill="#eef3e4" text-anchor="end" font-family="Space Grotesk, sans-serif" font-size="23" font-weight="600">30°43′N / 122°27′E</text>
+                  <text x="766" y="582" fill="#d9ff43" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing=".1em">INTERNATIONAL TOURING EXHIBITION</text>
+                </svg>
+                <span class="project-art-hint">OPEN CASE <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="project-copy">
+                <p class="project-meta"><span>SPATIAL NARRATIVE</span><i>·</i><span>空间叙事</span></p>
+                <h3 class="project-name" id="caseName-salt-light"><button type="button" data-open-case="salt-light" aria-haspopup="dialog"><span class="project-name-en">SALT &amp; LIGHT</span><span class="project-name-cn">盐与光</span><span class="project-name-arrow" aria-hidden="true">↗</span></button></h3>
+                <p class="project-client"><span>CLIENT</span> 嵊泗盐场</p>
+                <p class="project-desc">把一座百年盐场的风、潮汐与白色晶体，折叠成一座会反光的海边展厅。</p>
+                <ul class="project-tags" aria-label="服务范围"><li>空间概念</li><li>展陈设计</li><li>品牌视觉</li><li>导视系统</li></ul>
+                <dl class="project-facts">
+                  <div><dt>FIELD</dt><dd>地域文旅 / 国际巡展</dd></div>
+                  <div><dt>MARKET / YEAR</dt><dd>国际 / 2024</dd></div>
+                </dl>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="work-empty" id="workEmpty" hidden>
+          <p class="empty-code">NO SIGNAL FOUND <span>/ 000</span></p>
+          <h3>这个交集里，暂时没有发射信号。</h3>
+          <p>这不是你的问题，是筛选太严格。放宽一个维度，或者把矩阵清零。</p>
+          <button class="button button--acid" id="emptyReset" type="button"><span>清空筛选</span><small>RESET MATRIX</small><span class="button-arrow" aria-hidden="true">↺</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section lab" id="lab" aria-labelledby="lab-title">
+      <div class="wrap">
+        <header class="section-heading lab-heading">
+          <div class="section-heading-main">
+            <p class="section-kicker"><span>03</span> GENERATIVE LAB <i>/</i> 生成实验室</p>
+            <h2 class="display-title" id="lab-title">规则，是另一种<span class="acid">画笔</span>。</h2>
+          </div>
+          <div class="section-heading-side">
+            <p class="section-intro">一台即时的生成仪。选择语法，拨动参数，让算法在现场替你画一张不会重复的图。所有运算都在你的浏览器里发生。</p>
+            <p class="section-micro">NO UPLOAD · NO LIBRARY · JUST CANVAS 2D</p>
+          </div>
+        </header>
+
+        <div class="lab-instrument" id="labInstrument">
+          <div class="lab-topbar">
+            <span class="lab-id">AXIOM FIELD UNIT <b>/ LAB-03</b></span>
+            <span class="lab-coords">SHANGHAI 31.2304° N — 121.4737° E</span>
+            <span class="lab-state"><i class="status-dot" aria-hidden="true"></i><span id="labStatus">LIVE / 实时</span></span>
+          </div>
+
+          <div class="lab-body">
+            <div class="lab-stage" id="labStage">
+              <canvas id="labCanvas" aria-label="AXIOM 生成艺术画布，显示当前模式与参数产生的实时图形"></canvas>
+              <div class="lab-hud" aria-hidden="true">
+                <span class="lab-hud-top lab-hud-top--left">FIELD / <b id="labHudMode">WAVE</b></span>
+                <span class="lab-hud-top lab-hud-top--right">2D / CANVAS</span>
+                <span class="lab-hud-bottom lab-hud-bottom--left">X 000.00 / Y 000.00</span>
+                <span class="lab-hud-bottom lab-hud-bottom--right">GENERATIVE SERIES <b>№ 001</b></span>
+                <span class="hud-corner hud-corner--tl"></span><span class="hud-corner hud-corner--tr"></span>
+                <span class="hud-corner hud-corner--bl"></span><span class="hud-corner hud-corner--br"></span>
+              </div>
+              <p class="lab-motion-note" id="labMotionNote" hidden>已启用「减少动态效果」：画布呈现静态帧，可手动播放。</p>
+            </div>
+
+            <aside class="lab-panel" aria-label="生成参数与操作">
+              <div class="lab-panel-block">
+                <div class="lab-panel-head"><span class="mono-label">01 / MODE</span><span class="lab-panel-cn">选择语法</span></div>
+                <div class="lab-modes" role="group" aria-label="生成模式">
+                  <button class="lab-mode" type="button" data-lab-mode="wave" aria-pressed="true"><span>Wave</span><small>波</small></button>
+                  <button class="lab-mode" type="button" data-lab-mode="orbit" aria-pressed="false"><span>Orbit</span><small>轨</small></button>
+                  <button class="lab-mode" type="button" data-lab-mode="grid" aria-pressed="false"><span>Grid</span><small>阵</small></button>
+                </div>
+              </div>
+
+              <div class="lab-panel-block lab-sliders">
+                <div class="lab-panel-head"><span class="mono-label">02 / PARAMETERS</span><span class="lab-panel-cn">现场调频</span></div>
+                <label class="slider" for="labDensity">
+                  <span class="slider-head"><span>DENSITY <small>密度</small></span><output id="labDensityOut" for="labDensity">44</output></span>
+                  <input id="labDensity" type="range" min="14" max="96" step="1" value="44" autocomplete="off">
+                  <span class="slider-scale" aria-hidden="true"><i>MIN</i><i>MAX</i></span>
+                </label>
+                <label class="slider" for="labSpeed">
+                  <span class="slider-head"><span>SPEED <small>速度</small></span><output id="labSpeedOut" for="labSpeed">1.1×</output></span>
+                  <input id="labSpeed" type="range" min="0.2" max="3" step="0.1" value="1.1" autocomplete="off">
+                  <span class="slider-scale" aria-hidden="true"><i>SLOW</i><i>FAST</i></span>
+                </label>
+                <label class="slider" for="labFlow">
+                  <span class="slider-head"><span>FLOW <small>流动</small></span><output id="labFlowOut" for="labFlow">58</output></span>
+                  <input id="labFlow" type="range" min="0" max="100" step="1" value="58" autocomplete="off">
+                  <span class="slider-scale" aria-hidden="true"><i>REST</i><i>STORM</i></span>
+                </label>
+              </div>
+
+              <div class="lab-panel-block lab-controls">
+                <div class="lab-panel-head"><span class="mono-label">03 / COMMANDS</span><span class="lab-panel-cn">控制台</span></div>
+                <div class="lab-buttons">
+                  <button class="lab-button" id="labRandomize" type="button"><span class="lab-button-icon" aria-hidden="true">⤨</span><span>随机生成 <small>RANDOMIZE</small></span></button>
+                  <button class="lab-button" id="labPlay" type="button" aria-pressed="true"><span class="lab-button-icon lab-play-icon" aria-hidden="true">Ⅱ</span><span id="labPlayText">暂停 <small>PAUSE</small></span></button>
+                  <button class="lab-button lab-button--acid" id="labExport" type="button"><span class="lab-button-icon" aria-hidden="true">↓</span><span>导出 PNG <small>EXPORT FRAME</small></span></button>
+                </div>
+                <p class="lab-caption">参数变化即时生效。导出的 PNG 为当前画布尺寸，并附带当前模式水印。</p>
+              </div>
+            </aside>
+          </div>
+
+          <div class="lab-footer">
+            <span>ENGINE / CANVAS 2D</span><span>DPR AWARE <i>·</i> AUTO-PAUSE OFFSCREEN</span><span class="lab-footer-right">AXIOM LAB <b>© 2026</b></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section method" id="method" aria-labelledby="method-title">
+      <div class="wrap">
+        <header class="section-heading method-heading">
+          <div class="section-heading-main">
+            <p class="section-kicker"><span>04</span> APPROACH <i>/</i> 方法</p>
+            <h2 class="display-title">先有<span class="acid">立场</span>，<br>再有形式。</h2>
+          </div>
+          <div class="section-heading-side">
+            <p class="section-side-index" aria-hidden="true">POSITION,<br>THEN FORM.</p>
+            <p class="section-intro">我们不把设计当作装饰的最后一步。每一次合作都从问题、矛盾与野心开始，直到长出一套只属于你的表达系统。</p>
+          </div>
+        </header>
+
+        <div class="method-layout">
+          <div class="method-statement">
+            <p class="method-quote">“注意力不是求来的。它是被一个足够清晰、足够大胆的信号吸引来的。”</p>
+            <p>AXIOM 成立于 2019 年，是一支由策略、设计、技术与空间背景组成的独立团队。我们保持小规模，只接那些值得被认真对待的问题——然后把它们做成无法被替代的作品。</p>
+            <p>从第一张草图到最后一行代码，我们与同一个核心团队一起工作。没有交接损耗，没有层层转述，没有“先做个版本看看”。</p>
+            <a class="text-link" href="#brief"><span>把问题带给我们</span><small>START A CONVERSATION</small><span aria-hidden="true">↗</span></a>
+          </div>
+
+          <ol class="principles" aria-label="四条工作原则">
+            <li class="principle">
+              <span class="principle-num">01</span>
+              <div class="principle-body">
+                <p class="principle-label">TENSION <i>/</i> 制造张力</p>
+                <h3>没有矛盾，就没有记忆点。</h3>
+                <p>每个项目只解决一个核心矛盾。找到它，放大它，让所有设计决定都围绕它发生。</p>
+              </div>
+            </li>
+            <li class="principle">
+              <span class="principle-num">02</span>
+              <div class="principle-body">
+                <p class="principle-label">SYSTEM <i>/</i> 建立系统</p>
+                <h3>一个想法，一百种正确形态。</h3>
+                <p>从字体、网格到组件与代码，用同一套语法覆盖每一个触点，而不是拼贴风格。</p>
+              </div>
+            </li>
+            <li class="principle">
+              <span class="principle-num">03</span>
+              <div class="principle-body">
+                <p class="principle-label">FRICTION <i>/</i> 保留摩擦</p>
+                <h3>太顺滑的东西，会被划走。</h3>
+                <p>一点恰到好处的不适感，让人停下来、再看一眼。我们称之为“有目的的意外”。</p>
+              </div>
+            </li>
+            <li class="principle">
+              <span class="principle-num">04</span>
+              <div class="principle-body">
+                <p class="principle-label">AFTERLIFE <i>/</i> 设计余生</p>
+                <h3>交付不是终点，是开始。</h3>
+                <p>我们留下清晰的规则与可维护的工具，让你的团队能在我们离场后继续把它做对、做大。</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="capability-strips" aria-hidden="true">
+        <div class="capability-strip">
+          <div class="capability-track">
+            <div class="capability-group">
+              <span>BRAND STRATEGY <i>✦</i></span><span>VISUAL IDENTITY <i>✦</i></span><span>DIGITAL PRODUCT <i>✦</i></span><span>MOTION SYSTEMS <i>✦</i></span><span>SPATIAL NARRATIVE <i>✦</i></span><span>CREATIVE CODE <i>✦</i></span>
+            </div>
+            <div class="capability-group">
+              <span>BRAND STRATEGY <i>✦</i></span><span>VISUAL IDENTITY <i>✦</i></span><span>DIGITAL PRODUCT <i>✦</i></span><span>MOTION SYSTEMS <i>✦</i></span><span>SPATIAL NARRATIVE <i>✦</i></span><span>CREATIVE CODE <i>✦</i></span>
+            </div>
+          </div>
+        </div>
+        <div class="capability-strip capability-strip--outline">
+          <div class="capability-track capability-track--reverse">
+            <div class="capability-group">
+              <span>创意编程 <i>✦</i></span><span>空间叙事 <i>✦</i></span><span>动态系统 <i>✦</i></span><span>数字产品 <i>✦</i></span><span>视觉识别 <i>✦</i></span><span>品牌策略 <i>✦</i></span>
+            </div>
+            <div class="capability-group">
+              <span>创意编程 <i>✦</i></span><span>空间叙事 <i>✦</i></span><span>动态系统 <i>✦</i></span><span>数字产品 <i>✦</i></span><span>视觉识别 <i>✦</i></span><span>品牌策略 <i>✦</i></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="capability-index">
+          <div class="capability-index-head">
+            <p class="section-kicker"><span>04.1</span> CAPABILITIES <i>/</i> 能力栈</p>
+            <p class="section-micro">ONE TEAM · SIX DISCIPLINES · ZERO HANDOFFS</p>
+          </div>
+          <ul class="capability-list">
+            <li><span class="cap-index">A</span><div><h3>品牌策略与识别</h3><p>定位、命名、视觉系统、定制字体、动态标识、品牌指南</p></div><span class="cap-en">BRAND STRATEGY / IDENTITY</span></li>
+            <li><span class="cap-index">B</span><div><h3>数字体验与产品</h3><p>体验策略、信息架构、UI 系统、设计系统、前端开发</p></div><span class="cap-en">DIGITAL EXPERIENCE / PRODUCT</span></li>
+            <li><span class="cap-index">C</span><div><h3>空间叙事与展陈</h3><p>空间概念、展陈设计、导视系统、互动装置、材料策略</p></div><span class="cap-en">SPATIAL NARRATIVE / EXHIBITION</span></li>
+            <li><span class="cap-index">D</span><div><h3>动态与创意代码</h3><p>动态识别、生成艺术、WebGL / Canvas、声音与交互原型</p></div><span class="cap-en">MOTION / CREATIVE CODE</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section brief" id="brief" aria-labelledby="brief-title">
+      <div class="wrap">
+        <header class="section-heading brief-heading">
+          <div class="section-heading-main">
+            <p class="section-kicker"><span>05</span> START A BRIEF <i>/</i> 项目简报</p>
+            <h2 class="display-title" id="brief-title">把下一个<span class="acid">信号</span>，<br>交给 AXIOM。</h2>
+          </div>
+          <div class="section-heading-side">
+            <p class="section-intro">无需先有完整的答案。用三分钟告诉我们：你是谁、想解决什么、何时发生。我们会认真读完每一个字。</p>
+            <p class="section-micro">3 STEPS · ABOUT 3 MINUTES · STORED LOCALLY IN YOUR BROWSER ONLY</p>
+          </div>
+        </header>
+
+        <div class="brief-layout">
+          <div class="brief-main">
+            <div class="brief-progress" id="briefProgress">
+              <ol class="brief-steps" aria-label="简报进度">
+                <li class="brief-step is-active" data-step-indicator="1" aria-current="step"><span class="brief-step-num">01</span><span class="brief-step-name">项目 <small>PROJECT</small></span></li>
+                <li class="brief-step" data-step-indicator="2"><span class="brief-step-num">02</span><span class="brief-step-name">范围 <small>SCOPE</small></span></li>
+                <li class="brief-step" data-step-indicator="3"><span class="brief-step-num">03</span><span class="brief-step-name">联系 <small>CONTACT</small></span></li>
+              </ol>
+              <div class="brief-progress-meta"><span>STEP <b id="briefStepLabel">1 / 3</b></span><span id="briefProgressLabel">项目与目标</span></div>
+              <div class="brief-progress-track" aria-hidden="true"><span id="briefProgressFill"></span></div>
+              <p class="sr-only" id="briefStepStatus" role="status" aria-live="polite">第 1 步，共 3 步：项目与目标</p>
+            </div>
+
+            <form class="brief-form" id="briefForm" novalidate autocomplete="on">
+              <div class="brief-step-panel" data-step-panel="1">
+                <div class="brief-panel-head"><span class="mono-label">01 / THE PROJECT</span><span class="brief-panel-cn">先说说你想做什么</span></div>
+                <div class="field" data-field="projectCompany">
+                  <label for="projectCompany">项目 / 公司名称 <span>PROJECT / COMPANY</span><em aria-hidden="true">*</em></label>
+                  <input id="projectCompany" name="projectCompany" type="text" autocomplete="organization" placeholder="例如：零度植物实验室" required aria-describedby="projectCompanyError">
+                  <p class="field-error" id="projectCompanyError" hidden></p>
+                </div>
+                <div class="field" data-field="description">
+                  <div class="field-label-row">
+                    <label for="description">项目描述 <span>DESCRIPTION</span><em aria-hidden="true">*</em></label>
+                    <span class="char-count" id="descriptionCount">0 / 20+ 字</span>
+                  </div>
+                  <textarea id="description" name="description" rows="6" maxlength="2000" placeholder="我们在做什么、遇到了什么挑战、你希望这次合作带来什么改变？至少 20 个字。" required aria-describedby="descriptionHint descriptionError"></textarea>
+                  <p class="field-hint" id="descriptionHint">越具体越好：背景、目标、受众、已有的想法或顾虑。</p>
+                  <p class="field-error" id="descriptionError" hidden></p>
+                </div>
+              </div>
+
+              <div class="brief-step-panel" data-step-panel="2" hidden>
+                <div class="brief-panel-head"><span class="mono-label">02 / THE SCOPE</span><span class="brief-panel-cn">界定合作的形状</span></div>
+                <fieldset class="field choice-field" data-field="services" aria-describedby="servicesError">
+                  <legend>需要哪些服务？ <span>SERVICES</span><em aria-hidden="true">*</em></legend>
+                  <div class="choice-grid">
+                    <label class="choice"><input type="checkbox" name="services" value="brand" autocomplete="off"><span class="choice-mark" aria-hidden="true"></span><span class="choice-text"><strong>品牌策略与识别</strong><small>BRAND STRATEGY / IDENTITY</small></span></label>
+                    <label class="choice"><input type="checkbox" name="services" value="digital" autocomplete="off"><span class="choice-mark" aria-hidden="true"></span><span class="choice-text"><strong>数字体验与产品</strong><small>DIGITAL EXPERIENCE / PRODUCT</small></span></label>
+                    <label class="choice"><input type="checkbox" name="services" value="spatial" autocomplete="off"><span class="choice-mark" aria-hidden="true"></span><span class="choice-text"><strong>空间叙事与展陈</strong><small>SPATIAL NARRATIVE / EXHIBITION</small></span></label>
+                    <label class="choice"><input type="checkbox" name="services" value="motion" autocomplete="off"><span class="choice-mark" aria-hidden="true"></span><span class="choice-text"><strong>动态与创意技术</strong><small>MOTION / CREATIVE CODE</small></span></label>
+                  </div>
+                  <p class="field-error" id="servicesError" hidden></p>
+                </fieldset>
+                <div class="field-row">
+                  <div class="field" data-field="budget">
+                    <label for="budget">预算区间 <span>BUDGET</span><em aria-hidden="true">*</em></label>
+                    <div class="select-wrap">
+                      <select id="budget" name="budget" required aria-describedby="budgetError">
+                        <option value="">请选择预算区间</option>
+                        <option value="¥80k–150k">¥80k–150k / 轻量启动</option>
+                        <option value="¥150k–300k">¥150k–300k / 标准合作</option>
+                        <option value="¥300k–600k">¥300k–600k / 深度共建</option>
+                        <option value="¥600k+">¥600k+ / 长期伙伴</option>
+                        <option value="尚不确定">尚不确定 / TO BE DEFINED</option>
+                      </select>
+                      <span class="select-arrow" aria-hidden="true">↓</span>
+                    </div>
+                    <p class="field-error" id="budgetError" hidden></p>
+                  </div>
+                  <div class="field field--note">
+                    <span class="field-note-label">HOW WE PRICE <i>/</i> 报价方式</span>
+                    <p>按项目范围与投入时间固定报价，分阶段付款。预算区间只用于匹配合作方式，不会限制你的想法。</p>
+                  </div>
+                </div>
+                <fieldset class="field choice-field" data-field="timeline" aria-describedby="timelineError">
+                  <legend>期望时间线 <span>TIMELINE</span><em aria-hidden="true">*</em></legend>
+                  <div class="choice-grid choice-grid--three">
+                    <label class="choice choice--radio"><input type="radio" name="timeline" value="4–6 周 / SPRINT" autocomplete="off"><span class="choice-mark" aria-hidden="true"></span><span class="choice-text"><strong>4–6 周</strong><small>SPRINT / 快速发射</small></span></label>
+                    <label class="choice choice--radio"><input type="radio" name="timeline" value="7–10 周 / STANDARD" autocomplete="off"><span class="choice-mark" aria-hidden="true"></span><span class="choice-text"><strong>7–10 周</strong><small>STANDARD / 标准合作</small></span></label>
+                    <label class="choice choice--radio"><input type="radio" name="timeline" value="11 周以上 / LONG VIEW" autocomplete="off"><span class="choice-mark" aria-hidden="true"></span><span class="choice-text"><strong>11 周以上</strong><small>LONG VIEW / 深度共建</small></span></label>
+                    <label class="choice choice--radio"><input type="radio" name="timeline" value="尚未确定 / OPEN" autocomplete="off"><span class="choice-mark" aria-hidden="true"></span><span class="choice-text"><strong>尚未确定</strong><small>OPEN / 一起判断</small></span></label>
+                  </div>
+                  <p class="field-error" id="timelineError" hidden></p>
+                </fieldset>
+              </div>
+
+              <div class="brief-step-panel" data-step-panel="3" hidden>
+                <div class="brief-panel-head"><span class="mono-label">03 / THE SIGNAL</span><span class="brief-panel-cn">留一个能找到你的方式</span></div>
+                <div class="field-row">
+                  <div class="field" data-field="contactName">
+                    <label for="contactName">联系人 <span>CONTACT NAME</span><em aria-hidden="true">*</em></label>
+                    <input id="contactName" name="contactName" type="text" autocomplete="name" placeholder="怎么称呼你？" required aria-describedby="contactNameError">
+                    <p class="field-error" id="contactNameError" hidden></p>
+                  </div>
+                  <div class="field" data-field="email">
+                    <label for="email">邮箱 <span>EMAIL</span><em aria-hidden="true">*</em></label>
+                    <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@company.com" required aria-describedby="emailError">
+                    <p class="field-error" id="emailError" hidden></p>
+                  </div>
+                </div>
+                <div class="brief-local-note">
+                  <span class="local-note-icon" aria-hidden="true">LOCAL</span>
+                  <p><strong>先说明白：这里不会真的发送邮件。</strong> 提交后，简报只会保存到当前浏览器的本地存储中，并生成一张回执。不会上传到服务器，也不会触发任何外发消息。</p>
+                </div>
+              </div>
+
+              <div class="brief-actions">
+                <button class="button button--line" id="briefBack" type="button" disabled><span aria-hidden="true">←</span><span>上一页</span><small>BACK</small></button>
+                <p class="brief-action-hint" id="briefActionHint">约 3 分钟 · 无任何外发</p>
+                <button class="button button--acid" id="briefNext" type="button"><span>下一步</span><small>NEXT</small><span class="button-arrow" aria-hidden="true">→</span></button>
+                <button class="button button--acid" id="briefSubmit" type="submit" hidden><span>提交简报</span><small>TRANSMIT BRIEF</small><span class="button-arrow" aria-hidden="true">↗</span></button>
+              </div>
+            </form>
+
+            <div class="brief-receipt" id="briefReceipt" tabindex="-1" aria-labelledby="receiptTitle" hidden>
+              <p class="receipt-kicker"><span class="status-dot" aria-hidden="true"></span> LOCAL TRANSMISSION COMPLETE</p>
+              <h3 id="receiptTitle">BRIEF <span class="acid">RECEIVED.</span></h3>
+              <p class="receipt-lead">简报已收到——并保存在这台设备的浏览器里。</p>
+              <div class="receipt-ref">
+                <span>REFERENCE / 回执编号</span>
+                <strong id="receiptRef">—</strong>
+              </div>
+              <p class="receipt-notice" id="receiptNotice"><strong>这只是本地记录。</strong> 内容已写入本机浏览器存储，没有发送任何邮件，也没有上传到服务器。</p>
+              <dl class="receipt-list" id="receiptList"></dl>
+              <div class="receipt-actions">
+                <button class="button button--acid" id="receiptRestart" type="button"><span>再写一份简报</span><small>NEW BRIEF</small><span class="button-arrow" aria-hidden="true">↺</span></button>
+                <a class="button button--line" href="#work"><span>回看案例</span><small>SELECTED WORK</small><span class="button-arrow" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="brief-aside" aria-label="实时简报摘要">
+            <div class="summary-head"><span class="mono-label">LIVE SUMMARY</span><span class="summary-live"><i class="status-dot" aria-hidden="true"></i> 实时同步</span></div>
+            <h3 class="summary-title">你的简报，<br>正在成形。</h3>
+            <dl class="brief-summary">
+              <div><dt>PROJECT / 项目</dt><dd data-summary="projectCompany">尚未填写</dd></div>
+              <div><dt>SERVICES / 服务</dt><dd data-summary="services">尚未选择</dd></div>
+              <div class="summary-pair">
+                <div><dt>BUDGET / 预算</dt><dd data-summary="budget">尚未选择</dd></div>
+                <div><dt>TIMELINE / 时间</dt><dd data-summary="timeline">尚未选择</dd></div>
+              </div>
+              <div><dt>CONTACT / 联系人</dt><dd data-summary="contactName">尚未填写</dd></div>
+              <div><dt>EMAIL / 邮箱</dt><dd data-summary="email">尚未填写</dd></div>
+            </dl>
+            <div class="summary-description">
+              <span class="summary-label">DESCRIPTION / 项目描述 <i id="summaryDescriptionCount">0 字</i></span>
+              <p data-summary="description">还没有描述。写下你真正想解决的问题。</p>
+            </div>
+            <p class="summary-note"><span>LOCAL ONLY</span> 简报只保存在本机浏览器，不发送邮件。</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="wrap">
+      <div class="footer-top">
+        <p class="section-kicker"><span>06</span> END OF TRANSMISSION <i>/</i> 保持联络</p>
+        <h2 class="footer-title">有一个<span class="acid">值得被听见</span>的想法？<br><a class="footer-title-link" href="#brief">把它传过来 <span aria-hidden="true">↗</span></a></h2>
+        <div class="footer-contact">
+          <a class="footer-email" href="mailto:hello@axiom.studio">hello@axiom.studio <span aria-hidden="true">↗</span></a>
+          <p>上海 · 中国 / 31.2304° N — 121.4737° E<br>周一至周五 / 10:00—19:00 CST</p>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="#top" aria-label="AXIOM，返回页面顶部">
+            <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M1.5 30 11.4 2h8.8L30.5 30h-6.8l-2.3-7H10.4l-2.3 7H1.5Zm10-12.6h5.7L14.3 8l-2.8 9.4Z" fill="currentColor" fill-rule="evenodd"/><path d="M22 2h5.2L30 8.6h-5.2L22 2Z" fill="currentColor"/></svg>
+            <span class="brand-word">AXIOM</span>
+          </a>
+          <p>独立的数字设计工作室。<br>为有野心的品牌制造信号。</p>
+        </div>
+        <nav class="footer-nav" aria-label="页脚导航">
+          <span class="footer-col-label">INDEX / 索引</span>
+          <a href="#work">精选案例 <small>WORK</small></a>
+          <a href="#lab">生成实验室 <small>LAB</small></a>
+          <a href="#method">方法与能力 <small>METHOD</small></a>
+          <a href="#brief">项目简报 <small>BRIEF</small></a>
+          <a href="../index.html">四境总入口 <small>FOUR WORLDS</small></a>
+        </nav>
+        <div class="footer-social">
+          <span class="footer-col-label">ELSEWHERE / 别处</span>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+          <a href="https://www.behance.net/" target="_blank" rel="noopener noreferrer">Behance <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="mailto:hello@axiom.studio">Email <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="footer-colophon">
+          <span class="footer-col-label">COLOPHON / 制作</span>
+          <p>纯 HTML / CSS / ES6<br>无框架 · 无追踪 · 本地运算<br>类型：Space Grotesk + IBM Plex Mono</p>
+          <a href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <span>© <span id="year">2026</span> AXIOM STUDIO · ALL SIGNALS RESERVED</span>
+        <span>全部案例为虚构作品 / FICTIONAL PORTFOLIO CASES</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="case-dialog" id="caseDialog" aria-labelledby="caseTitle">
+    <div class="case-shell">
+      <div class="case-toolbar">
+        <p class="case-toolbar-label"><span id="caseDialogIndex">01</span> <i>/ 06</i> — CASE FILE</p>
+        <button class="case-close" id="caseClose" type="button" aria-label="关闭案例详情"><span>关闭</span><span class="case-close-x" aria-hidden="true">×</span></button>
+      </div>
+      <div class="case-scroll" id="caseScroll" tabindex="-1">
+        <div class="case-art" id="caseArt" aria-hidden="true"></div>
+        <div class="case-detail">
+          <p class="case-meta-line" id="caseDialogMeta">BRAND IDENTITY / 品牌识别</p>
+          <h2 class="case-title" id="caseTitle">CASE TITLE</h2>
+          <p class="case-intro" id="caseIntro"></p>
+          <dl class="case-meta" id="caseMeta"></dl>
+          <div class="case-section">
+            <p class="case-section-num">01 / CONTEXT</p>
+            <h3>背景</h3>
+            <p id="caseContext"></p>
+          </div>
+          <div class="case-section">
+            <p class="case-section-num">02 / CHALLENGE</p>
+            <h3>挑战</h3>
+            <p id="caseChallenge"></p>
+          </div>
+          <div class="case-section">
+            <p class="case-section-num">03 / APPROACH</p>
+            <h3>方法</h3>
+            <ol class="case-approach" id="caseApproach"></ol>
+          </div>
+          <div class="case-outcomes">
+            <p class="case-section-num">04 / OUTCOMES</p>
+            <h3>结果，用数字说话。</h3>
+            <div class="case-outcomes-grid" id="caseOutcomes"></div>
+          </div>
+          <div class="case-section">
+            <p class="case-section-num">05 / SCOPE</p>
+            <h3>服务范围</h3>
+            <ul class="case-scope" id="caseScope"></ul>
+          </div>
+          <div class="case-section case-credits">
+            <p class="case-section-num">06 / CREDITS</p>
+            <h3>团队与致谢</h3>
+            <p id="caseCredits"></p>
+          </div>
+        </div>
+      </div>
+      <div class="case-pager" aria-label="切换案例">
+        <button id="casePrev" type="button"><span class="pager-dir" aria-hidden="true">←</span><span class="pager-copy"><small>PREVIOUS CASE</small><span id="casePrevName">—</span></span></button>
+        <span class="pager-count" id="casePagerCount">01 / 06</span>
+        <button id="caseNext" type="button"><span class="pager-copy"><small>NEXT CASE</small><span id="caseNextName">—</span></span><span class="pager-dir" aria-hidden="true">→</span></button>
+      </div>
+      <p class="sr-only" id="caseAnnouncer" role="status" aria-live="polite"></p>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><div class="noscript">此页面的交互实验、筛选与简报需要 JavaScript。请启用 JavaScript 后刷新。</div></noscript>
+
+  <script src="js/hero-field.js" defer></script>
+  <script src="js/lab.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+# generated
+_site/
+node_modules/
+*.log
+
+# local / secrets
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# local QA scratch (do not add screenshots or test output to a run unless linked as evidence)
+.qa/
+_qa/
+qa/
+
+# editors
+.idea/
+.vscode/
+*.swp
