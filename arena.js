@@ -147,20 +147,17 @@
       `--w-accent:${attr(world.accent || '#203dff')}`,
       `--w-accent-ink:${attr(world.accentInk || '#ffffff')}`
     ].join(';');
-    const tags = (world.tags || []).map((tag) => `<li>${esc(tag)}</li>`).join('');
     return `
       <article class="world-card" data-world="${attr(world.id)}" style="${style}">
         <a class="world-card__link" href="${attr(linkHref(world.href))}" aria-label="进入 ${attr(world.no)} ${attr(world.name)}，${attr(world.role)}">
           <span class="world-card__media">
             <img src="${attr(world.image)}" alt="${attr(world.alt || world.name)}" width="1440" height="900" loading="${index < 2 ? 'eager' : 'lazy'}" decoding="async">
             <span class="world-card__no" aria-hidden="true">${esc(world.no)}</span>
-            <span class="world-card__open" aria-hidden="true">OPEN <i>↗</i></span>
+            <span class="world-card__open" aria-hidden="true">↗</span>
           </span>
           <div class="world-card__body">
             <div class="world-card__meta"><span>${esc(world.en)}</span><span>${esc(world.role)}</span></div>
             <h3 class="world-card__name">${esc(world.name)}</h3>
-            <p class="world-card__line">${esc(world.line)}</p>
-            <ul class="world-card__tags" aria-label="特色：${esc((world.tags || []).join('、'))}">${tags}</ul>
           </div>
         </a>
       </article>`;
@@ -242,6 +239,8 @@
     ).join('');
     select.value = data.editions.some((edition) => edition.id === state.filter) ? state.filter : 'all';
     state.filter = select.value;
+    const field = $('#editionFilterField');
+    if (field) field.hidden = data.editions.length < 2;
   }
 
   function rankMap() {
@@ -257,9 +256,8 @@
     const score = runScore(run);
     const qaPassed = number(run.qa && run.qa.passed);
     const qaTotal = number(run.qa && run.qa.total);
-    const qaPct = qaTotal > 0 ? clamp((qaPassed / qaTotal) * 100, 0, 100) : 0;
     const selected = state.compare.includes(run.id);
-    const editionLabel = edition ? `${edition.label || edition.no} · ${edition.title}` : '—';
+    const eventLine = edition ? `${edition.label || edition.no} / ${edition.title} / ${dashDate(run.date)}` : dashDate(run.date);
     const runBadge = run.badge ? `<span class="run-badge">${esc(run.badge)}</span>` : '';
     const scoreState = score == null ? 'AWAITING REVIEW' : statusLabel(run);
     return `
@@ -272,16 +270,11 @@
           <span class="run-avatar" aria-hidden="true">${esc(initials(run.model))}</span>
           <div class="run-main">
             <div class="run-model"><strong>${esc(run.model || 'Untitled model')}</strong>${runBadge}</div>
-            <div class="run-sub">${esc(run.provider || 'Unknown')} · ${esc(run.harness || '—')}</div>
+            <div class="run-sub">${esc(run.provider || 'Unknown')} · ${esc(run.harness || '—')} <i>/</i> ${esc(eventLine)}</div>
           </div>
-        </div>
-        <div class="l-cell l-cell--edition" role="cell">
-          <span class="run-edition">${esc(editionLabel)}</span>
-          <span class="run-date">${esc(dashDate(run.date))}</span>
         </div>
         <div class="l-cell l-cell--qa" role="cell">
           <span class="run-qa">${qaTotal > 0 ? `${qaPassed} / ${qaTotal}` : '—'}</span>
-          <span class="qa-track" aria-hidden="true"><i style="width:${qaPct.toFixed(1)}%"></i></span>
         </div>
         <div class="l-cell l-cell--score" role="cell">
           <span class="run-score"><b>${scoreLabel(run)}</b>${score == null ? '' : '<span>/ 100</span>'}</span>
@@ -392,6 +385,7 @@
     if (!host) return;
 
     const selected = state.compare.map(runById).filter(Boolean);
+    host.hidden = selected.length === 0;
     if (clear) clear.disabled = selected.length === 0;
 
     let message;
@@ -402,7 +396,7 @@
     text(status, message);
 
     if (!selected.length) {
-      host.innerHTML = benchEmptyMarkup('A') + benchEmptyMarkup('B');
+      host.innerHTML = '';
       return;
     }
     if (selected.length === 1) {

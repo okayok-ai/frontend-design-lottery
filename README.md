@@ -22,6 +22,8 @@ Quick index of every round: [COLLECTION.md](COLLECTION.md). Citation metadata: [
 3. **A reusable skill** — [SKILL.md](SKILL.md) + references + Claude Code plugin packaging. It tells an agent how to run a new lottery, extend the arena, audit a run, or compare outputs.
 4. **A contribution protocol** — a frozen brief, public scoring rules, validation scripts, GitHub issue form and GitHub Actions deployment.
 
+The arena itself is laid out like an exhibition prospectus, not a dashboard: one paper field, ink setting, a single electric cobalt accent, a large Song serif title, hairline rules, generous whitespace and one compact scorecard. Model data, site previews and rubric rows are kept in a strict reading order so the content can be scanned in seconds.
+
 ### Edition 001 at a glance
 
 | World | Design thesis | Signature systems |
