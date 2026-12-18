@@ -259,27 +259,24 @@
     const selected = state.compare.includes(run.id);
     const editionContext = data.editions.length > 1 && edition ? ` · ${edition.label || edition.no} ${edition.title}` : '';
     const scoreState = score == null ? '待评' : statusLabel(run);
+    const qa = qaTotal > 0 ? `自检 ${qaPassed} / ${qaTotal}` : '未自检';
+    const verdictLabel = score == null ? '待评' : `初评 ${score.toFixed(1)} 分`;
     return `
-      <div class="league-row" role="row" data-run="${attr(run.id)}">
-        <div class="l-cell l-cell--pick" role="cell">
-          <button class="compare-btn" type="button" data-compare-id="${attr(run.id)}" aria-pressed="${selected}" aria-label="${attr(selected ? '从同台对比移除 ' : '将 ') + attr(run.model || 'Untitled model') + attr(selected ? '' : ' 加入同台对比')}"></button>
+      <article class="league-row${selected ? ' is-selected' : ''}" data-run="${attr(run.id)}" aria-label="第 ${rank == null ? '—' : rank} 名，${attr(run.model || 'Untitled model')}，${verdictLabel}">
+        <div class="l-cell l-cell--rank">${rank == null ? '—' : pad2(rank)}</div>
+        <div class="l-cell l-cell--model">
+          <h3 class="run-model">${esc(run.model || 'Untitled model')}</h3>
+          <p class="run-sub">${esc(run.provider || 'Unknown')} · ${esc(run.harness || '—')}${esc(editionContext)} <i>·</i> ${qa}</p>
         </div>
-        <div class="l-cell l-cell--rank" role="cell" aria-label="排名 ${rank == null ? '暂无' : rank}">${rank == null ? '—' : pad2(rank)}</div>
-        <div class="l-cell l-cell--model" role="cell">
-          <div class="run-main">
-            <div class="run-model"><strong>${esc(run.model || 'Untitled model')}</strong></div>
-            <div class="run-sub">${esc(run.provider || 'Unknown')} · ${esc(run.harness || '—')}${esc(editionContext)}</div>
-          </div>
-        </div>
-        <div class="l-cell l-cell--qa" role="cell">
-          <span class="run-qa">${qaTotal > 0 ? `${qaPassed} / ${qaTotal}` : '—'}</span>
-        </div>
-        <div class="l-cell l-cell--score" role="cell">
-          <span class="run-score"><b>${scoreLabel(run)}</b>${score == null ? '' : '<span>/ 100</span>'}</span>
+        <div class="l-cell l-cell--score">
+          <span class="run-score"><b>${scoreLabel(run)}</b>${score == null ? '' : '<span>/100</span>'}</span>
           <span class="run-score-state">${esc(scoreState)}</span>
         </div>
-        <div class="l-cell l-cell--link" role="cell"><a href="${attr(linkHref(run.artifact || '#'))}">进入作品 <span aria-hidden="true">↗</span></a></div>
-      </div>`;
+        <div class="l-cell l-cell--actions">
+          <button class="compare-btn" type="button" data-compare-id="${attr(run.id)}" aria-pressed="${selected}" aria-label="${attr(selected ? '从同台对比移除 ' : '将 ') + attr(run.model || 'Untitled model') + attr(selected ? '' : ' 加入同台对比')}">对比</button>
+          <a class="run-link" href="${attr(linkHref(run.artifact || '#'))}">进入作品 <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>`;
   }
 
   function renderLeague() {
@@ -305,6 +302,8 @@
     if (table) table.hidden = visible.length === 0;
     if (empty) empty.hidden = visible.length !== 0;
 
+    const tools = $('#leagueTools');
+    if (tools) tools.hidden = data.runs.length < 2;
     text($('#leagueTotal'), pad2(data.runs.length));
     text($('#leagueModels'), pad2(new Set(data.runs.map((run) => run.modelSlug || String(run.model || '').toLowerCase())).size));
     text($('#leagueUpdated'), `更新于 ${dashDate(data.meta.updated) || '—'}`);
@@ -342,38 +341,53 @@
     renderBench();
   }
 
-  function benchCardMarkup(run, slot, other, slotOther) {
+  function duelModelMarkup(run, slot) {
     const score = runScore(run);
-    const otherScore = other ? runScore(other) : null;
-    const criteria = data.rubric.map((criterion) => {
-      const value = run.scores ? Number(run.scores[criterion.id]) : NaN;
-      const otherValue = other && other.scores ? Number(other.scores[criterion.id]) : NaN;
-      const hasValue = Number.isFinite(value);
-      const higher = other && Number.isFinite(otherValue) && hasValue && value > otherValue;
-      const width = hasValue ? clamp(value / 5 * 100, 0, 100) : 0;
-      return `
-        <li class="crit-row${higher ? ' is-higher' : ''}">
-          <span class="crit-name">${esc(criterion.name)}<small>${esc(criterion.en)} · ${number(criterion.weight)}%</small></span>
-          <span class="crit-bar" aria-hidden="true"><i style="width:${width.toFixed(1)}%"></i></span>
-          <span class="crit-val">${hasValue ? value.toFixed(1) : '—'}</span>
-        </li>`;
-    }).join('');
+    const qaPassed = number(run.qa && run.qa.passed);
+    const qaTotal = number(run.qa && run.qa.total);
     return `
-      <article class="bench-card" data-run="${attr(run.id)}">
-        <header class="bench-card__head">
-          <span aria-hidden="true">${slot}</span>
-          <div class="bench-card__id"><strong>${esc(run.model || 'Untitled model')}</strong><span>${esc(run.provider || 'Unknown')} · ${esc(run.harness || '—')}</span></div>
-          <button class="bench-remove" type="button" data-compare-remove="${attr(run.id)}" aria-label="从对比中移除 ${attr(run.model || 'Untitled model')}">×</button>
-        </header>
-        <div class="bench-total"><span>${esc(score == null ? '待评' : statusLabel(run))}</span><strong>${scoreLabel(run)}${score == null ? '' : '<small>/100</small>'}</strong></div>
-        <ul class="bench-criteria">${criteria}</ul>
-        ${run.note ? `<p class="bench-note">${esc(run.note)}</p>` : ''}
-        <div class="bench-card__foot"><a href="${attr(linkHref(run.artifact || '#'))}">进入作品 <span aria-hidden="true">↗</span></a><span>${esc(dashDate(run.date))} · QA ${number(run.qa && run.qa.passed)}/${number(run.qa && run.qa.total)}</span></div>
+      <article class="duel-model" data-run="${attr(run.id)}">
+        <div class="duel-model__top"><span class="duel-slot">${slot}</span><button class="duel-remove" type="button" data-compare-remove="${attr(run.id)}" aria-label="从对比中移除 ${attr(run.model || 'Untitled model')}">移除</button></div>
+        <h3>${esc(run.model || 'Untitled model')}</h3>
+        <p class="duel-meta">${esc(run.provider || 'Unknown')} · ${esc(run.harness || '—')} <i>·</i> ${esc(dashDate(run.date))}</p>
+        <div class="duel-total"><strong>${scoreLabel(run)}</strong>${score == null ? '' : '<span>/100</span>'}<small>${esc(score == null ? '待评' : statusLabel(run))}</small></div>
+        <p class="duel-model__foot"><a href="${attr(linkHref(run.artifact || '#'))}">进入作品 <span aria-hidden="true">↗</span></a><span>自检 ${qaPassed} / ${qaTotal}</span></p>
       </article>`;
   }
 
-  function benchEmptyMarkup(slot) {
-    return `<div class="bench-empty"><div><strong>${slot} / 空位</strong><span>在榜上点「VS」选择跑分。<br>两个跑分会在这里逐项对照。</span></div></div>`;
+  function duelCriteriaMarkup(a, b) {
+    return data.rubric.map((criterion) => {
+      const av = a.scores ? Number(a.scores[criterion.id]) : NaN;
+      const bv = b.scores ? Number(b.scores[criterion.id]) : NaN;
+      const aHas = Number.isFinite(av);
+      const bHas = Number.isFinite(bv);
+      const aHigher = aHas && bHas && av > bv;
+      const bHigher = aHas && bHas && bv > av;
+      const cell = (value, has, higher, side) => `
+        <div class="duel-cell${higher ? ' is-higher' : ''}" aria-label="${attr(side)}，${attr(criterion.name)}，${has ? value.toFixed(1) + ' 分' : '还没有评分'}">
+          <span class="duel-value">${has ? value.toFixed(1) : '—'}</span>
+          <span class="duel-track" aria-hidden="true"><i style="width:${has ? clamp(value / 5 * 100, 0, 100).toFixed(1) : 0}%"></i></span>
+        </div>`;
+      return `
+        <li class="duel-row">
+          <div class="duel-crit"><strong>${esc(criterion.name)}</strong><small>${number(criterion.weight)}%</small></div>
+          ${cell(av, aHas, aHigher, 'A')}
+          ${cell(bv, bHas, bHigher, 'B')}
+        </li>`;
+    }).join('');
+  }
+
+  function duelMarkup(a, b, verdict) {
+    return `
+      <div class="duel" role="group" aria-label="同台对比：${attr(a.model || 'A')} 与 ${attr(b.model || 'B')}">
+        <div class="duel-head">
+          <div class="duel-mark"><span class="duel-mark__vs" aria-hidden="true">VS</span><span>同台对比</span></div>
+          ${duelModelMarkup(a, 'A')}
+          ${duelModelMarkup(b, 'B')}
+        </div>
+        <ol class="duel-rows" aria-label="六项分项分数">${duelCriteriaMarkup(a, b)}</ol>
+        <div class="duel-verdict"><span>对比结论</span><p>${esc(verdict)}</p></div>
+      </div>`;
   }
 
   function renderBench() {
@@ -383,25 +397,22 @@
     if (!host) return;
 
     const selected = state.compare.map(runById).filter(Boolean);
-    host.hidden = selected.length === 0;
+    const complete = selected.length === 2;
+    host.hidden = !complete;
     if (clear) {
       clear.disabled = selected.length === 0;
       clear.hidden = selected.length === 0;
     }
 
     let message;
-    if (!selected.length) message = '在榜上点「VS」选择两个跑分。';
+    if (!selected.length) message = '在榜上点「对比」选择两个跑分。';
     else if (selected.length === 1) message = `已选 1 / 2：${selected[0].model || 'Untitled model'}。再选择 1 个跑分。`;
-    else message = `已选 2 / 2：${selected[0].model || 'Untitled model'} vs ${selected[1].model || 'Untitled model'}。逐项结果如下。`;
+    else message = `已选 2 / 2：${selected[0].model || 'Untitled model'} 与 ${selected[1].model || 'Untitled model'}。逐项对照如下。`;
     if (pendingCompareMessage) message = `${pendingCompareMessage} ${message}`;
     text(status, message);
 
-    if (!selected.length) {
+    if (!complete) {
       host.innerHTML = '';
-      return;
-    }
-    if (selected.length === 1) {
-      host.innerHTML = benchCardMarkup(selected[0], 'A', null) + benchEmptyMarkup('B');
       return;
     }
 
@@ -428,8 +439,7 @@
       });
       verdict = `${lead}。分项领先：A ${winsA} 项 / B ${winsB} 项。`;
     }
-    host.innerHTML = benchCardMarkup(a, 'A', b, 'B') + benchCardMarkup(b, 'B', a, 'A') +
-      `<div class="bench-verdict"><span>VERDICT / 对比结论</span><p>${esc(verdict)}</p></div>`;
+    host.innerHTML = duelMarkup(a, b, verdict);
   }
 
   /* ======================================================================
@@ -441,10 +451,9 @@
     if (!list) return;
     list.innerHTML = data.rubric.map((criterion) => `
       <li class="rubric-row">
-        <span class="rubric-row__no" aria-hidden="true">${esc(criterion.no)}</span>
-        <span class="rubric-row__name"><strong>${esc(criterion.name)}</strong><small>${esc(criterion.en)}</small></span>
-        <span class="rubric-row__weight"><b>${number(criterion.weight)}</b><small>PTS</small></span>
+        <span class="rubric-row__name"><strong>${esc(criterion.name)}</strong></span>
         <p class="rubric-row__q">${esc(criterion.question)}</p>
+        <span class="rubric-row__weight"><b>${number(criterion.weight)}</b><small>%</small></span>
       </li>`).join('');
   }
 

@@ -60,7 +60,7 @@ The public [arena](https://okayok-ai.github.io/frontend-design-lottery/#league) 
 The homepage gives you:
 
 - a sortable league table, filterable by edition;
-- a **VS** control on every row and a side-by-side **head-to-head bench** (up to two runs) with criterion bars and a verdict;
+- a **Compare** control on every row and a single side-by-side **score sheet** (two runs) with six criterion bars and a verdict;
 - a data-driven edition switcher for future lottery rounds;
 - empty states and “awaiting review” labels; no fake leader when scores are missing.
 
@@ -101,7 +101,7 @@ Start with the [Edition 001 brief](editions/001-four-worlds/BRIEF.md) — it is 
 - Use a new fold in `editions/<NNN-slug>/` for a new lottery round.
 - Follow the exact field schema and checklists in [references/repository-layout.md](references/repository-layout.md).
 
-The homepage is fully data-driven: after adding a valid run, filter, sort and VS picker work without code changes. Run `node scripts/validate-data.mjs` first.
+The homepage is fully data-driven: after adding a valid run, filter, sort and Compare picker work without code changes. Run `node scripts/validate-data.mjs` first.
 
 ---
 
@@ -245,7 +245,7 @@ The live URL is also stored as `meta.pages` in `data/arena-data.js`. A green loc
 
 **New edition:** create `editions/002-.../` with its own frozen `BRIEF.md`, hall and worlds; append an edition object to `data/arena-data.js`; add preview images. Never overwrite Edition 001; its URLs are part of the record.
 
-**Comparison group:** run the same edition and rubric through several models, score independently first (blind where possible), then publish a Markdown report in `comparisons/` with judge count, evidence and disagreement. The homepage VS bench is the quick view; the report is the archive.
+**Comparison group:** run the same edition and rubric through several models, score independently first (blind where possible), then publish a Markdown report in `comparisons/` with judge count, evidence and disagreement. The homepage compare sheet is the quick view; the report is the archive.
 
 ---
 

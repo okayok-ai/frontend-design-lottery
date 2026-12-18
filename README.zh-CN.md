@@ -57,7 +57,7 @@
 主页提供：
 
 - 可按场次筛选、按综合分/日期/模型名排序的联赛榜；
-- 每行的 **VS** 按钮，最多选两个跑分进入并排 **Head-to-head bench**，逐项显示分数条与对比结论；
+- 每行的 **对比** 按钮，最多选两个跑分进入一张并排**评分表**，逐项显示六条分数线与对比结论；
 - 数据驱动的场次切换器（以后可以增加第 002、003 期）；
 - 空状态与“待评”提示；缺评分不会给你编一个冠军。
 
@@ -98,7 +98,7 @@
 - 想开一期新的抽卡？在 `editions/<NNN-slug>/` 加新目录。
 - 字段 schema 与完整操作步骤见 [references/repository-layout.md](references/repository-layout.md)。
 
-主页完全由数据驱动：加入一条合法 run 之后，筛选、排序、VS 对比都会自动可用。先运行 `node scripts/validate-data.mjs`。
+主页完全由数据驱动：加入一条合法 run 之后，筛选、排序、同台对比都会自动可用。先运行 `node scripts/validate-data.mjs`。
 
 ---
 
@@ -242,7 +242,7 @@ node scripts/build-site.mjs           # 试构建 Pages 产物到 _site/
 
 **新的一期：** 新建 `editions/002-.../`，包含自己的冻结 `BRIEF.md`、入口展厅与四个世界；在 `data/arena-data.js` 的 `editions` 里加一项，提供预览图。永远不要覆盖第 001 期，它的 URL 是档案的一部分。
 
-**一个对比组：** 用同一期的 brief 与同一套 rubric 跑多个模型；先各自盲评，再把裁判人数、证据与分歧写进 `comparisons/` 下的 Markdown 报告。主页的 VS 是快速视图，报告才是档案。
+**一个对比组：** 用同一期的 brief 与同一套 rubric 跑多个模型；先各自盲评，再把裁判人数、证据与分歧写进 `comparisons/` 下的 Markdown 报告。主页的并排评分表是快速视图，报告才是档案。
 
 ---
 

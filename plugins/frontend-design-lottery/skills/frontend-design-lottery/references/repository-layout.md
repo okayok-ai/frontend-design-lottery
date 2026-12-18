@@ -65,7 +65,7 @@ Important fields:
 
 4. Update `meta.updated` to `YYYY-MM-DD`.
 5. Run `node scripts/validate-data.mjs` and `node scripts/check-static.mjs`.
-6. Open the homepage, check the run appears, filter/sort it, add it to VS, and verify the new artifact at 1440 and 390 px.
+6. Open the homepage, check the run appears, filter/sort it, add it to Compare, and verify the new artifact at 1440 and 390 px.
 7. Open a PR or an issue with the `New model run` template. Link the evidence (test count/log, screenshots, path).
 
 The homepage automatically renders additional rows, sortable by score/date/model, filterable by edition, and comparable two at a time. No HTML/JS changes are required to add a run.
@@ -116,7 +116,7 @@ Each world needs: `id, no, name, en, role, line, tags[], href, image, alt, accen
 
 ## Comparison groups
 
-A comparison group is a published, reproducible question — not an informal group chat. Store it as a markdown report under `comparisons/` (create the directory when needed) with the exact scores table, judge count, evidence links and verdict from [comparison.md](comparison.md). Link it from the relevant edition README. Where several runs are compared, the arena's VS bench is the quick view; the report is the durable record. Do not publish a winner without the rubric version and the evidence.
+A comparison group is a published, reproducible question — not an informal group chat. Store it as a markdown report under `comparisons/` (create the directory when needed) with the exact scores table, judge count, evidence links and verdict from [comparison.md](comparison.md). Link it from the relevant edition README. Where several runs are compared, the arena's Compare sheet is the quick view; the report is the durable record. Do not publish a winner without the rubric version and the evidence.
 
 ## URLs, branching and releases
 
